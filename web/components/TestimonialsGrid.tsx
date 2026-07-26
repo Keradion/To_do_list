@@ -4,6 +4,7 @@ import {
   allTestimonials,
   formatViewAllLabel,
   googleReviewsUrl,
+  testimonialsAggregate,
   type Testimonial,
 } from '@/lib/testimonials';
 import { localePath, type Locale } from '@/lib/i18n';
@@ -57,6 +58,11 @@ export function TestimonialsGrid({
           <p className="testimonials__verified">
             <span className="testimonials__rating-num">{dict.ratingValue}</span>
             <span aria-hidden="true"> · </span>
+            {formatViewAllLabel(
+              dict.reviewCountLabel,
+              testimonialsAggregate.reviewCount
+            )}
+            <span aria-hidden="true"> · </span>
             {dict.verified}
           </p>
           <h2 id="testimonials-title" className="testimonials__title">
@@ -71,7 +77,8 @@ export function TestimonialsGrid({
 
         <ul className="testimonials__grid">
           {items.map((item) => {
-            const quote = locale === 'am' ? item.quoteAm : item.quoteEn;
+            const quote =
+              locale === 'am' ? item.quoteAm || item.quoteEn : item.quoteEn;
             return (
               <li key={item.id}>
                 <article className="testimonials__card">
@@ -79,10 +86,12 @@ export function TestimonialsGrid({
                     <p className="testimonials__badge">{dict.topReview}</p>
                   ) : null}
                   <Stars rating={item.rating} label={dict.starsAria} />
-                  <p className="testimonials__score">
-                    {dict.scoreLabel} <strong>{item.score}</strong>
-                    <span>/160</span>
-                  </p>
+                  {typeof item.score === 'number' ? (
+                    <p className="testimonials__score">
+                      {dict.scoreLabel} <strong>{item.score}</strong>
+                      <span>/160</span>
+                    </p>
+                  ) : null}
                   <blockquote className="testimonials__quote">
                     <p>“{quote}”</p>
                   </blockquote>

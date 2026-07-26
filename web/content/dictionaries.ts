@@ -18,7 +18,7 @@ const en = {
       'Official Duolingo English Test certificates from Lingua students in Addis Ababa, Ethiopia — scores and results from 2026 prep.',
     testimonialsTitle: 'Student Reviews — DET Testimonials | Lingua Ethiopia',
     testimonialsDescription:
-      '5.0 verified reviews from Lingua DET students in Addis Ababa — real prep experiences and Duolingo English Test scores.',
+      '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription:
       '2026 answers: DET price in Ethiopia ($70), Addis Ababa test room, prep since 2022, ~24 hr results, and the monthly free DET giveaway.',
@@ -223,14 +223,15 @@ const en = {
   },
   testimonials: {
     label: 'Student reviews',
-    verified: 'Verified reviews',
-    ratingValue: '5.0',
+    verified: 'Verified on Google',
+    ratingValue: '4.9',
+    reviewCountLabel: '{count} reviews',
     titleBefore: 'Real success. ',
     titleAccent: 'Real people',
     titleAfter: '',
     subtitle:
-      'Verified reviews from students who prepared for the Duolingo English Test with Lingua in Addis Ababa.',
-    note: 'Reviews shared from our Google listing. Quotes lightly edited for clarity; Lingua branding only.',
+      'Verified Google reviews from students who prepared for the Duolingo English Test with Lingua in Addis Ababa.',
+    note: 'From our Google Business Profile. Older brand names in quotes rewritten as Lingua; personal names removed.',
     viewMore: 'View all {count} reviews',
     book: 'Book consultation',
     googleCta: 'Read on Google',
@@ -424,7 +425,7 @@ const am: Dictionary = {
     resultsDescription: 'ከሊንጉዋ ተማሪዎች ኦፊሴላዊ የዱኦሊንጎ እንግሊዝኛ ፈተና ሰርተፊኬቶች።',
     testimonialsTitle: 'የተማሪ ግምገማዎች — DET | ሊንጉዋ ኢትዮጵያ',
     testimonialsDescription:
-      'ከሊንጉዋ DET ተማሪዎች 5.0 የተረጋገጡ ግምገማዎች በአዲስ አበባ — እውነተኛ የዝግጅት ልምድ እና የዱኦሊንጎ ነጥቦች።',
+      'ከሊንጉዋ DET ተማሪዎች 4.9 የGoogle ደረጃ በአዲስ አበባ — የተረጋገጡ ግምገማዎች እና የዱኦሊንጎ ልምድ።',
     faqTitle: 'ተደጋጋሚ ጥያቄዎች — የዱኦሊንጎ እንግሊዝኛ ፈተና ኢትዮጵያ 2026 | ሊንጉዋ',
     faqDescription:
       '2026 መልሶች፡ የDET ዋጋ ($70)፣ የአዲስ አበባ ፈተና ክፍል፣ ከ2022 ዝግጅት፣ ~24 ሰዓት ውጤት እና ወርሃዊ ነጻ DET ስጦታ።',
@@ -596,14 +597,15 @@ const am: Dictionary = {
   },
   testimonials: {
     label: 'የተማሪ ግምገማዎች',
-    verified: 'የተረጋገጡ ግምገማዎች',
-    ratingValue: '5.0',
+    verified: 'በGoogle የተረጋገጡ',
+    ratingValue: '4.9',
+    reviewCountLabel: '{count} ግምገማዎች',
     titleBefore: 'እውነተኛ ስኬት። ',
     titleAccent: 'እውነተኛ ሰዎች',
     titleAfter: '',
     subtitle:
-      'ከሊንጉዋ ጋር በአዲስ አበባ ለዱኦሊንጎ እንግሊዝኛ ፈተና ከተዘጋጁ ተማሪዎች የተረጋገጡ ግምገማዎች።',
-    note: 'ግምገማዎች ከGoogle ዝርዝራችን። ጥቅሶች ለግልጽነት ቀላል ተስተካክለዋል — የሊንጉዋ ብራንድ ብቻ።',
+      'ከሊንጉዋ ጋር በአዲስ አበባ ለዱኦሊንጎ እንግሊዝኛ ፈተና ከተዘጋጁ ተማሪዎች የተረጋገጡ የGoogle ግምገማዎች።',
+    note: 'ከGoogle Business Profile። በጥቅሶች ውስጥ ያሉ የድሮ ብራንድ ስሞች ወደ ሊንጉዋ ተቀይረዋል፤ የግል ስሞች ተወግደዋል።',
     viewMore: 'ሁሉንም {count} ግምገማዎች ይመልከቱ',
     book: 'ምክክር ይያዙ',
     googleCta: 'በGoogle ይመልከቱ',

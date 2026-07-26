@@ -30,4 +30,5 @@ Lingua-Proficiency-Testing/
 
 # Temp
 _tmp_*
+.tmp-scrape/
 *.tsbuildinfo

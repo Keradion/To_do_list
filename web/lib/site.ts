@@ -13,7 +13,9 @@ export const siteConfig = {
     'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27m%20interested%20in%20peer%20support%20for%20study%20abroad%20(BSc%2C%20MSc%2C%20PhD%20%E2%80%94%20university%2C%20admission%2C%20visa).',
   telegramChannel: 'https://t.me/linguatesting',
   telegramHandle: '@linguatesting',
-  gscVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || '',
+  gscVerification:
+    process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
+    'CllrIT6HTQX1einKO1lJUbFbAbTdslexg1-ZxtltnDM',
   gaId: process.env.NEXT_PUBLIC_GA_ID || '',
   business: {
     /** Empty until a real number is set — never expose placeholder phones to AI/schema. */
