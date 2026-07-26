@@ -14,19 +14,30 @@ const links = [
   { href: '/blog', label: 'DET guides & blog' },
 ];
 
+const copy = {
+  en: {
+    eyebrow: 'Guides',
+    title: 'Explore Duolingo English Test resources',
+    text: 'Deep guides for students searching for Duolingo English Test prep, price, test centers, and comparisons in Ethiopia.',
+  },
+  am: {
+    eyebrow: 'መመሪያዎች',
+    title: 'የዱኦሊንጎ እንግሊዝኛ ፈተና ሀብቶችን ያስሱ',
+    text: 'በኢትዮጵያ ለDET ዝግጅት፣ ዋጋ፣ የፈተና ክፍል እና ንጽጽሮች የሚያገለግሉ ጥልቅ መመሪያዎች።',
+  },
+};
+
 export function SeoHub({ locale }: { locale: Locale }) {
+  const t = copy[locale] || copy.en;
   return (
-    <section className="landing" aria-labelledby="seo-hub-title" style={{ paddingTop: 0 }}>
+    <section className="landing landing--hub" aria-labelledby="seo-hub-title">
       <div className="landing__inner">
-        <header className="landing__section" style={{ marginTop: 0 }}>
-          <p className="landing__eyebrow">Guides</p>
+        <header className="landing__section landing__section--hub">
+          <p className="landing__eyebrow">{t.eyebrow}</p>
           <h2 id="seo-hub-title" className="landing__section-title">
-            Explore Duolingo English Test resources
+            {t.title}
           </h2>
-          <p>
-            Deep guides for students searching for Duolingo English Test prep, price, test centers,
-            and comparisons in Ethiopia.
-          </p>
+          <p>{t.text}</p>
         </header>
         <ul className="landing__related-list">
           {links.map((l) => (

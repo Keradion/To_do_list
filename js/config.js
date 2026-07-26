@@ -1,7 +1,6 @@
 window.LINGUA_CONFIG = {
-  // Sign up at https://formspree.io and paste your form URL here, e.g.:
-  // formEndpoint: 'https://formspree.io/f/xxxxxxxx',
+  // Optional Formspree endpoint for the DET giveaway form.
+  // Leave empty to save entries in the browser until the endpoint is configured.
   formEndpoint: '',
-  // Update to your live domain before launch (used for reference; canonical URLs are in each HTML page)
   siteUrl: 'https://linguatesting.com',
 };

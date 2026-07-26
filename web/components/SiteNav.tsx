@@ -14,6 +14,7 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
   const home = localePath(locale, '/');
   const partners = localePath(locale, '/partners');
   const results = localePath(locale, '/results');
+  const testimonials = localePath(locale, '/testimonials');
 
   const isHome =
     pathname === home ||
@@ -24,6 +25,7 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
   const programsHref = isHome ? '#programs' : `${home}#programs`;
   const giveawayHref = isHome ? '#free-det' : `${home}#free-det`;
   const resultsHref = isHome ? '#results' : results;
+  const testimonialsHref = isHome ? '#testimonials' : testimonials;
   const contactHref = isHome ? '#contact' : `${home}#contact`;
 
   const enHref = switchLocalePath(locale, 'en', pathname);
@@ -63,6 +65,9 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
             </li>
             <li>
               <Link href={resultsHref}>{dict.results}</Link>
+            </li>
+            <li>
+              <Link href={testimonialsHref}>{dict.testimonials}</Link>
             </li>
             <li>
               <a href={giveawayHref}>{dict.giveaway}</a>
@@ -126,6 +131,9 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
         </a>
         <Link href={resultsHref} onClick={close}>
           {dict.results}
+        </Link>
+        <Link href={testimonialsHref} onClick={close}>
+          {dict.testimonials}
         </Link>
         <a href={giveawayHref} onClick={close}>
           {dict.giveaway}

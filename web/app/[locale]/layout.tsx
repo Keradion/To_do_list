@@ -15,6 +15,7 @@ import '@/styles/services.css';
 import '@/styles/path.css';
 import '@/styles/programs.css';
 import '@/styles/results.css';
+import '@/styles/testimonials.css';
 import '@/styles/giveaway.css';
 import '@/styles/promo-bar.css';
 import '@/styles/faq.css';

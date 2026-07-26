@@ -4,7 +4,15 @@ import { getBlogSlugs } from '@/content/blog/registry';
 import { landingSlugs } from '@/content/landings';
 
 /** Core pages that exist in both EN and AM locales in the Next app. */
-const bilingualCorePaths = ['', '/giveaway', '/partners', '/results', '/faq', '/blog'];
+const bilingualCorePaths = [
+  '',
+  '/giveaway',
+  '/partners',
+  '/results',
+  '/testimonials',
+  '/faq',
+  '/blog',
+];
 
 /** EN SEO landings — Next also serves `/am/...` locale routes (EN copy until AM landings ship). */
 const landingPaths = landingSlugs.map((s) => `/${s}`);

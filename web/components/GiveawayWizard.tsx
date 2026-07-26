@@ -285,6 +285,7 @@ export function GiveawayWizard({
                     id="email"
                     name="email"
                     autoComplete="email"
+                    placeholder={dict.emailPlaceholder}
                     value={form.email}
                     className={errors.email ? 'is-error' : undefined}
                     aria-invalid={!!errors.email}
@@ -301,6 +302,7 @@ export function GiveawayWizard({
                     id="phone"
                     name="phone"
                     autoComplete="tel"
+                    placeholder={dict.phonePlaceholder}
                     value={form.phone}
                     className={errors.phone ? 'is-error' : undefined}
                     aria-invalid={!!errors.phone}

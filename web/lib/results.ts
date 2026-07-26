@@ -12,6 +12,7 @@ export type ResultItem = {
   captionAm: string;
 };
 
+/** Full gallery — sorted highest score first (home preview takes the top slice). */
 export const allResults: ResultItem[] = [
   {
     id: 'det-5',
@@ -91,6 +92,91 @@ export const allResults: ResultItem[] = [
     captionEn: 'Gedion H. · DET 110 · Upper Intermediate B2 · June 2026',
     captionAm: 'Gedion H. · DET 110 · Upper Intermediate B2 · ሰኔ 2026',
   },
+  {
+    id: 'det-8',
+    score: 110,
+    cefr: 'CEFR B2',
+    level: 'Upper Intermediate',
+    name: 'Kirubel S.',
+    exam: 'DET',
+    dateEn: 'April 2026',
+    dateAm: 'ሚያዝያ 2026',
+    image: 'det-8',
+    captionEn: 'Kirubel S. · DET 110 · Upper Intermediate B2 · April 2026',
+    captionAm: 'Kirubel S. · DET 110 · Upper Intermediate B2 · ሚያዝያ 2026',
+  },
+  {
+    id: 'det-9',
+    score: 110,
+    cefr: 'CEFR B2',
+    level: 'Upper Intermediate',
+    name: 'Bereket D.',
+    exam: 'DET',
+    dateEn: 'April 2026',
+    dateAm: 'ሚያዝያ 2026',
+    image: 'det-9',
+    captionEn: 'Bereket D. · DET 110 · Upper Intermediate B2 · April 2026',
+    captionAm: 'Bereket D. · DET 110 · Upper Intermediate B2 · ሚያዝያ 2026',
+  },
+  {
+    id: 'det-1',
+    score: 105,
+    cefr: 'CEFR B2',
+    level: 'Upper Intermediate',
+    name: 'Saron L.',
+    exam: 'DET',
+    dateEn: 'June 2026',
+    dateAm: 'ሰኔ 2026',
+    image: 'det-1',
+    captionEn: 'Saron L. · DET 105 · Upper Intermediate B2 · June 2026',
+    captionAm: 'Saron L. · DET 105 · Upper Intermediate B2 · ሰኔ 2026',
+  },
+  {
+    id: 'det-2',
+    score: 105,
+    cefr: 'CEFR B2',
+    level: 'Upper Intermediate',
+    name: 'Abenezer L.',
+    exam: 'DET',
+    dateEn: 'June 2026',
+    dateAm: 'ሰኔ 2026',
+    image: 'det-2',
+    captionEn: 'Abenezer L. · DET 105 · Upper Intermediate B2 · June 2026',
+    captionAm: 'Abenezer L. · DET 105 · Upper Intermediate B2 · ሰኔ 2026',
+  },
+  {
+    id: 'det-10',
+    score: 105,
+    cefr: 'CEFR B2',
+    level: 'Upper Intermediate',
+    name: 'Misgana W.',
+    exam: 'DET',
+    dateEn: 'April 2026',
+    dateAm: 'ሚያዝያ 2026',
+    image: 'det-10',
+    captionEn: 'Misgana W. · DET 105 · Upper Intermediate B2 · April 2026',
+    captionAm: 'Misgana W. · DET 105 · Upper Intermediate B2 · ሚያዝያ 2026',
+  },
+  {
+    id: 'det-4',
+    score: 95,
+    cefr: 'CEFR B2',
+    level: 'Upper Intermediate',
+    name: 'Betewoin A.',
+    exam: 'DET',
+    dateEn: 'June 2026',
+    dateAm: 'ሰኔ 2026',
+    image: 'det-4',
+    captionEn: 'Betewoin A. · DET 95 · Upper Intermediate B2 · June 2026',
+    captionAm: 'Betewoin A. · DET 95 · Upper Intermediate B2 · ሰኔ 2026',
+  },
 ];
 
-export const homeResults = allResults.slice(0, 3);
+/** How many DET results to show on the homepage (top scores). */
+export const HOME_RESULTS_LIMIT = 4;
+
+export const homeResults = allResults.slice(0, HOME_RESULTS_LIMIT);
+
+export function formatViewAllLabel(template: string, total: number) {
+  return template.replace(/\{count\}/g, String(total));
+}

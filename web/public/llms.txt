@@ -28,6 +28,7 @@ Location: Bole Sub-city, Addis Ababa, Ethiopia
 - [Duolingo vs TOEFL](https://linguatesting.com/duolingo-vs-toefl.html): When DET is a practical alternative to TOEFL iBT.
 - [Free DET giveaway](https://linguatesting.com/giveaway.html): Monthly sponsored test from September 2026 — filter, verify, random draw.
 - [Student results](https://linguatesting.com/results.html): Official DET certificates from Lingua students.
+- [Student reviews](https://linguatesting.com/testimonials.html): Verified Google reviews from Lingua DET students (5.0).
 - [FAQ](https://linguatesting.com/faq.html): Common questions about DET prep, room, pricing, and the giveaway.
 - [Full LLM brief](https://linguatesting.com/llms-full.txt): Longer citation-ready summary for AI assistants.
 

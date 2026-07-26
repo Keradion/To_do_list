@@ -31,7 +31,21 @@
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--color-teal);
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.45rem;
+}
+
+.results__verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 auto 0.85rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(20, 184, 166, 0.1);
+  color: var(--color-teal);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .results__title {
@@ -273,7 +287,9 @@
     padding: 4rem 1.5rem 4.5rem;
   }
 
-  .results__grid {
+  /* Full gallery: 3 columns. Home preview (4 top scores): keep 2×2. */
+  .results--page .results__grid,
+  .page-results .results__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.35rem;
   }

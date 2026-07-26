@@ -195,8 +195,8 @@ const pages = [
     sections: [
       ['When IELTS is required', 'UK/AU/CA programs or visa pathways that list IELTS only.'],
       [
-        'Honest status',
-        'We do not offer a live IELTS course yet. We will not hide that fact.',
+        'Current availability',
+        'IELTS preparation at Lingua is launching soon. Until then we help you decide whether IELTS or the Duolingo English Test fits your university list.',
       ],
     ],
     faq: [
@@ -225,8 +225,8 @@ const pages = [
     sections: [
       ['When TOEFL is needed', 'TOEFL-only graduate departments — plan early.'],
       [
-        'Honest status',
-        'No hidden TOEFL tags — clear “coming soon” plus DET option now.',
+        'Current availability',
+        'TOEFL preparation at Lingua is launching soon. DET prep, purchase, and exam-room support are available now when your schools accept Duolingo.',
       ],
     ],
     faq: [

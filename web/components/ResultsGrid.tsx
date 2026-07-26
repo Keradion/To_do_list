@@ -3,7 +3,11 @@
 import Link from 'next/link';
 import { useRef, useState } from 'react';
 import type { Dictionary } from '@/content/dictionaries';
-import type { ResultItem } from '@/lib/results';
+import {
+  allResults,
+  formatViewAllLabel,
+  type ResultItem,
+} from '@/lib/results';
 import { localePath, type Locale } from '@/lib/i18n';
 
 export function ResultsGrid({
@@ -12,15 +16,21 @@ export function ResultsGrid({
   items,
   showMore = false,
   pageMode = false,
+  totalCount = allResults.length,
 }: {
   locale: Locale;
   dict: Dictionary['results'];
   items: ResultItem[];
   showMore?: boolean;
   pageMode?: boolean;
+  totalCount?: number;
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [preview, setPreview] = useState<{ src: string; caption: string } | null>(null);
+
+  const remaining = Math.max(0, totalCount - items.length);
+  const showViewAll = showMore && remaining > 0;
+  const viewAllLabel = formatViewAllLabel(dict.viewMore, totalCount);
 
   const open = (item: ResultItem) => {
     const caption = locale === 'am' ? item.captionAm : item.captionEn;
@@ -37,7 +47,7 @@ export function ResultsGrid({
   return (
     <section
       id={pageMode ? undefined : 'results'}
-      className="results"
+      className={`results${pageMode ? ' results--page' : ''}`}
       aria-labelledby="results-title"
     >
       <div className="results__inner">
@@ -49,6 +59,7 @@ export function ResultsGrid({
           ) : (
             <p className="results__label">{dict.label}</p>
           )}
+          {!pageMode ? <p className="results__verified">{dict.verified}</p> : null}
           <h2 id="results-title" className="results__title">
             {pageMode ? dict.pageTitleBefore : dict.titleBefore}
             <span className="accent">
@@ -124,14 +135,18 @@ export function ResultsGrid({
         <p className="results__note">{dict.note}</p>
 
         <div className="results__cta">
-          {showMore ? (
-            <Link href={localePath(locale, '/results')} className="btn btn--teal">
-              {dict.viewMore}
+          {showViewAll ? (
+            <Link
+              href={localePath(locale, '/results')}
+              className="btn btn--teal"
+              aria-label={viewAllLabel}
+            >
+              {viewAllLabel}
             </Link>
           ) : null}
           <a
             href={pageMode ? `${localePath(locale, '/')}#contact` : '#contact'}
-            className={`btn ${showMore ? 'btn--outline' : 'btn--teal'}`}
+            className={`btn ${showViewAll ? 'btn--outline' : 'btn--teal'}`}
           >
             {dict.book}
           </a>

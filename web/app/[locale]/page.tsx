@@ -8,11 +8,13 @@ import { Services } from '@/components/Services';
 import { Path } from '@/components/Path';
 import { ProgramsSlider } from '@/components/ProgramsSlider';
 import { ResultsGrid } from '@/components/ResultsGrid';
+import { TestimonialsGrid } from '@/components/TestimonialsGrid';
 import { FaqSection } from '@/components/FaqSection';
 import { PeerCard } from '@/components/PeerCard';
 import { SeoHub } from '@/components/SeoHub';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { homeResults } from '@/lib/results';
+import { homeTestimonials } from '@/lib/testimonials';
 import { buildMetadata } from '@/lib/seo';
 
 export async function generateMetadata({
@@ -59,6 +61,12 @@ export default async function HomePage({
         <Path dict={dict.path} />
         <ProgramsSlider locale={locale} dict={dict.programs} />
         <ResultsGrid locale={locale} dict={dict.results} items={homeResults} showMore />
+        <TestimonialsGrid
+          locale={locale}
+          dict={dict.testimonials}
+          items={homeTestimonials}
+          showMore
+        />
         <SeoHub locale={locale} />
         <FaqSection locale={locale} dict={dict.faq} />
       </main>

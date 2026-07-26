@@ -433,7 +433,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'Lingua’s IELTS plans',
           paragraphs: [
-            'IELTS preparation at Lingua is on our roadmap (coming soon), alongside our live Duolingo English Test program. Today we can still advise you on which test fits your shortlist and timeline.',
+            'IELTS preparation at Lingua is launching soon, alongside our live Duolingo English Test program. Today we can still advise you on which test fits your shortlist and timeline.',
           ],
           callout:
             'Honest note: we are not claiming an active IELTS course yet. We will not hide keywords or pretend otherwise.',
@@ -481,7 +481,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       eyebrow: 'TOEFL · Ethiopia',
       title: 'TOEFL in Ethiopia — Addis Ababa guidance for applicants',
       lede:
-        'Looking for TOEFL in Ethiopia or TOEFL Addis Ababa? Many US universities still prefer TOEFL iBT. Lingua’s TOEFL program is coming soon — meanwhile we help you decide between TOEFL and the Duolingo English Test based on your shortlist.',
+        'Looking for TOEFL in Ethiopia or TOEFL Addis Ababa? Many US universities still prefer TOEFL iBT. Lingua’s TOEFL program is launching soon — meanwhile we help you decide between TOEFL and the Duolingo English Test based on your shortlist.',
       primaryCta: { label: 'Discuss TOEFL vs DET', href: '/#contact' },
       secondaryCta: { label: 'Compare DET vs TOEFL', href: '/duolingo-vs-toefl' },
       breadcrumbs: crumbs(locale, 'TOEFL in Ethiopia', '/toefl-in-ethiopia'),
@@ -572,7 +572,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
             'You are more comfortable with the longer, traditional four-skill format.',
           ],
           callout:
-            'Lingua offers DET prep today; IELTS prep is coming soon. We will still help you decide.',
+            'Lingua offers DET prep today; IELTS prep is launching soon. We will still help you decide.',
         },
       ],
       faq: {
