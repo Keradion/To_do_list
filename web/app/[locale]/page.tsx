@@ -1,0 +1,68 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { getDictionary } from '@/content/dictionaries';
+import { PromoBar } from '@/components/PromoBar';
+import { Hero } from '@/components/Hero';
+import { GiveawayPromo } from '@/components/GiveawayPromo';
+import { Services } from '@/components/Services';
+import { Path } from '@/components/Path';
+import { ProgramsSlider } from '@/components/ProgramsSlider';
+import { ResultsGrid } from '@/components/ResultsGrid';
+import { FaqSection } from '@/components/FaqSection';
+import { PeerCard } from '@/components/PeerCard';
+import { SeoHub } from '@/components/SeoHub';
+import { isLocale, type Locale } from '@/lib/i18n';
+import { homeResults } from '@/lib/results';
+import { buildMetadata } from '@/lib/seo';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale: localeParam } = await params;
+  if (!isLocale(localeParam)) return {};
+  const locale = localeParam as Locale;
+  const dict = getDictionary(locale);
+  return buildMetadata({
+    title: dict.meta.homeTitle,
+    description: dict.meta.homeDescription,
+    path: '/',
+    locale,
+    keywords: [
+      'duolingo english test',
+      'duolingo english test ethiopia',
+      'duolingo test center addis ababa',
+      'duolingo english test price',
+      'duolingo test preparation',
+    ],
+  });
+}
+
+export default async function HomePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale: localeParam } = await params;
+  if (!isLocale(localeParam)) notFound();
+  const locale = localeParam as Locale;
+  const dict = getDictionary(locale);
+
+  return (
+    <>
+      <PromoBar locale={locale} dict={dict.promo} />
+      <main>
+        <Hero locale={locale} dict={dict.hero} />
+        <GiveawayPromo locale={locale} dict={dict.giveawayHome} />
+        <Services dict={dict.services} />
+        <Path dict={dict.path} />
+        <ProgramsSlider locale={locale} dict={dict.programs} />
+        <ResultsGrid locale={locale} dict={dict.results} items={homeResults} showMore />
+        <SeoHub locale={locale} />
+        <FaqSection locale={locale} dict={dict.faq} />
+      </main>
+      <PeerCard dict={dict.peer} />
+    </>
+  );
+}

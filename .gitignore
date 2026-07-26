@@ -1,0 +1,33 @@
+# Dependencies & build
+node_modules/
+web/node_modules/
+web/.next/
+web/out/
+dist/
+.turbo/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+web/.env
+web/.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Large binary assets (not source)
+*.zip
+Brand Guideline.pdf
+Duolingo English Test *.pdf
+
+# Nested deploy mirror (duplicate of root)
+Lingua-Proficiency-Testing/
+
+# Temp
+_tmp_*
+*.tsbuildinfo

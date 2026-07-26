@@ -1,0 +1,20 @@
+:root {
+  /* Brand colors — Brand Guideline June 2026 */
+  --color-orange: #FC7A22;
+  --color-teal: #14B8A6;
+  --color-teal-dark: #0f9d8f;
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+  --color-gray-50: #FAFAFA;
+  --color-gray-100: #F4F4F5;
+  --color-gray-500: #71717A;
+
+  /* Aeonik (Latin) + Noto Sans Ethiopic (Amharic) */
+  --font-family: 'Aeonik', 'Noto Sans Ethiopic', system-ui, -apple-system, sans-serif;
+  --max-width: 1200px;
+
+  --shadow-teal: 0 4px 14px rgba(20, 184, 166, 0.35);
+  --shadow-teal-hover: 0 6px 20px rgba(20, 184, 166, 0.4);
+  --shadow-card: 0 24px 48px rgba(0, 0, 0, 0.06);
+  --shadow-orange: 0 8px 24px rgba(252, 122, 34, 0.35);
+}

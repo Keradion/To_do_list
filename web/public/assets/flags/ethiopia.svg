@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 15" role="img" aria-label="Ethiopia">
+  <rect width="21" height="5" fill="#078930"/>
+  <rect y="5" width="21" height="5" fill="#FCDD09"/>
+  <rect y="10" width="21" height="5" fill="#DA121A"/>
+  <circle cx="10.5" cy="7.5" r="2.2" fill="#0F47AF"/>
+  <path fill="#FCDD09" d="M10.5 5.9l.55 1.1 1.2.1-.9.8.35 1.15-1.2-.7-1.2.7.35-1.15-.9-.8 1.2-.1z"/>
+</svg>

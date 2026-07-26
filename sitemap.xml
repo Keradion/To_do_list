@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://linguatesting.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/faq.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/giveaway.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/giveaway.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/giveaway.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/giveaway.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/partners.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/partners.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/partners.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/partners.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/results.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/results.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/results.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/results.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://linguatesting.com/duolingo-english-test-ethiopia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/duolingo-english-test-ethiopia.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/duolingo-english-test-ethiopia.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/duolingo-test-center-addis-ababa.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/duolingo-test-center-addis-ababa.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/duolingo-test-center-addis-ababa.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/duolingo-english-test-price-ethiopia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/duolingo-english-test-price-ethiopia.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/duolingo-english-test-price-ethiopia.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/duolingo-test-preparation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/duolingo-test-preparation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/duolingo-test-preparation.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/duolingo-test-materials.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/duolingo-test-materials.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/duolingo-test-materials.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/ielts-in-ethiopia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/ielts-in-ethiopia.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/ielts-in-ethiopia.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/toefl-in-ethiopia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/toefl-in-ethiopia.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/toefl-in-ethiopia.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/duolingo-vs-ielts.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/duolingo-vs-ielts.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/duolingo-vs-ielts.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/duolingo-vs-toefl.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/duolingo-vs-toefl.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linguatesting.com/duolingo-vs-toefl.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://linguatesting.com/am/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/am/giveaway.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/giveaway.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/giveaway.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/am/partners.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/partners.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/partners.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/am/results.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/results.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/results.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://linguatesting.com/am/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/faq.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

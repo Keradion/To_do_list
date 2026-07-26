@@ -1,0 +1,199 @@
+/* ── Peer support interest card ── */
+.peer-card {
+  position: fixed;
+  z-index: 90;
+  left: 1rem;
+  right: 1rem;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  max-width: 23rem;
+  margin-inline: auto;
+  padding: 1.25rem 1.2rem 1.3rem;
+  background:
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(20, 184, 166, 0.12), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 0% 100%, rgba(252, 122, 34, 0.08), transparent 50%),
+    var(--color-white);
+  border: 1px solid rgba(20, 184, 166, 0.18);
+  border-radius: 20px;
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.14);
+  transform: translateY(calc(100% + 2rem));
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.35s ease,
+    visibility 0.35s ease;
+}
+
+.peer-card.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.peer-card.is-closing {
+  transform: translateY(calc(100% + 2rem));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.peer-card__close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--color-gray-500);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.peer-card__close:hover {
+  background: var(--color-gray-100);
+  color: var(--color-black);
+}
+
+.peer-card__close:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+.peer-card__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.45rem;
+  padding-right: 2.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-teal);
+}
+
+.peer-card__eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-teal);
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
+  flex-shrink: 0;
+}
+
+.peer-card__title {
+  font-size: 1.12rem;
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  line-height: 1.28;
+  margin-bottom: 0.55rem;
+  padding-right: 2.25rem;
+}
+
+.peer-card__title .accent {
+  color: var(--color-orange);
+}
+
+.peer-card__text {
+  color: var(--color-gray-500);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin-bottom: 0.85rem;
+}
+
+.peer-card__steps {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.1rem;
+  padding: 0;
+}
+
+.peer-card__steps li {
+  padding: 0.32rem 0.7rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--color-black);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--color-gray-100);
+  border-radius: 999px;
+  line-height: 1.35;
+}
+
+.peer-card__steps li:nth-child(-n+3) {
+  color: var(--color-teal);
+  background: rgba(20, 184, 166, 0.1);
+  border-color: rgba(20, 184, 166, 0.22);
+}
+
+.peer-card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.peer-card__actions .btn {
+  width: 100%;
+  min-height: 46px;
+  font-size: 0.9rem;
+}
+
+.peer-card__dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0.35rem;
+  border: none;
+  background: transparent;
+  color: var(--color-gray-500);
+  font-family: var(--font-family);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.peer-card__dismiss:hover {
+  color: var(--color-black);
+}
+
+@media (min-width: 640px) {
+  .peer-card {
+    left: auto;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    margin-inline: 0;
+    max-width: 24.5rem;
+    padding: 1.4rem 1.4rem 1.45rem;
+  }
+
+  .peer-card__title {
+    font-size: 1.18rem;
+  }
+
+  .peer-card__text {
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .peer-card {
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    transform: none;
+  }
+
+  .peer-card.is-visible {
+    transform: none;
+  }
+
+  .peer-card.is-closing {
+    transform: none;
+  }
+}
