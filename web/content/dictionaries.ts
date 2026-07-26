@@ -231,7 +231,6 @@ const en = {
     titleAfter: '',
     subtitle:
       'Verified Google reviews from students who prepared for the Duolingo English Test with Lingua in Addis Ababa.',
-    note: 'From our Google Business Profile. Older brand names in quotes rewritten as Lingua; personal names removed.',
     viewMore: 'View all {count} reviews',
     book: 'Book consultation',
     googleCta: 'Read on Google',
@@ -281,7 +280,7 @@ const en = {
       },
       {
         q: 'How do I book a consultation?',
-        a: 'Use the “Book Consultation” button on our homepage or message us on Telegram at @linguatesting. We’ll schedule a short call to understand your goal and recommend the right test and prep plan.',
+        a: 'Use the “Book Consultation” button on our homepage or message us on Telegram at @linguatestingsupport. We’ll schedule a short call to understand your goal and recommend the right test and prep plan.',
       },
     ],
   },
@@ -605,7 +604,6 @@ const am: Dictionary = {
     titleAfter: '',
     subtitle:
       'ከሊንጉዋ ጋር በአዲስ አበባ ለዱኦሊንጎ እንግሊዝኛ ፈተና ከተዘጋጁ ተማሪዎች የተረጋገጡ የGoogle ግምገማዎች።',
-    note: 'ከGoogle Business Profile። በጥቅሶች ውስጥ ያሉ የድሮ ብራንድ ስሞች ወደ ሊንጉዋ ተቀይረዋል፤ የግል ስሞች ተወግደዋል።',
     viewMore: 'ሁሉንም {count} ግምገማዎች ይመልከቱ',
     book: 'ምክክር ይያዙ',
     googleCta: 'በGoogle ይመልከቱ',
@@ -665,7 +663,7 @@ const am: Dictionary = {
       },
       {
         q: 'ምክክር እንዴት እይዛለሁ?',
-        a: 'በመነሻ ገጹ ላይ «ምክክር ይያዙ» የሚለውን ይጫኑ ወይም በቴሌግራም @linguatesting ያግኙን።',
+        a: 'በመነሻ ገጹ ላይ «ምክክር ይያዙ» የሚለውን ይጫኑ ወይም በቴሌግራም @linguatestingsupport ያግኙን።',
       },
     ],
   },

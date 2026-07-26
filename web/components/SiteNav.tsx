@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/content/dictionaries';
 import { localePath, switchLocalePath, type Locale } from '@/lib/i18n';
+import { siteConfig } from '@/lib/site';
 
 type NavDict = Dictionary['nav'];
 
@@ -26,7 +27,7 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
   const giveawayHref = isHome ? '#free-det' : `${home}#free-det`;
   const resultsHref = isHome ? '#results' : results;
   const testimonialsHref = isHome ? '#testimonials' : testimonials;
-  const contactHref = isHome ? '#contact' : `${home}#contact`;
+  const contactHref = siteConfig.telegram;
 
   const enHref = switchLocalePath(locale, 'en', pathname);
   const amHref = switchLocalePath(locale, 'am', pathname);
@@ -99,7 +100,12 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
               አማ
             </Link>
           </div>
-          <a href={contactHref} className="btn btn--teal nav__cta--desktop">
+          <a
+            href={contactHref}
+            className="btn btn--teal nav__cta--desktop"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {dict.book}
           </a>
         </div>
@@ -161,7 +167,13 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
             አማ
           </Link>
         </div>
-        <a href={contactHref} className="btn btn--teal" onClick={close}>
+        <a
+          href={contactHref}
+          className="btn btn--teal"
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={close}
+        >
           {dict.book}
         </a>
       </nav>

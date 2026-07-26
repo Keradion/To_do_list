@@ -31,7 +31,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'Duolingo English Test in Ethiopia (2026) — prep, purchase & exam room',
       lede:
         'Looking for the Duolingo English Test in Ethiopia in 2026? Lingua in Addis Ababa helps you prepare 1:1, buy the official $70 DET securely, and sit it in a reliable exam room — with results typically in about 24 hours when you purchase through us.',
-      primaryCta: { label: 'Book a free consultation', href: '/#contact' },
+      primaryCta: { label: 'Book a free consultation', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Win a free DET', href: '/giveaway' },
       breadcrumbs: crumbs(locale, 'DET in Ethiopia', '/duolingo-english-test-ethiopia'),
       stats: [
@@ -123,7 +123,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'Duolingo test center in Addis Ababa (2026) — secure exam room',
       lede:
         'Need a Duolingo test center in Addis Ababa in 2026? Lingua provides a quiet, proctored exam room with high-speed internet and power backup so connectivity never ends your Duolingo English Test session early.',
-      primaryCta: { label: 'Reserve exam room consult', href: '/#contact' },
+      primaryCta: { label: 'Reserve exam room consult', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'See DET overview', href: '/duolingo-english-test-ethiopia' },
       breadcrumbs: crumbs(locale, 'Test center', '/duolingo-test-center-addis-ababa'),
       stats: [
@@ -271,7 +271,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'Duolingo English Test preparation in Addis Ababa (2026)',
       lede:
         'In 2026, Lingua’s Duolingo English Test preparation in Ethiopia remains 1:1 coaching for the adaptive DET format — consultation, practice drills, score targets, and flexible scheduling so you walk in ready on test day.',
-      primaryCta: { label: 'Start prep consult', href: '/#contact' },
+      primaryCta: { label: 'Start prep consult', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Study materials', href: '/duolingo-test-materials' },
       breadcrumbs: crumbs(locale, 'DET preparation', '/duolingo-test-preparation'),
       stats: [
@@ -346,7 +346,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'Duolingo English Test materials & practice (Ethiopia)',
       lede:
         'Use the right Duolingo English Test materials: official practice, question-type drills, and a simple study plan. Lingua students in Ethiopia combine free official tools with coached practice for higher first-attempt scores.',
-      primaryCta: { label: 'Get a study plan', href: '/#contact' },
+      primaryCta: { label: 'Get a study plan', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Prep program', href: '/duolingo-test-preparation' },
       breadcrumbs: crumbs(locale, 'DET materials', '/duolingo-test-materials'),
       sections: [
@@ -419,7 +419,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'IELTS in Ethiopia — what students need to know',
       lede:
         'Searching for IELTS in Ethiopia or IELTS Addis Ababa? Lingua helps Ethiopian students choose the right English test. IELTS preparation is launching soon — and if your universities accept the Duolingo English Test, DET may be faster and more affordable right now.',
-      primaryCta: { label: 'Discuss IELTS vs DET', href: '/#contact' },
+      primaryCta: { label: 'Discuss IELTS vs DET', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Compare DET vs IELTS', href: '/duolingo-vs-ielts' },
       breadcrumbs: crumbs(locale, 'IELTS in Ethiopia', '/ielts-in-ethiopia'),
       sections: [
@@ -482,7 +482,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'TOEFL in Ethiopia — Addis Ababa guidance for applicants',
       lede:
         'Looking for TOEFL in Ethiopia or TOEFL Addis Ababa? Many US universities still prefer TOEFL iBT. Lingua’s TOEFL program is launching soon — meanwhile we help you decide between TOEFL and the Duolingo English Test based on your shortlist.',
-      primaryCta: { label: 'Discuss TOEFL vs DET', href: '/#contact' },
+      primaryCta: { label: 'Discuss TOEFL vs DET', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Compare DET vs TOEFL', href: '/duolingo-vs-toefl' },
       breadcrumbs: crumbs(locale, 'TOEFL in Ethiopia', '/toefl-in-ethiopia'),
       sections: [
@@ -540,7 +540,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'Duolingo vs IELTS — which should Ethiopian students take?',
       lede:
         'Duolingo vs IELTS is one of the most common questions for applicants in Ethiopia. Use this comparison to pick based on university acceptance, cost, speed, and format — not marketing hype.',
-      primaryCta: { label: 'Get a recommendation', href: '/#contact' },
+      primaryCta: { label: 'Get a recommendation', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'DET overview', href: '/duolingo-english-test-ethiopia' },
       breadcrumbs: crumbs(locale, 'DET vs IELTS', '/duolingo-vs-ielts'),
       sections: [
@@ -605,7 +605,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       title: 'Duolingo vs TOEFL — pick the right test for your applications',
       lede:
         'Duolingo vs TOEFL comes down to acceptance lists and timelines. Ethiopian students targeting US schools should verify each department — then choose the faster, cheaper option when DET is allowed.',
-      primaryCta: { label: 'Get a recommendation', href: '/#contact' },
+      primaryCta: { label: 'Get a recommendation', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'TOEFL in Ethiopia', href: '/toefl-in-ethiopia' },
       breadcrumbs: crumbs(locale, 'DET vs TOEFL', '/duolingo-vs-toefl'),
       sections: [

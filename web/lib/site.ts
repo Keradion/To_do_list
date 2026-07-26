@@ -3,16 +3,33 @@ const configuredPhone = process.env.NEXT_PUBLIC_BUSINESS_PHONE || '';
 const publicPhone =
   configuredPhone && configuredPhone !== PLACEHOLDER_PHONE ? configuredPhone : '';
 
+const STREET =
+  process.env.NEXT_PUBLIC_BUSINESS_STREET ||
+  'TM-5 Apartment Tower 2nd Floor, Behind Bole Mega Hintsa near to Bole Dembel';
+
+/** Book consultation / contact messaging */
+const TELEGRAM_CONSULT =
+  process.env.NEXT_PUBLIC_TELEGRAM_CONSULT ||
+  'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.';
+
+/** Brand / channel (giveaway, public profile) */
+const TELEGRAM_CHANNEL =
+  process.env.NEXT_PUBLIC_TELEGRAM_CHANNEL || 'https://t.me/linguatesting';
+
 export const siteConfig = {
   name: 'Lingua',
   legalName: 'Lingua English Proficiency Testing',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://linguatesting.com',
   formEndpoint: process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT || '',
-  telegram: 'https://t.me/linguatesting',
+  /** Primary contact CTA — book consultation & contact us */
+  telegram: TELEGRAM_CONSULT,
+  telegramHandle: '@linguatestingsupport',
+  telegramChannel: TELEGRAM_CHANNEL,
+  telegramChannelHandle: '@linguatesting',
+  /** Peer / study-abroad support (same support account, different prefills) */
   telegramSupport:
+    process.env.NEXT_PUBLIC_TELEGRAM_SUPPORT ||
     'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27m%20interested%20in%20peer%20support%20for%20study%20abroad%20(BSc%2C%20MSc%2C%20PhD%20%E2%80%94%20university%2C%20admission%2C%20visa).',
-  telegramChannel: 'https://t.me/linguatesting',
-  telegramHandle: '@linguatesting',
   gscVerification:
     process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
     'CllrIT6HTQX1einKO1lJUbFbAbTdslexg1-ZxtltnDM',
@@ -22,8 +39,7 @@ export const siteConfig = {
     phone: publicPhone,
     phoneHref: publicPhone.replace(/\s+/g, ''),
     email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || 'hello@linguatesting.com',
-    streetAddress:
-      process.env.NEXT_PUBLIC_BUSINESS_STREET || 'Bole Sub-city, Addis Ababa',
+    streetAddress: STREET,
     locality: 'Addis Ababa',
     country: 'ET',
     countryName: 'Ethiopia',

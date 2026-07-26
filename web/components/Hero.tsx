@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Dictionary } from '@/content/dictionaries';
 import { localePath, type Locale } from '@/lib/i18n';
+import { siteConfig } from '@/lib/site';
 
 export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary['hero'] }) {
   return (
@@ -38,7 +39,12 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary['hero'
 
           <div className="hero__actions">
             <div className="hero__cta-primary">
-              <a href="#contact" className="btn btn--teal">
+              <a
+                href={siteConfig.telegram}
+                className="btn btn--teal"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {dict.ctaPrimary}
               </a>
               {dict.ctaNote ? <p className="hero__cta-note">{dict.ctaNote}</p> : null}

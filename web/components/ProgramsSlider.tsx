@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/content/dictionaries';
 import { localePath, type Locale } from '@/lib/i18n';
+import { siteConfig } from '@/lib/site';
 
 export function ProgramsSlider({
   locale,
@@ -88,13 +89,23 @@ export function ProgramsSlider({
                           <Link href={giveaway} className="btn btn--teal">
                             {dict.winFree}
                           </Link>
-                          <a href="#contact" className="btn btn--outline">
+                          <a
+                            href={siteConfig.telegram}
+                            className="btn btn--outline"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
                             {dict.book}
                           </a>
                         </div>
                       ) : null}
                       {slide.actions === 'interest' ? (
-                        <a href="#contact" className="btn btn--outline">
+                        <a
+                          href={siteConfig.telegram}
+                          className="btn btn--outline"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
                           {dict.interest}
                         </a>
                       ) : null}

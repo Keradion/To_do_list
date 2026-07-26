@@ -416,7 +416,7 @@ function html(page) {
         </ul>
       </nav>
       <div class="nav__actions">
-        <a href="index.html#contact" class="btn btn--teal nav__cta--desktop">Book Consultation</a>
+        <a href="https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation." class="btn btn--teal nav__cta--desktop" target="_blank" rel="noopener noreferrer">Book Consultation</a>
       </div>
     </div>
   </header>
@@ -433,8 +433,8 @@ function html(page) {
       <h1 class="landing__title">${page.h1}</h1>
       <p class="landing__lede">${page.lede}</p>
       <div class="landing__actions">
-        <a href="index.html#contact" class="btn btn--teal">Book a free consultation</a>
-        <a href="https://t.me/linguatesting" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Message on Telegram</a>
+        <a href="https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation." class="btn btn--teal" target="_blank" rel="noopener noreferrer">Book a free consultation</a>
+        <a href="https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation." class="btn btn--outline" target="_blank" rel="noopener noreferrer">Message on Telegram</a>
       </div>
       ${sections}${faqHtml(page.faq)}
       <section class="landing__related">
@@ -451,8 +451,8 @@ function html(page) {
       </a>
       <p class="footer__tagline">Trusted English language proficiency services · Addis Ababa, Ethiopia</p>
       <address class="footer__nap">
-        <span class="footer__nap-line"><strong>Lingua</strong> · Bole Sub-city, Addis Ababa, Ethiopia</span>
-        <span class="footer__nap-line"><a href="mailto:hello@linguatesting.com">hello@linguatesting.com</a> · <a href="https://t.me/linguatesting">@linguatesting</a></span>
+        <span class="footer__nap-line"><strong>Lingua</strong> · TM-5 Apartment Tower 2nd Floor, Behind Bole Mega Hintsa near to Bole Dembel, Addis Ababa, Ethiopia</span>
+        <span class="footer__nap-line"><a href="mailto:hello@linguatesting.com">hello@linguatesting.com</a> · <a href="https://t.me/linguatestingsupport">@linguatestingsupport</a> · <a href="https://t.me/linguatesting">@linguatesting</a></span>
       </address>
       <p class="footer__partner">Consultancy, school, university, or travel agent? <a href="partners.html">See our partnership proposal →</a></p>
     </div>

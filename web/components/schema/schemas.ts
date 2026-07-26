@@ -19,7 +19,11 @@ const org = () => ({
   areaServed: { '@type': 'Country', name: siteConfig.business.countryName },
   ...(siteConfig.business.phone ? { telephone: siteConfig.business.phone } : {}),
   email: siteConfig.business.email,
-  sameAs: [siteConfig.telegram, siteConfig.business.gbpUrl].filter(Boolean),
+  sameAs: [
+    siteConfig.telegramChannel,
+    siteConfig.telegram,
+    siteConfig.business.gbpUrl,
+  ].filter(Boolean),
 });
 
 export function organizationSchema() {
@@ -67,7 +71,11 @@ export function localBusinessSchema() {
       opens: h.opens,
       closes: h.closes,
     })),
-    sameAs: [siteConfig.telegram, siteConfig.business.gbpUrl].filter(Boolean),
+    sameAs: [
+    siteConfig.telegramChannel,
+    siteConfig.telegram,
+    siteConfig.business.gbpUrl,
+  ].filter(Boolean),
     areaServed: { '@type': 'Country', name: siteConfig.business.countryName },
   };
 }

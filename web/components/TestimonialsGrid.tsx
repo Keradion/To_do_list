@@ -8,6 +8,7 @@ import {
   type Testimonial,
 } from '@/lib/testimonials';
 import { localePath, type Locale } from '@/lib/i18n';
+import { siteConfig } from '@/lib/site';
 
 function Stars({ rating, label }: { rating: number; label: string }) {
   return (
@@ -102,8 +103,6 @@ export function TestimonialsGrid({
           })}
         </ul>
 
-        <p className="testimonials__note">{dict.note}</p>
-
         <div className="testimonials__cta">
           {showViewAll ? (
             <Link
@@ -123,7 +122,12 @@ export function TestimonialsGrid({
             {dict.googleCta}
           </a>
           {pageMode ? (
-            <a href={`${localePath(locale, '/')}#contact`} className="btn btn--teal">
+            <a
+              href={siteConfig.telegram}
+              className="btn btn--teal"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {dict.book}
             </a>
           ) : null}

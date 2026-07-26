@@ -71,7 +71,13 @@ export function LandingPage({
           <p className="landing__lede">{content.lede}</p>
 
           <div className="landing__actions">
-            <a href={primaryHref} className="btn btn--teal">
+            <a
+              href={primaryHref}
+              className="btn btn--teal"
+              {...(primaryHref.startsWith('http')
+                ? { target: '_blank', rel: 'noopener noreferrer' }
+                : {})}
+            >
               {content.primaryCta.label}
             </a>
             {content.secondaryCta && secondaryHref ? (
@@ -172,7 +178,12 @@ export function LandingPage({
               <h2>{content.ctaCard.title}</h2>
               <p>{content.ctaCard.text}</p>
               <div className="landing__cta-card-actions">
-                <a href={`${localePath(locale, '/')}#contact`} className="btn btn--teal">
+                <a
+                  href={siteConfig.telegram}
+                  className="btn btn--teal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {content.ctaCard.primary}
                 </a>
                 {content.ctaCard.secondary ? (

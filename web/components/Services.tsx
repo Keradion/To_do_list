@@ -1,4 +1,5 @@
 import type { Dictionary } from '@/content/dictionaries';
+import { siteConfig } from '@/lib/site';
 
 const icons: Record<string, string> = {
   purchase: '/assets/icons/service-purchase.svg',
@@ -77,7 +78,12 @@ export function Services({ dict }: { dict: Dictionary['services'] }) {
 
         <div className="services__cta">
           <div className="services__cta-primary">
-            <a href="#contact" className="btn btn--teal">
+            <a
+              href={siteConfig.telegram}
+              className="btn btn--teal"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {dict.cta}
             </a>
             {dict.ctaNote ? <p className="services__cta-note">{dict.ctaNote}</p> : null}

@@ -14,7 +14,6 @@ export type Testimonial = {
 /**
  * Verified Google reviews for Duolingo Test Center Addis Ababa
  * (https://share.google/AAtiVL2e7tSXXCpJY → Maps place /g/11mzpdmmbs).
- * Older brand / personal trainer names in quotes replaced with Lingua.
  * Excludes owner-reply scrapes and hostile dispute posts.
  */
 export const allTestimonials: Testimonial[] = [

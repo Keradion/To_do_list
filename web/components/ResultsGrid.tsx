@@ -3,12 +3,9 @@
 import Link from 'next/link';
 import { useRef, useState } from 'react';
 import type { Dictionary } from '@/content/dictionaries';
-import {
-  allResults,
-  formatViewAllLabel,
-  type ResultItem,
-} from '@/lib/results';
+import { allResults, formatViewAllLabel, type ResultItem } from '@/lib/results';
 import { localePath, type Locale } from '@/lib/i18n';
+import { siteConfig } from '@/lib/site';
 
 export function ResultsGrid({
   locale,
@@ -145,8 +142,10 @@ export function ResultsGrid({
             </Link>
           ) : null}
           <a
-            href={pageMode ? `${localePath(locale, '/')}#contact` : '#contact'}
+            href={siteConfig.telegram}
             className={`btn ${showViewAll ? 'btn--outline' : 'btn--teal'}`}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             {dict.book}
           </a>

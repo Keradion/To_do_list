@@ -1,4 +1,5 @@
 import type { Dictionary } from '@/content/dictionaries';
+import { siteConfig } from '@/lib/site';
 
 const stageIcons = [
   <svg key="1" className="path__icon" viewBox="0 0 24 24" fill="none">
@@ -87,7 +88,12 @@ export function Path({ dict }: { dict: Dictionary['path'] }) {
         </div>
 
         <div className="path__cta">
-          <a href="#contact" className="btn btn--teal">
+          <a
+            href={siteConfig.telegram}
+            className="btn btn--teal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {dict.ctaPrimary}
           </a>
           <a href="#programs" className="btn btn--outline">

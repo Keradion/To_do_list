@@ -96,7 +96,12 @@ export function BlogPostView({
             <h2>{post.ctaCard.title}</h2>
             <p>{post.ctaCard.text}</p>
             <div className="landing__cta-card-actions">
-              <a href={`${localePath(locale, '/')}#contact`} className="btn btn--teal">
+              <a
+                href={siteConfig.telegram}
+                className="btn btn--teal"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {post.ctaCard.primary}
               </a>
               <a

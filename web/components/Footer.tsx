@@ -40,6 +40,10 @@ export function Footer({
             <a href={siteConfig.telegram} target="_blank" rel="noopener noreferrer">
               {siteConfig.telegramHandle}
             </a>
+            <span aria-hidden="true"> · </span>
+            <a href={siteConfig.telegramChannel} target="_blank" rel="noopener noreferrer">
+              {siteConfig.telegramChannelHandle}
+            </a>
           </span>
         </address>
         <p className="footer__partner">
