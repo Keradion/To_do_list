@@ -107,7 +107,7 @@ const pages = [
     description:
       'Duolingo English Test in Ethiopia 2026: official fee $70 USD. Lingua Package 13,500 ETB includes 24-hour results (vs 48), exclusive DET prep material, internet, laptop, secondary camera, and pre-test setup in Addis Ababa.',
     h1: 'Duolingo English Test in Ethiopia (2026)',
-    lede: 'Compare the official fee with the full Lingua Package in Birr — built for students in Addis Ababa who need a complete exam-day setup and faster results.',
+    lede: 'Choose the Lingua Package for a smoother Duolingo English Test experience in Addis Ababa, with a complete exam-day setup and faster results.',
     productOffer: true,
     facts: [
       ['Official Fee', '$70 USD'],
@@ -118,16 +118,16 @@ const pages = [
     sections: [
       [
         'What’s included in the Lingua Package',
-        'Everything below is included when you take the Duolingo English Test through Lingua in Addis Ababa:',
+        'Your Lingua Package includes everything you need for test day in Addis Ababa:',
         INCLUDED_WITH_LINGUA,
       ],
       [
-        'Why the Lingua Package in Birr',
-        'The official Duolingo fee is $70 USD. The Lingua Package is 13,500 ETB and covers the exam path locally — room, devices, connection, setup help, exclusive prep material, and 24-hour result delivery instead of the typical 48 hours.',
+        'Why students choose the Lingua Package',
+        'The official Duolingo fee is $70 USD. The Lingua Package is 13,500 ETB and gives you a smoother, all-in-one path in Addis Ababa: room, devices, internet, setup support, exclusive preparation material, and 24-hour result delivery instead of the typical 48-hour wait.',
       ],
       [
-        'DET cost in Addis Ababa',
-        'Students searching for Duolingo English Test price in Ethiopia or Addis Ababa get a clear Birr package: 13,500 ETB with internet, laptop, secondary camera, pre-test setup support, exclusive DET preparation material, and 24-hour results.',
+        'A complete test-day setup in Addis Ababa',
+        'With Lingua, the 13,500 ETB package brings everything together in one place: internet, laptop, secondary camera, pre-test setup support, exclusive DET preparation material, and 24-hour results.',
       ],
     ],
     faq: [
@@ -571,3 +571,6 @@ for (const file of ['landing.css', 'breadcrumbs.css', 'mobile.css']) {
     console.log('copied', file);
   }
 }
+
+
+
