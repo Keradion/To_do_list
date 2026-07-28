@@ -260,7 +260,7 @@ const en = {
       },
       {
         q: 'How much does the Duolingo English Test cost?',
-        a: 'In Ethiopia the Duolingo English Test is about 13,500 Birr (ETB) / $70 USD through Lingua in Addis Ababa. Included: secure exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book.',
+        a: 'Official fee $70 USD. Lingua Package 13,500 ETB includes 24-hour results (vs typical 48), exclusive DET preparation material, high-speed internet, laptop, secondary camera, pre-test setup support, and a secure exam room in Addis Ababa.',
       },
       {
         q: 'What services does Lingua provide?',

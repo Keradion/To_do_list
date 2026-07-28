@@ -10,20 +10,22 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
 
 const INCLUDED_WITH_LINGUA = [
-  '24-hour result delivery included',
-  'Secure exam room included',
-  'High-speed internet included',
-  'Pre-exam setup support included',
-  'Free exclusive DET preparation book included',
+  '24-hour result delivery (vs typical 48 hours)',
+  'Exclusive DET preparation material',
+  'High-speed internet',
+  'Laptop',
+  'Secondary camera',
+  'Pre-test setup support',
+  'Secure exam room',
 ];
 
 const DET_PRICE =
-  'In Ethiopia the Duolingo English Test is about 13,500 Birr (ETB) / $70 USD through Lingua in Addis Ababa. That path includes a secure exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book.';
+  'Duolingo English Test in Ethiopia (2026): official fee $70 USD. Lingua Package is 13,500 ETB and includes 24-hour result delivery (vs typical 48 hours), exclusive DET preparation material, high-speed internet, laptop, secondary camera, pre-test setup support, and a secure exam room in Addis Ababa.';
 
 const sharedDetFaq = [
   [
     'Can I take the Duolingo English Test in Ethiopia in 2026?',
-    'Yes. You can sit the DET at home if your room and internet meet Duolingo’s rules, or in Lingua’s secure exam room in Addis Ababa with high-speed internet and power backup.',
+    'Yes. You can sit the DET at home if your room and internet meet Duolingo’s rules, or in Lingua’s secure exam room in Addis Ababa with high-speed internet, laptop, secondary camera, and pre-test setup support.',
   ],
   [
     'How much does the Duolingo English Test cost in Ethiopia in 2026?',
@@ -31,7 +33,7 @@ const sharedDetFaq = [
   ],
   [
     'How fast are DET results with Lingua?',
-    'When you purchase the Duolingo English Test through Lingua, result delivery is typically within 24 hours.',
+    'With the Lingua Package, result delivery is typically within 24 hours — faster than the typical 48-hour wait.',
   ],
 ];
 
@@ -101,44 +103,46 @@ const pages = [
   },
   {
     slug: 'duolingo-english-test-price-ethiopia',
-    title: 'Duolingo English Test Price in Birr Ethiopia (13,500 ETB) | Lingua',
+    title: 'Duolingo English Test Price Ethiopia 13,500 ETB | Lingua Package',
     description:
-      'Duolingo English Test price in Ethiopia 2026: about 13,500 Birr ($70). Includes exam room, high-speed internet, pre-exam setup, 24-hour results, and a free exclusive DET preparation book in Addis Ababa.',
-    h1: 'Duolingo English Test price in Ethiopia 2026 — 13,500 Birr ($70)',
-    lede: 'Looking for the Duolingo English Test price in Birr? Through Lingua in Addis Ababa, plan on about 13,500 Birr (ETB) / $70 USD — with exam room, internet, pre-exam setup, 24-hour results, and a free exclusive DET preparation book included.',
+      'Duolingo English Test in Ethiopia 2026: official fee $70 USD. Lingua Package 13,500 ETB includes 24-hour results (vs 48), exclusive DET prep material, internet, laptop, secondary camera, and pre-test setup in Addis Ababa.',
+    h1: 'Duolingo English Test in Ethiopia (2026)',
+    lede: 'Compare the official fee with the full Lingua Package in Birr — built for students in Addis Ababa who need a complete exam-day setup and faster results.',
     productOffer: true,
+    facts: [
+      ['Official Fee', '$70 USD'],
+      ['Lingua Package', '13,500 ETB'],
+      ['Duration', '1 hour'],
+      ['Results', '24 hours (vs typical 48 hours)'],
+    ],
     sections: [
       [
-        'What’s included with Lingua',
-        'When you take the Duolingo English Test through Lingua in Addis Ababa, Ethiopia, your path covers more than the exam fee alone:',
+        'What’s included in the Lingua Package',
+        'Everything below is included when you take the Duolingo English Test through Lingua in Addis Ababa:',
         INCLUDED_WITH_LINGUA,
       ],
       [
-        'Duolingo English Test price in Birr (ETB)',
-        'In Ethiopia, students typically budget about 13,500 Birr for the Duolingo English Test with Lingua. That is the local equivalent of Duolingo’s $70 USD exam fee, and it comes with the inclusions listed above. Confirm the exact Birr amount at purchase time if your bank or payment provider applies a slightly different rate.',
+        'Why the Lingua Package in Birr',
+        'The official Duolingo fee is $70 USD. The Lingua Package is 13,500 ETB and covers the exam path locally — room, devices, connection, setup help, exclusive prep material, and 24-hour result delivery instead of the typical 48 hours.',
       ],
       [
         'DET cost in Addis Ababa',
-        'At Lingua’s Addis Ababa location, you sit in a dedicated exam room on high-speed internet, get pre-exam setup support before you start, receive a free exclusive DET preparation book, and typically get results within 24 hours after purchase through us.',
-      ],
-      [
-        'Why students choose this path',
-        'You avoid piecing together a room, connection, setup help, study material, and result timing on your own. One clear price in Birr, one team in Addis Ababa, and a complete exam-day flow.',
+        'Students searching for Duolingo English Test price in Ethiopia or Addis Ababa get a clear Birr package: 13,500 ETB with internet, laptop, secondary camera, pre-test setup support, exclusive DET preparation material, and 24-hour results.',
       ],
     ],
     faq: [
       sharedDetFaq[1],
       [
-        'How much is the Duolingo English Test in Birr?',
-        'Budget about 13,500 Birr (ETB) for the Duolingo English Test through Lingua in Ethiopia — matching Duolingo’s $70 USD fee, with exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book included.',
+        'How much is the Lingua Package in Birr?',
+        'The Lingua Package is 13,500 ETB. The official Duolingo English Test fee is $70 USD. The package includes 24-hour result delivery (vs typical 48 hours), exclusive DET preparation material, high-speed internet, laptop, secondary camera, pre-test setup support, and a secure exam room.',
       ],
       [
-        'How much does the DET cost in Addis Ababa?',
-        'In Addis Ababa, plan on about 13,500 Birr / $70 USD through Lingua, including the secure exam room, high-speed internet, pre-exam setup support, 24-hour results, and a free exclusive DET preparation book.',
+        'What is included in the 13,500 ETB Lingua Package?',
+        'Included: 24-hour result delivery (vs typical 48 hours), exclusive DET preparation material, high-speed internet, laptop, secondary camera, pre-test setup support, and a secure exam room in Addis Ababa.',
       ],
       [
-        'What is included with the 13,500 Birr / $70 path at Lingua?',
-        'Included: 24-hour result delivery, a secure exam room, high-speed internet, pre-exam setup support, and a free exclusive DET preparation book.',
+        'Are results 24 hours or 48 hours with Lingua?',
+        'With the Lingua Package, results are typically delivered in 24 hours — not the typical 48-hour wait.',
       ],
       sharedDetFaq[2],
     ],
@@ -373,25 +377,28 @@ function productOfferSchema(canonical) {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Duolingo English Test (official exam fee)",
-    "description": "Duolingo English Test in Ethiopia through Lingua Addis Ababa: about 13,500 Birr (ETB) / $70 USD, including exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book.",
-    "brand": { "@type": "Brand", "name": "Duolingo" },
+    "name": "Lingua Package — Duolingo English Test Ethiopia",
+    "description": "Duolingo English Test in Ethiopia (2026). Official fee $70 USD. Lingua Package 13,500 ETB includes 24-hour results (vs typical 48), exclusive DET preparation material, high-speed internet, laptop, secondary camera, pre-test setup support, and a secure exam room in Addis Ababa.",
+    "brand": { "@type": "Brand", "name": "Lingua" },
     "url": "${canonical}",
     "offers": [
       {
         "@type": "Offer",
+        "name": "Lingua Package",
         "price": "13500",
         "priceCurrency": "ETB",
         "availability": "https://schema.org/InStock",
         "url": "${canonical}",
-        "description": "DET through Lingua in Ethiopia — exam room, internet, pre-exam setup, 24-hour results, and free exclusive prep book included"
+        "description": "Lingua Package 13,500 ETB — 24h results, exclusive DET prep material, internet, laptop, secondary camera, pre-test setup, exam room"
       },
       {
         "@type": "Offer",
+        "name": "Official Duolingo Fee",
         "price": "70",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "url": "${canonical}",
-        "description": "DET through Lingua — USD equivalent with inclusions"
+        "description": "Official Duolingo English Test fee"
       }
     ]
   }
@@ -415,6 +422,22 @@ ${items}
       </section>`;
 }
 
+function renderFacts(facts) {
+  if (!facts?.length) return '';
+  const rows = facts
+    .map(
+      ([label, value]) => `        <div class="landing__fact">
+          <dt>${label}</dt>
+          <dd>${value}</dd>
+        </div>`
+    )
+    .join('\n');
+  return `
+      <dl class="landing__facts" aria-label="DET package snapshot">
+${rows}
+      </dl>`;
+}
+
 function renderSection(section) {
   const [h, p, list] = section;
   const listHtml =
@@ -431,6 +454,7 @@ function html(page) {
     .map(([label, href]) => `<li><a href="${href}">${label}</a></li>`)
     .join('\n');
   const h1Safe = page.h1.replace(/"/g, '');
+  const factsHtml = renderFacts(page.facts);
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -500,6 +524,7 @@ function html(page) {
   <main class="landing">
     <div class="landing__inner">
       <h1 class="landing__title">${page.h1}</h1>
+      ${factsHtml}
       <p class="landing__lede">${page.lede}</p>
       <div class="landing__actions">
         <a href="https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation." class="btn btn--teal" target="_blank" rel="noopener noreferrer">Book a free consultation</a>

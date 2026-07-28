@@ -68,6 +68,18 @@ export function LandingPage({
         <div className="landing__inner">
           <p className="landing__eyebrow">{content.eyebrow}</p>
           <h1 className="landing__title">{content.title}</h1>
+
+          {content.stats && content.stats.length > 0 ? (
+            <dl className="landing__facts" aria-label="Package snapshot">
+              {content.stats.map((s) => (
+                <div className="landing__fact" key={`${s.label}-${s.strong}`}>
+                  <dt>{s.label}</dt>
+                  <dd>{s.strong}</dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
+
           <p className="landing__lede">{content.lede}</p>
 
           <div className="landing__actions">
@@ -86,17 +98,6 @@ export function LandingPage({
               </Link>
             ) : null}
           </div>
-
-          {content.stats && content.stats.length > 0 ? (
-            <div className="landing__stats">
-              {content.stats.map((s) => (
-                <div className="landing__stat" key={s.strong}>
-                  <strong>{s.strong}</strong>
-                  <span>{s.label}</span>
-                </div>
-              ))}
-            </div>
-          ) : null}
 
           {content.sections.map((section, idx) => (
             <section className="landing__section" key={idx}>
