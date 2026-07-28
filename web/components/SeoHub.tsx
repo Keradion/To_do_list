@@ -4,7 +4,7 @@ import { localePath, type Locale } from '@/lib/i18n';
 const links = [
   { href: '/duolingo-english-test-ethiopia', label: 'Duolingo English Test in Ethiopia' },
   { href: '/duolingo-test-center-addis-ababa', label: 'DET test center — Addis Ababa' },
-  { href: '/duolingo-english-test-price-ethiopia', label: 'DET price in Ethiopia' },
+  { href: '/duolingo-english-test-price-ethiopia', label: 'DET price in Birr (Ethiopia)' },
   { href: '/duolingo-test-preparation', label: 'DET preparation' },
   { href: '/duolingo-test-materials', label: 'DET materials & practice' },
   { href: '/duolingo-vs-ielts', label: 'Duolingo vs IELTS' },

@@ -9,7 +9,7 @@ const org = () => ({
   url: siteConfig.url,
   logo: `${siteConfig.url}/assets/logos/lingua-horizontal.svg`,
   description:
-    'Duolingo English Test preparation, purchase, and exam-room support in Addis Ababa, Ethiopia (2026). Official DET fee $70. ~24 hour results when purchased through Lingua.',
+    'Duolingo English Test preparation, purchase, and exam-room support in Addis Ababa, Ethiopia (2026). About 13,500 Birr ($70 USD) with exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book included.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: siteConfig.business.streetAddress,

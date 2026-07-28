@@ -9,6 +9,17 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
 
+const INCLUDED_WITH_LINGUA = [
+  '24-hour result delivery included',
+  'Secure exam room included',
+  'High-speed internet included',
+  'Pre-exam setup support included',
+  'Free exclusive DET preparation book included',
+];
+
+const DET_PRICE =
+  'In Ethiopia the Duolingo English Test is about 13,500 Birr (ETB) / $70 USD through Lingua in Addis Ababa. That path includes a secure exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book.';
+
 const sharedDetFaq = [
   [
     'Can I take the Duolingo English Test in Ethiopia in 2026?',
@@ -16,11 +27,11 @@ const sharedDetFaq = [
   ],
   [
     'How much does the Duolingo English Test cost in Ethiopia in 2026?',
-    'The official DET fee is $70 USD per attempt (set by Duolingo). Lingua’s prep, purchase help, and exam-room support are quoted in a free consultation.',
+    DET_PRICE,
   ],
   [
     'How fast are DET results with Lingua?',
-    'Standard DET results often arrive in about 48 hours. When the test is purchased through Lingua, results typically arrive in about 24 hours.',
+    'When you purchase the Duolingo English Test through Lingua, result delivery is typically within 24 hours.',
   ],
 ];
 
@@ -29,21 +40,21 @@ const pages = [
     slug: 'duolingo-english-test-ethiopia',
     title: 'Duolingo English Test in Ethiopia | Lingua Addis Ababa',
     description:
-      'Duolingo English Test in Ethiopia 2026: prep, purchase, and exam room in Addis Ababa. ~24 hr results with Lingua. Official DET fee $70.',
+      'Duolingo English Test in Ethiopia 2026: prep, purchase, and exam room in Addis Ababa. About 13,500 Birr ($70) with internet, setup support, 24-hour results, and a free exclusive DET prep book.',
     h1: 'Duolingo English Test in Ethiopia (2026) — prep, purchase & exam room',
-    lede: 'Looking for the Duolingo English Test in Ethiopia in 2026? Lingua in Addis Ababa helps you prepare 1:1, buy the official $70 DET securely, and sit it in a reliable exam room — with results typically in about 24 hours when you purchase through us.',
+    lede: 'Looking for the Duolingo English Test in Ethiopia in 2026? Lingua in Addis Ababa helps you prepare 1:1, buy the official DET (~13,500 Birr / $70) securely, and sit it in a reliable exam room — with high-speed internet, pre-exam setup support, 24-hour results, and a free exclusive DET preparation book included.',
     sections: [
       [
         'DET in Ethiopia in 2026 — key facts',
-        'Official fee $70 USD. Sit at home or in Lingua’s Addis Ababa exam room. 1:1 prep since 2022. ~24 hr results when purchased through Lingua. Free monthly DET from Sep 2026 after eligibility filter + identity check + random draw.',
+        'Official fee about 13,500 Birr ($70 USD) through Lingua — with exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book included. Sit in Lingua’s Addis Ababa exam room. 1:1 prep since 2022. Free monthly DET from Sep 2026 after eligibility filter + identity check + random draw.',
       ],
       [
         'What is the Duolingo English Test?',
-        'The DET is a computer-adaptive English exam accepted by 5,000+ universities. It takes about one hour and costs $70 — usually far less than IELTS or TOEFL.',
+        'The DET is a computer-adaptive English exam accepted by 5,000+ universities. It takes about one hour and costs $70 USD (about 13,500 Birr in Ethiopia) — usually far less than IELTS or TOEFL.',
       ],
       [
         'How Lingua helps',
-        'Secure test purchase, quiet exam room with strong internet and power backup, 1:1 prep for the adaptive format, and ~24 hr results when you buy through Lingua.',
+        'Secure test purchase, quiet exam room with strong internet and power backup, pre-exam setup support, a free exclusive DET preparation book, and 24-hour result delivery when you buy through Lingua.',
       ],
       ['Your path', 'Consultation → 1:1 prep → purchase & schedule → exam room → certificate.'],
     ],
@@ -59,9 +70,9 @@ const pages = [
     slug: 'duolingo-test-center-addis-ababa',
     title: 'Duolingo Test Center Addis Ababa 2026 | Lingua Exam Room',
     description:
-      'Duolingo English Test room in Addis Ababa 2026 — high-speed internet, power backup, quiet proctored environment at Lingua.',
+      'Duolingo English Test center / exam room in Addis Ababa, Ethiopia 2026 — high-speed internet, power backup, quiet proctored room. Official DET ~13,500 Birr ($70).',
     h1: 'Duolingo test center in Addis Ababa (2026) — secure exam room',
-    lede: 'Need a Duolingo test center in Addis Ababa in 2026? Lingua provides a quiet exam room with high-speed internet and power backup so connectivity never ends your session early.',
+    lede: 'Need a Duolingo test center in Addis Ababa, Ethiopia in 2026? Lingua provides a quiet exam room with high-speed internet and power backup so connectivity never ends your session early. Official DET fee is $70 USD (~13,500 Birr).',
     sections: [
       [
         'Why a dedicated room',
@@ -90,32 +101,50 @@ const pages = [
   },
   {
     slug: 'duolingo-english-test-price-ethiopia',
-    title: 'Duolingo English Test Price Ethiopia ($70) | Lingua',
+    title: 'Duolingo English Test Price in Birr Ethiopia (13,500 ETB) | Lingua',
     description:
-      'Duolingo English Test price Ethiopia 2026: official fee $70 USD. Lingua adds prep, purchase help, and exam-room support in Addis Ababa.',
-    h1: 'Duolingo English Test price in Ethiopia 2026 ($70 + Lingua support)',
-    lede: 'In 2026 the official Duolingo English Test price is $70 USD. Lingua’s prep and room support in Addis Ababa are separate — quoted clearly in a free consultation.',
+      'Duolingo English Test price in Ethiopia 2026: about 13,500 Birr ($70). Includes exam room, high-speed internet, pre-exam setup, 24-hour results, and a free exclusive DET preparation book in Addis Ababa.',
+    h1: 'Duolingo English Test price in Ethiopia 2026 — 13,500 Birr ($70)',
+    lede: 'Looking for the Duolingo English Test price in Birr? Through Lingua in Addis Ababa, plan on about 13,500 Birr (ETB) / $70 USD — with exam room, internet, pre-exam setup, 24-hour results, and a free exclusive DET preparation book included.',
+    productOffer: true,
     sections: [
-      ['Official fee', 'Duolingo charges $70 per attempt. IELTS/TOEFL are often $200+.'],
       [
-        'What Lingua adds',
-        '1:1 prep, secure purchase and scheduling, and a reliable exam room in Addis Ababa.',
+        'What’s included with Lingua',
+        'When you take the Duolingo English Test through Lingua in Addis Ababa, Ethiopia, your path covers more than the exam fee alone:',
+        INCLUDED_WITH_LINGUA,
       ],
       [
-        'Faster results',
-        'Purchase through Lingua typically means ~24 hr results vs ~48 hr standard.',
+        'Duolingo English Test price in Birr (ETB)',
+        'In Ethiopia, students typically budget about 13,500 Birr for the Duolingo English Test with Lingua. That is the local equivalent of Duolingo’s $70 USD exam fee, and it comes with the inclusions listed above. Confirm the exact Birr amount at purchase time if your bank or payment provider applies a slightly different rate.',
+      ],
+      [
+        'DET cost in Addis Ababa',
+        'At Lingua’s Addis Ababa location, you sit in a dedicated exam room on high-speed internet, get pre-exam setup support before you start, receive a free exclusive DET preparation book, and typically get results within 24 hours after purchase through us.',
+      ],
+      [
+        'Why students choose this path',
+        'You avoid piecing together a room, connection, setup help, study material, and result timing on your own. One clear price in Birr, one team in Addis Ababa, and a complete exam-day flow.',
       ],
     ],
     faq: [
       sharedDetFaq[1],
       [
-        'Are Lingua prep and exam-room fees included in the $70?',
-        'No. The $70 is Duolingo’s official exam fee. Lingua’s preparation, purchase help, and exam-room support are separate and quoted in a free consultation.',
+        'How much is the Duolingo English Test in Birr?',
+        'Budget about 13,500 Birr (ETB) for the Duolingo English Test through Lingua in Ethiopia — matching Duolingo’s $70 USD fee, with exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book included.',
+      ],
+      [
+        'How much does the DET cost in Addis Ababa?',
+        'In Addis Ababa, plan on about 13,500 Birr / $70 USD through Lingua, including the secure exam room, high-speed internet, pre-exam setup support, 24-hour results, and a free exclusive DET preparation book.',
+      ],
+      [
+        'What is included with the 13,500 Birr / $70 path at Lingua?',
+        'Included: 24-hour result delivery, a secure exam room, high-speed internet, pre-exam setup support, and a free exclusive DET preparation book.',
       ],
       sharedDetFaq[2],
     ],
     links: [
       ['DET overview', 'duolingo-english-test-ethiopia.html'],
+      ['Test center Addis Ababa', 'duolingo-test-center-addis-ababa.html'],
       ['Giveaway', 'giveaway.html'],
     ],
   },
@@ -206,7 +235,7 @@ const pages = [
       ],
       [
         'Should I take IELTS or the Duolingo English Test?',
-        'Choose IELTS if a required school or visa lists IELTS only. Choose DET when accepted — it is usually faster and costs $70.',
+        'Choose IELTS if a required school or visa lists IELTS only. Choose DET when accepted — it is usually faster and costs about 13,500 Birr ($70).',
       ],
       sharedDetFaq[1],
     ],
@@ -236,7 +265,7 @@ const pages = [
       ],
       [
         'Should I take TOEFL or the Duolingo English Test?',
-        'If any dream program is TOEFL-only, plan TOEFL. If your list accepts DET, it is usually faster and cheaper at $70.',
+        'If any dream program is TOEFL-only, plan TOEFL. If your list accepts DET, it is usually faster and cheaper at about 13,500 Birr ($70).',
       ],
       sharedDetFaq[0],
     ],
@@ -251,7 +280,7 @@ const pages = [
     description:
       'Compare Duolingo English Test vs IELTS on cost, speed, format, and university acceptance for applicants in Ethiopia.',
     h1: 'Duolingo vs IELTS — which should Ethiopian students take?',
-    lede: 'Pick based on university acceptance, cost ($70 vs often $200+), speed, and format — not marketing hype.',
+    lede: 'Pick based on university acceptance, cost (~13,500 Birr / $70 vs often $200+), speed, and format — not marketing hype.',
     sections: [
       ['Choose DET if', 'Programs accept DET, you need speed, and budget matters.'],
       ['Choose IELTS if', 'A must-have school or visa lists IELTS only.'],
@@ -259,7 +288,7 @@ const pages = [
     faq: [
       [
         'Is the Duolingo English Test cheaper than IELTS in 2026?',
-        'Yes. The official DET fee is $70 USD. IELTS is often $200 or more depending on the center.',
+        'Yes. The official DET fee is about 13,500 Birr ($70 USD). IELTS is often $200 or more depending on the center.',
       ],
       [
         'Which test should Ethiopian students take?',
@@ -289,7 +318,7 @@ const pages = [
     faq: [
       [
         'Is Duolingo English Test accepted instead of TOEFL?',
-        'Often yes, but not always. Confirm each department. When DET is accepted it is usually faster and costs $70.',
+        'Often yes, but not always. Confirm each department. When DET is accepted it is usually faster and costs about 13,500 Birr ($70).',
       ],
       [
         'Does Lingua prep for both tests in 2026?',
@@ -337,6 +366,38 @@ ${entities}
   </script>`;
 }
 
+function productOfferSchema(canonical) {
+  return `
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Duolingo English Test (official exam fee)",
+    "description": "Duolingo English Test in Ethiopia through Lingua Addis Ababa: about 13,500 Birr (ETB) / $70 USD, including exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book.",
+    "brand": { "@type": "Brand", "name": "Duolingo" },
+    "url": "${canonical}",
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "13500",
+        "priceCurrency": "ETB",
+        "availability": "https://schema.org/InStock",
+        "url": "${canonical}",
+        "description": "DET through Lingua in Ethiopia — exam room, internet, pre-exam setup, 24-hour results, and free exclusive prep book included"
+      },
+      {
+        "@type": "Offer",
+        "price": "70",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "${canonical}",
+        "description": "DET through Lingua — USD equivalent with inclusions"
+      }
+    ]
+  }
+  </script>`;
+}
+
 function faqHtml(faq) {
   if (!faq?.length) return '';
   const items = faq
@@ -354,14 +415,18 @@ ${items}
       </section>`;
 }
 
+function renderSection(section) {
+  const [h, p, list] = section;
+  const listHtml =
+    Array.isArray(list) && list.length
+      ? `\n<ul class="landing__list">\n${list.map((item) => `  <li>${item}</li>`).join('\n')}\n</ul>`
+      : '';
+  return `<section class="landing__section"><h2 class="landing__section-title">${h}</h2><p>${p}</p>${listHtml}</section>`;
+}
+
 function html(page) {
   const canonical = `https://linguatesting.com/${page.slug}.html`;
-  const sections = page.sections
-    .map(
-      ([h, p]) =>
-        `<section class="landing__section"><h2 class="landing__section-title">${h}</h2><p>${p}</p></section>`
-    )
-    .join('\n');
+  const sections = page.sections.map(renderSection).join('\n');
   const related = page.links
     .map(([label, href]) => `<li><a href="${href}">${label}</a></li>`)
     .join('\n');
@@ -375,7 +440,11 @@ function html(page) {
   <meta name="description" content="${page.description}" />
   <title>${page.title}</title>
   <link rel="canonical" href="${canonical}" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/logos/favicon-48.png" type="image/png" sizes="48x48" />
+  <link rel="icon" href="assets/logos/favicon-192.png" type="image/png" sizes="192x192" />
   <link rel="icon" href="assets/logos/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png" sizes="180x180" />
   <link rel="alternate" hreflang="en" href="${canonical}" />
   <link rel="alternate" hreflang="x-default" href="${canonical}" />
   <link rel="alternate" type="text/plain" title="LLM brief" href="https://linguatesting.com/llms.txt" />
@@ -398,7 +467,7 @@ function html(page) {
     {"@type":"ListItem","position":1,"name":"Home","item":"https://linguatesting.com/"},
     {"@type":"ListItem","position":2,"name":"${h1Safe}","item":"${canonical}"}
   ]}
-  </script>${faqSchema(page.faq)}
+  </script>${faqSchema(page.faq)}${page.productOffer ? productOfferSchema(canonical) : ''}
 </head>
 <body>
   <header class="nav">

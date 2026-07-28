@@ -6,7 +6,7 @@ const en = {
   meta: {
     homeTitle: 'Duolingo English Test Ethiopia 2026 | Lingua Addis Ababa',
     homeDescription:
-      'Duolingo English Test in Ethiopia 2026: 1:1 prep, secure purchase, and exam room in Addis Ababa. ~24 hr results with Lingua. Official DET fee $70 USD.',
+      'Duolingo English Test in Ethiopia 2026: exam room, internet, setup support, 24-hour results, and a free exclusive DET prep book in Addis Ababa. About 13,500 Birr ($70).',
     giveawayTitle: 'Free Duolingo English Test Giveaway Ethiopia 2026 | Lingua',
     giveawayDescription:
       'Enter Lingua’s free Duolingo English Test giveaway in Ethiopia. Eligible entries are reviewed, identity-verified, then selected at random — one winner each month from September 2026.',
@@ -21,7 +21,7 @@ const en = {
       '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription:
-      '2026 answers: DET price in Ethiopia ($70), Addis Ababa test room, prep since 2022, ~24 hr results, and the monthly free DET giveaway.',
+      '2026 answers: DET price in Ethiopia (~13,500 Birr / $70), Addis Ababa test room, prep since 2022, ~24 hr results, and the monthly free DET giveaway.',
   },
   nav: {
     ariaMain: 'Main navigation',
@@ -260,7 +260,7 @@ const en = {
       },
       {
         q: 'How much does the Duolingo English Test cost?',
-        a: 'The official DET fee is $70 USD in 2026. Lingua’s prep, purchase help, and exam-room support are quoted in a free consultation so you know the full path before you start.',
+        a: 'In Ethiopia the Duolingo English Test is about 13,500 Birr (ETB) / $70 USD through Lingua in Addis Ababa. Included: secure exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book.',
       },
       {
         q: 'What services does Lingua provide?',
@@ -643,7 +643,7 @@ const am: Dictionary = {
       },
       {
         q: 'የዱኦሊንጎ እንግሊዝኛ ፈተና ምን ያህል ያስከፍላል?',
-        a: 'ኦፊሴላዊው የDET ክፍያ በ2026 $70 ዶላር ነው። የሊንጉዋ ዝግጅት፣ የግዢ እርዳታ እና የፈተና ክፍል ድጋፍ በነጻ ምክክር ይጠቀሳሉ።',
+        a: 'በኢትዮጵያ በሊንጉዋ በኩል የDET ዋጋ ወደ 13,500 ብር (ETB) / $70 ዶላር ነው። የፈተና ክፍል፣ ፈጣን ኢንተርኔት፣ የቅድመ-ፈተና ዝግጅት ድጋፍ፣ በ24 ሰዓት ውጤት እና ነጻ ልዩ የDET ዝግጅት መጽሐፍ ይካተታሉ።',
       },
       {
         q: 'ሊንጉዋ ምን አገልግሎቶች ትሰጣለች?',
