@@ -9,7 +9,7 @@ const org = () => ({
   url: siteConfig.url,
   logo: `${siteConfig.url}/assets/logos/lingua-horizontal.svg`,
   description:
-    'Duolingo English Test preparation, purchase, and exam-room support in Addis Ababa, Ethiopia (2026). About 13,500 Birr ($70 USD) with exam room, high-speed internet, pre-exam setup support, 24-hour result delivery, and a free exclusive DET preparation book included.',
+    'Duolingo English Test preparation, purchase, and exam-room support in Addis Ababa, Ethiopia (2026). Lingua DET Package 14,500 ETB (Free prep material; Quiet room; Laptop; Internet; Pre-test setup support; 24-hour result delivery). Official Duolingo English Test fee is separate: $70 USD.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: siteConfig.business.streetAddress,
@@ -116,6 +116,39 @@ export function courseSchema({
         },
       },
     },
+  };
+}
+
+/** Lingua DET Package — separate from official DET exam fee. */
+export function packageOfferSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: 'Lingua DET Package',
+    description:
+      'Lingua DET Package in Addis Ababa, Ethiopia: 14,500 ETB. Includes: Free prep material; Quiet room; Laptop; Internet; Pre-test setup support; 24-hour result delivery. Official Duolingo English Test fee is separate: $70 USD.',
+    brand: { '@type': 'Brand', name: siteConfig.name },
+    url: `${siteConfig.url}/#det-price`,
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Lingua DET Package',
+        price: '14500',
+        priceCurrency: 'ETB',
+        availability: 'https://schema.org/InStock',
+        url: `${siteConfig.url}/#det-price`,
+        description:
+          'Free prep material; Quiet room; Laptop; Internet; Pre-test setup support; 24-hour result delivery',
+      },
+      {
+        '@type': 'Offer',
+        name: 'Official Duolingo English Test fee',
+        price: '70',
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+        description: 'Official Duolingo English Test exam fee — separate from the Lingua DET Package',
+      },
+    ],
   };
 }
 

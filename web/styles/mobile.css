@@ -78,6 +78,7 @@ iframe {
   .faq__contact-actions,
   .faq__more,
   .giveaway__cta-wrap,
+  .package__actions,
   .partners__cta-actions,
   .blog__cta-card .landing__cta-card-actions {
     display: flex;
@@ -95,6 +96,7 @@ iframe {
   .faq__contact-actions .btn,
   .faq__more .btn,
   .giveaway__cta-wrap .btn,
+  .package__actions .btn,
   .partners__cta-actions .btn,
   .blog__cta-card .btn {
     width: 100%;

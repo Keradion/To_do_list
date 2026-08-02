@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { getDictionary } from '@/content/dictionaries';
 import { PromoBar } from '@/components/PromoBar';
 import { Hero } from '@/components/Hero';
+import { PackagePrice } from '@/components/PackagePrice';
 import { GiveawayPromo } from '@/components/GiveawayPromo';
 import { Services } from '@/components/Services';
 import { Path } from '@/components/Path';
@@ -61,6 +62,7 @@ export default async function HomePage({
       <PromoBar locale={locale} dict={dict.promo} />
       <main>
         <Hero locale={locale} dict={dict.hero} />
+        <PackagePrice locale={locale} dict={dict.package} />
         <GiveawayPromo locale={locale} dict={dict.giveawayHome} />
         <Services dict={dict.services} />
         <Path dict={dict.path} />

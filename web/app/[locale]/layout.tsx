@@ -10,6 +10,7 @@ import '@/styles/fonts.css';
 import '@/styles/variables.css';
 import '@/styles/base.css';
 import '@/styles/hero.css';
+import '@/styles/package.css';
 import '@/styles/services.css';
 import '@/styles/path.css';
 import '@/styles/programs.css';
