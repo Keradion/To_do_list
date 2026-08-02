@@ -54,9 +54,19 @@ export const siteConfig = {
   },
 };
 
+/** Priority order mirrors GSC demand (highest volume / gaps first). */
 export const targetKeywords = [
-  'duolingo english test ethiopia 2026',
+  'duolingo english test price in ethiopia',
+  'duolingo english test in ethiopia',
+  'duolingo test price in ethiopia',
+  'duolingo english test center',
+  'duolingo test center',
   'duolingo english test',
+  'duolingo english test center addis ababa',
+  'det center',
+  'how much is det',
+  'toefl exam price in ethiopia',
+  'duolingo english test ethiopia 2026',
   'duolingo english test ethiopia',
   'duolingo test addis ababa',
   'duolingo english test price',
@@ -69,7 +79,6 @@ export const targetKeywords = [
   'duolingo test center addis ababa',
   'duolingo test center ethiopia',
   'duolingo test room addis ababa',
-  'duolingo english test ethiopia',
   'duolingo english test addis ababa',
   'duolingo english test preparation',
   'duolingo test preparation ethiopia',

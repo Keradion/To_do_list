@@ -33,10 +33,15 @@ export async function generateMetadata({
     locale,
     keywords: [
       'duolingo english test',
+      'duolingo english test in ethiopia',
+      'duolingo english test center',
+      'duolingo test price in ethiopia',
+      'duolingo english test price in ethiopia',
+      'duolingo test center',
+      'det center',
+      'how much is det',
       'duolingo english test ethiopia',
       'duolingo test center addis ababa',
-      'duolingo english test price',
-      'duolingo test preparation',
     ],
   });
 }

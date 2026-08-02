@@ -20,7 +20,10 @@ export type LandingRelated = { label: string; path: string };
 export type LandingContent = {
   eyebrow: string;
   title: string;
+  /** Optional SERP title; defaults to `{title} | Lingua`. */
+  metaTitle?: string;
   lede: string;
+  keywords?: string[];
   primaryCta: { label: string; href: string };
   secondaryCta?: { label: string; href: string };
   breadcrumbs: Crumb[];

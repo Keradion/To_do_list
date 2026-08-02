@@ -4,9 +4,9 @@ export type Dictionary = typeof en;
 
 const en = {
   meta: {
-    homeTitle: 'Duolingo English Test Ethiopia 2026 | Lingua Addis Ababa',
+    homeTitle: 'Duolingo English Test In Ethiopia (2026)',
     homeDescription:
-      'Duolingo English Test in Ethiopia 2026: exam room, internet, setup support, 24-hour results, and a free exclusive DET prep book in Addis Ababa. About 13,500 Birr ($70).',
+      'Duolingo English Test in Ethiopia (2026): take the Duolingo English Test at our DET test center in Addis Ababa. Price from ~13,500 Birr ($70) with exam room, internet, setup support, 24-hour results, and a free exclusive DET prep book.',
     giveawayTitle: 'Free Duolingo English Test Giveaway Ethiopia 2026 | Lingua',
     giveawayDescription:
       'Enter Lingua’s free Duolingo English Test giveaway in Ethiopia. Eligible entries are reviewed, identity-verified, then selected at random — one winner each month from September 2026.',
@@ -55,7 +55,7 @@ const en = {
     titleAccent: 'Duolingo English Test',
     titleAfter: '?',
     subtitle:
-      'We help you prep, buy the test securely, and sit it in a reliable exam room — so you walk in ready and get into the university you want.',
+      'Duolingo English Test prep, secure purchase, and a reliable exam room in Addis Ababa — so you walk in ready and get into the university you want.',
     location: '',
     ctaPrimary: 'Book a free consultation',
     ctaNote: 'Free · No pressure · Clear next step',
@@ -259,8 +259,8 @@ const en = {
         a: 'Yes. In 2026 you can sit the DET at home if your room and internet meet Duolingo’s rules, or in Lingua’s secure exam room in Addis Ababa with high-speed internet and power backup.',
       },
       {
-        q: 'How much does the Duolingo English Test cost?',
-        a: 'Official fee $70 USD. Lingua Package 13,500 ETB includes 24-hour results (vs typical 48), exclusive DET preparation material, high-speed internet, laptop, secondary camera, pre-test setup support, and a secure exam room in Addis Ababa.',
+        q: 'How much is DET / the Duolingo English Test price in Ethiopia?',
+        a: 'Duolingo English Test price in Ethiopia: official fee $70 USD. Lingua Package is 13,500 ETB and includes 24-hour results (vs typical 48), exclusive DET preparation material, high-speed internet, laptop, secondary camera, pre-test setup support, and a secure exam room in Addis Ababa.',
       },
       {
         q: 'What services does Lingua provide?',

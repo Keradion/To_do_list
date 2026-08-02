@@ -77,6 +77,20 @@ a {
   background: rgba(252, 122, 34, 0.06);
 }
 
+.btn--ghost {
+  background: transparent;
+  color: var(--color-gray-500);
+  border-color: transparent;
+  box-shadow: none;
+  min-height: 40px;
+  padding: 0.5rem 0.75rem;
+}
+
+.btn--ghost:hover {
+  color: var(--color-orange);
+  transform: none;
+}
+
 .btn--disabled {
   display: inline-flex;
   align-items: center;

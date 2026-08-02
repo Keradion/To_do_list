@@ -1,8 +1,7 @@
 import { notFound } from 'next/navigation';
 import { getDictionary } from '@/content/dictionaries';
 import { isLocale, type Locale } from '@/lib/i18n';
-import { SiteNav } from '@/components/SiteNav';
-import { Footer } from '@/components/Footer';
+import { SiteChrome } from '@/components/SiteChrome';
 import { HtmlLang } from '@/components/HtmlLang';
 import { JsonLd } from '@/components/schema/JsonLd';
 import { organizationSchema, localBusinessSchema } from '@/components/schema/schemas';
@@ -26,6 +25,7 @@ import '@/styles/breadcrumbs.css';
 import '@/styles/landing.css';
 import '@/styles/blog.css';
 import '@/styles/mobile.css';
+import '@/styles/portal.css';
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'am' }];
@@ -48,9 +48,9 @@ export default async function LocaleLayout({
       <HtmlLang locale={locale} />
       <JsonLd data={organizationSchema()} />
       <JsonLd data={localBusinessSchema()} />
-      <SiteNav locale={locale} dict={dict.nav} />
-      {children}
-      <Footer locale={locale} dict={dict.footer} />
+      <SiteChrome locale={locale} dict={dict}>
+        {children}
+      </SiteChrome>
     </>
   );
 }

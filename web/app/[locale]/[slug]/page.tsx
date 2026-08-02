@@ -26,10 +26,11 @@ export async function generateMetadata({
   const content = getLanding(slug, locale);
   if (!content) return {};
   return buildMetadata({
-    title: `${content.title} | Lingua`,
+    title: content.metaTitle || `${content.title} | Lingua`,
     description: content.lede.slice(0, 158),
     path: `/${slug}`,
     locale,
+    keywords: content.keywords,
   });
 }
 

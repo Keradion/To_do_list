@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { defaultLocale, locales } from './lib/i18n';
+import { updateSession } from './lib/supabase/middleware';
 
-export function middleware(request: NextRequest) {
+export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   if (
@@ -12,17 +13,25 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
+  const sessionResponse = await updateSession(request);
+
   const hasLocale = locales.some(
     (locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`)
   );
 
   if (hasLocale) {
-    return NextResponse.next();
+    return sessionResponse;
   }
 
   const url = request.nextUrl.clone();
   url.pathname = pathname === '/' ? `/${defaultLocale}` : `/${defaultLocale}${pathname}`;
-  return NextResponse.rewrite(url);
+  const rewriteResponse = NextResponse.rewrite(url);
+
+  sessionResponse.cookies.getAll().forEach((cookie) => {
+    rewriteResponse.cookies.set(cookie.name, cookie.value);
+  });
+
+  return rewriteResponse;
 }
 
 export const config = {

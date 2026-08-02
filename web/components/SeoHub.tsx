@@ -2,15 +2,15 @@ import Link from 'next/link';
 import { localePath, type Locale } from '@/lib/i18n';
 
 const links = [
-  { href: '/duolingo-english-test-ethiopia', label: 'Duolingo English Test in Ethiopia' },
-  { href: '/duolingo-test-center-addis-ababa', label: 'DET test center — Addis Ababa' },
-  { href: '/duolingo-english-test-price-ethiopia', label: 'DET price in Birr (Ethiopia)' },
+  { href: '/duolingo-english-test-ethiopia', label: 'Duolingo English Test in Ethiopia (2026)' },
+  { href: '/duolingo-english-test-price-ethiopia', label: 'Duolingo English Test price in Ethiopia' },
+  { href: '/duolingo-test-center-addis-ababa', label: 'Duolingo English Test Center' },
   { href: '/duolingo-test-preparation', label: 'DET preparation' },
   { href: '/duolingo-test-materials', label: 'DET materials & practice' },
   { href: '/duolingo-vs-ielts', label: 'Duolingo vs IELTS' },
   { href: '/duolingo-vs-toefl', label: 'Duolingo vs TOEFL' },
   { href: '/ielts-in-ethiopia', label: 'IELTS in Ethiopia' },
-  { href: '/toefl-in-ethiopia', label: 'TOEFL in Ethiopia' },
+  { href: '/toefl-in-ethiopia', label: 'TOEFL exam price in Ethiopia' },
   { href: '/blog', label: 'DET guides & blog' },
 ];
 
@@ -18,7 +18,7 @@ const copy = {
   en: {
     eyebrow: 'Guides',
     title: 'Explore Duolingo English Test resources',
-    text: 'Deep guides for students searching for Duolingo English Test prep, price, test centers, and comparisons in Ethiopia.',
+    text: 'Guides for Duolingo English Test, Duolingo English Test Center, Duolingo test price in Ethiopia, and exam comparisons.',
   },
   am: {
     eyebrow: 'መመሪያዎች',
