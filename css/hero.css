@@ -524,6 +524,141 @@ html[lang="am"] .peer-card__title {
   text-underline-offset: 2px;
 }
 
+.hero__value-strip {
+  padding: 0 1.15rem 1.5rem;
+}
+
+.hero__value-card {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.35rem;
+  border: 1px solid var(--color-gray-100);
+  border-radius: 24px;
+  background: var(--color-white);
+  box-shadow: 0 16px 38px rgba(15, 23, 42, 0.07);
+}
+
+.hero__value-copy {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.hero__value-label {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-orange);
+}
+
+.hero__value-title {
+  margin: 0;
+  font-size: clamp(1.35rem, 3.4vw, 1.75rem);
+  font-weight: 900;
+  line-height: 1.2;
+  color: var(--color-black);
+}
+
+.hero__value-description {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-gray-500);
+  max-width: 62ch;
+}
+
+.hero__value-grid {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.hero__value-item {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+}
+
+.hero__value-item--full {
+  padding-inline: 1.15rem;
+}
+
+.hero__value-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  color: var(--color-gray-500);
+}
+
+.hero__value-list li {
+  position: relative;
+  padding: 0.75rem 0.95rem 0.75rem 2.2rem;
+  border: 1px solid rgba(20, 184, 166, 0.14);
+  border-radius: 14px;
+  background: rgba(20, 184, 166, 0.04);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.hero__value-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0.9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-teal);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hero__price-box {
+  margin-top: 1rem;
+  padding: 1.1rem 1.15rem;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--color-teal), #0f766e);
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.hero__price-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.hero__price-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.hero__price-value {
+  font-size: clamp(1.35rem, 3.4vw, 1.8rem);
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.hero__price-note {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero__price-cta {
+  width: fit-content;
+  margin-top: 0.2rem;
+}
+
 @media (min-width: 480px) {
   .hero__trust {
     grid-template-columns: 1fr 1fr;
@@ -641,6 +776,22 @@ html[lang="am"] .peer-card__title {
     margin-top: 0;
     font-size: 0.9rem;
     padding: 0.75rem 1.25rem;
+  }
+
+  .hero__value-strip {
+    padding: 0 1.5rem 2rem;
+  }
+
+  .hero__value-card {
+    padding: 1.5rem;
+  }
+
+  .hero__value-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero__price-box {
+    align-items: flex-start;
   }
 }
 
