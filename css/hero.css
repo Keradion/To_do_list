@@ -590,38 +590,33 @@ html[lang="am"] .peer-card__title {
   padding: 0;
   list-style: none;
   display: grid;
-  gap: 0.75rem;
-  color: var(--color-gray-500);
+  gap: 0.15rem;
+  color: var(--color-gray-700);
 }
 
 .hero__value-list li {
-  position: relative;
-  padding: 0.75rem 0.95rem 0.75rem 2.2rem;
-  border: 1px solid rgba(20, 184, 166, 0.14);
-  border-radius: 14px;
-  background: rgba(20, 184, 166, 0.04);
-  font-size: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  font-size: 1.05rem;
+  font-weight: 600;
   line-height: 1.6;
 }
 
-.hero__value-list li::before {
-  content: "✓";
-  position: absolute;
-  left: 0.9rem;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--color-teal);
-  font-size: 0.95rem;
+.hero__value-list li strong {
+  color: var(--color-black);
   font-weight: 700;
-  line-height: 1;
+}
+
+.hero__value-list li:last-child {
+  border-bottom: 0;
 }
 
 .hero__price-box {
   margin-top: 1rem;
-  padding: 1.1rem 1.15rem;
-  border-radius: 18px;
-  background: linear-gradient(135deg, var(--color-teal), #0f766e);
-  color: var(--color-white);
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--color-gray-100);
+  background: transparent;
+  color: var(--color-black);
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
@@ -638,20 +633,39 @@ html[lang="am"] .peer-card__title {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--color-teal);
 }
 
 .hero__price-value {
   font-size: clamp(1.35rem, 3.4vw, 1.8rem);
   font-weight: 900;
   line-height: 1.15;
+  color: var(--color-black);
 }
 
 .hero__price-note {
   margin: 0;
   font-size: 0.95rem;
   line-height: 1.55;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--color-gray-500);
+}
+
+.hero__value-cta {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hero__value-cta-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--color-gray-500);
+}
+
+.hero__value-cta-btn {
+  padding: 0.7rem 1rem;
 }
 
 .hero__price-cta {
