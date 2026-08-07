@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { formatMonthYear, monthYearDateTime, type } from '@/lib/date-display';
+import { formatMonthYear, monthYearDateTime } from '@/lib/date-display';
 import type { Locale } from '@/lib/i18n';
 
 type Props = {

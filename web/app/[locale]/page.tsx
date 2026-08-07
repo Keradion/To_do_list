@@ -77,7 +77,6 @@ export default async function HomePage({
         <SeoHub locale={locale} />
         <FaqSection locale={locale} dict={dict.faq} />
       </main>
-      <PeerCard dict={dict.peer} />
     </>
   );
 }
