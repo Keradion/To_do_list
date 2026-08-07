@@ -13,7 +13,7 @@ export async function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  const sessionResponse = await updateSession(request);
+  const sessionResponse = await updateSession(request).catch(() => NextResponse.next({ request }));
 
   const hasLocale = locales.some(
     (locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`)
