@@ -17,8 +17,8 @@ const TELEGRAM_CHANNEL =
   process.env.NEXT_PUBLIC_TELEGRAM_CHANNEL || 'https://t.me/linguatesting';
 
 export const siteConfig = {
-  name: 'Lingua',
-  legalName: 'Lingua English Proficiency Testing',
+  name: 'Lingua Proficiency Testing Ethiopia',
+  legalName: 'Lingua Proficiency Testing Ethiopia',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://linguatesting.com',
   formEndpoint: process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT || '',
   /** Primary contact CTA — book consultation & contact us */

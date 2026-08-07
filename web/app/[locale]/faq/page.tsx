@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getDictionary } from '@/content/dictionaries';
 import { FaqSection } from '@/components/FaqSection';
-import { isLocale, localePath, type Locale } from '@/lib/i18n';
-import { siteConfig } from '@/lib/site';
+import { isLocale, type Locale } from '@/lib/i18n';
+import { buildMetadata } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -14,18 +14,12 @@ export async function generateMetadata({
   if (!isLocale(localeParam)) return {};
   const locale = localeParam as Locale;
   const dict = getDictionary(locale);
-  const path = localePath(locale, '/faq');
-  return {
+  return buildMetadata({
     title: dict.meta.faqTitle,
     description: dict.meta.faqDescription,
-    alternates: {
-      canonical: `${siteConfig.url}${path}`,
-      languages: {
-        en: `${siteConfig.url}/faq`,
-        am: `${siteConfig.url}/am/faq`,
-      },
-    },
-  };
+    path: '/faq',
+    locale,
+  });
 }
 
 export default async function FaqPage({

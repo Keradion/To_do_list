@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getDictionary } from '@/content/dictionaries';
 import { ResultsGrid } from '@/components/ResultsGrid';
-import { isLocale, localePath, type Locale } from '@/lib/i18n';
+import { isLocale, type Locale } from '@/lib/i18n';
 import { allResults } from '@/lib/results';
-import { siteConfig } from '@/lib/site';
+import { buildMetadata } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -15,18 +15,12 @@ export async function generateMetadata({
   if (!isLocale(localeParam)) return {};
   const locale = localeParam as Locale;
   const dict = getDictionary(locale);
-  const path = localePath(locale, '/results');
-  return {
+  return buildMetadata({
     title: dict.meta.resultsTitle,
     description: dict.meta.resultsDescription,
-    alternates: {
-      canonical: `${siteConfig.url}${path}`,
-      languages: {
-        en: `${siteConfig.url}/results`,
-        am: `${siteConfig.url}/am/results`,
-      },
-    },
-  };
+    path: '/results',
+    locale,
+  });
 }
 
 export default async function ResultsPage({

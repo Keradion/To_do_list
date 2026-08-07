@@ -24,7 +24,7 @@ export function buildMetadata({
   const url = `${siteConfig.url}${localePath(locale, path)}`;
   const enUrl = `${siteConfig.url}${path === '/' ? '/' : path}`;
   const amUrl = `${siteConfig.url}/am${path === '/' ? '' : path}`;
-  const ogImage = image || `${siteConfig.url}/assets/logos/lingua-horizontal.svg`;
+  const ogImage = image || `${siteConfig.url}/opengraph-image`;
 
   return {
     title,

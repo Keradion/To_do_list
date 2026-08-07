@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getDictionary } from '@/content/dictionaries';
 import { GiveawayWizard } from '@/components/GiveawayWizard';
-import { isLocale, localePath, type Locale } from '@/lib/i18n';
-import { siteConfig } from '@/lib/site';
+import { isLocale, type Locale } from '@/lib/i18n';
+import { buildMetadata } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -14,18 +14,12 @@ export async function generateMetadata({
   if (!isLocale(localeParam)) return {};
   const locale = localeParam as Locale;
   const dict = getDictionary(locale);
-  const path = localePath(locale, '/giveaway');
-  return {
+  return buildMetadata({
     title: dict.meta.giveawayTitle,
     description: dict.meta.giveawayDescription,
-    alternates: {
-      canonical: `${siteConfig.url}${path}`,
-      languages: {
-        en: `${siteConfig.url}/giveaway`,
-        am: `${siteConfig.url}/am/giveaway`,
-      },
-    },
-  };
+    path: '/giveaway',
+    locale,
+  });
 }
 
 export default async function GiveawayPage({

@@ -4,9 +4,9 @@ export type Dictionary = typeof en;
 
 const en = {
   meta: {
-    homeTitle: 'Duolingo English Test In Ethiopia (2026)',
+    homeTitle: 'Duolingo English Test In Ethiopia 2026 | Lingua Proficiency Testing',
     homeDescription:
-      'Lingua DET Package 14,500 ETB in Addis Ababa: Free prep material; Quiet room; Laptop; Internet; Pre-test setup support; 24-hour result delivery. Official Duolingo English Test fee is separate ($70 USD).',
+      'Doubt you\'ll pass the Duolingo English Test? Lingua in Addis Ababa: 1:1 prep since 2022, exam room, ~24 hr results. 4.9★ from real students. Free consult.',
     giveawayTitle: 'Free Duolingo English Test Giveaway Ethiopia 2026 | Lingua',
     giveawayDescription:
       'Enter Lingua’s free Duolingo English Test giveaway in Ethiopia. Eligible entries are reviewed, identity-verified, then selected at random — one winner each month from September 2026.',
@@ -21,7 +21,7 @@ const en = {
       '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription:
-      '2026 answers: DET price in Ethiopia (14,500 Birr / $70), Addis Ababa test room, prep since 2022, ~24 hr results, and the monthly free DET giveaway.',
+      '2026 answers: DET price in Ethiopia (13,500 Birr / $70), Addis Ababa test room, prep since 2022, ~24 hr results, and the monthly free DET giveaway.',
   },
   nav: {
     ariaMain: 'Main navigation',

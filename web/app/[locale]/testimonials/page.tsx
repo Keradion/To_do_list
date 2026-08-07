@@ -3,8 +3,9 @@ import { notFound } from 'next/navigation';
 import { getDictionary } from '@/content/dictionaries';
 import { TestimonialsGrid } from '@/components/TestimonialsGrid';
 import { JsonLd } from '@/components/schema/JsonLd';
-import { isLocale, localePath, type Locale } from '@/lib/i18n';
+import { isLocale, type Locale } from '@/lib/i18n';
 import { allTestimonials, testimonialsAggregate } from '@/lib/testimonials';
+import { buildMetadata } from '@/lib/seo';
 import { siteConfig } from '@/lib/site';
 
 export async function generateMetadata({
@@ -16,18 +17,12 @@ export async function generateMetadata({
   if (!isLocale(localeParam)) return {};
   const locale = localeParam as Locale;
   const dict = getDictionary(locale);
-  const path = localePath(locale, '/testimonials');
-  return {
+  return buildMetadata({
     title: dict.meta.testimonialsTitle,
     description: dict.meta.testimonialsDescription,
-    alternates: {
-      canonical: `${siteConfig.url}${path}`,
-      languages: {
-        en: `${siteConfig.url}/testimonials`,
-        am: `${siteConfig.url}/am/testimonials`,
-      },
-    },
-  };
+    path: '/testimonials',
+    locale,
+  });
 }
 
 function reviewsSchema(locale: Locale) {

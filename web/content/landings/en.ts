@@ -29,7 +29,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-english-test-ethiopia': () => ({
       eyebrow: 'Duolingo English Test · Ethiopia · 2026',
       title: 'Duolingo English Test in Ethiopia (2026) — prep, purchase & exam room',
-      metaTitle: 'Duolingo English Test In Ethiopia (2026) | Prep & Exam Room',
+      metaTitle: 'Duolingo English Test Ethiopia 2026 — Prep & Exam Room | Lingua',
+      metaDescription: 'Take the Duolingo English Test in Ethiopia without the stress. 1:1 prep since 2022, quiet exam room in Addis Ababa. Results in ~24 hrs. Free consultation.',
       keywords: [
         'duolingo english test in ethiopia',
         'duolingo english test ethiopia',
@@ -129,7 +130,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-test-center-addis-ababa': () => ({
       eyebrow: 'DET center · Addis Ababa · Ethiopia · 2026',
       title: 'Duolingo English Test Center in Addis Ababa, Ethiopia (2026)',
-      metaTitle: 'Duolingo English Test Center (2026)',
+      metaTitle: 'Duolingo Test Center Addis Ababa 2026 | Lingua',
+      metaDescription: 'Duolingo test center in Addis Ababa — stable internet, power backup & proctor support. Don\'t risk a failed exam at home. Book your DET slot with Lingua.',
       keywords: [
         'duolingo english test center',
         'duolingo test center',
@@ -226,7 +228,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-english-test-price-ethiopia': () => ({
       eyebrow: 'DET price · Ethiopia · Addis Ababa · 2026',
       title: 'Duolingo English Test Price in Ethiopia (2026)',
-      metaTitle: 'Duolingo English Test Price in Ethiopia (2026)',
+      metaTitle: 'DET Price in Ethiopia 2026: $70 / 13,500 Birr | Lingua',
+      metaDescription: 'How much is the Duolingo English Test in Ethiopia? Official fee: $70 (~13,500 Birr). Lingua Package: prep book, exam room & ~24 hr results. Addis Ababa.',
       keywords: [
         'duolingo test price in ethiopia',
         'duolingo english test price in ethiopia',
@@ -252,11 +255,22 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       ],
       sections: [
         {
-          heading: 'Duolingo test price in Ethiopia — 2026 numbers',
+          heading: 'Duolingo English Test price in Ethiopia — 2026',
           paragraphs: [
-            'Duolingo test price in Ethiopia: official Duolingo English Test fee is $70 USD. Students budgeting in Birr typically use the Lingua Package at 13,500 ETB for the full exam-day path in Addis Ababa.',
-            'Duolingo English Test price in Ethiopia on this page is updated for 2026 so you can plan applications without surprise fees. How much is DET? Start with $70 USD / 13,500 ETB through Lingua.',
+            'Official Duolingo English Test fee is $70 USD (~13,500 Birr). The Lingua Package is 13,500 ETB all-in: exam room, devices, internet, prep material, and ~24 hr results in Addis Ababa.',
           ],
+          table: {
+            headers: ['', 'Standard (at home)', 'Lingua Package · 13,500 ETB'],
+            rows: [
+              ['Official DET fee', '$70 USD', '$70 USD'],
+              ['Exam room', 'Your home', '✓ Quiet room, Addis Ababa'],
+              ['Internet', 'Your connection', '✓ Stable, tested Wi-Fi'],
+              ['Laptop & camera', 'Your devices', '✓ Provided'],
+              ['Result delivery', '~48 hours', '✓ ~24 hours'],
+              ['DET prep material', 'Not included', '✓ Free exclusive book'],
+              ['Pre-test setup support', 'Not included', '✓ Included'],
+            ],
+          },
         },
         {
           heading: 'How much is DET in Ethiopia?',

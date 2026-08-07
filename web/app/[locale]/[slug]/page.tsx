@@ -27,7 +27,7 @@ export async function generateMetadata({
   if (!content) return {};
   return buildMetadata({
     title: content.metaTitle || `${content.title} | Lingua`,
-    description: content.lede.slice(0, 158),
+    description: content.metaDescription ?? content.lede.slice(0, 158),
     path: `/${slug}`,
     locale,
     keywords: content.keywords,

@@ -36,6 +36,8 @@ const nextConfig: NextConfig = {
       { source: '/partners.html', destination: '/partners', permanent: true },
       { source: '/results.html', destination: '/results', permanent: true },
       { source: '/faq.html', destination: '/faq', permanent: true },
+      { source: '/testimonials.html', destination: '/testimonials', permanent: true },
+      { source: '/am/testimonials.html', destination: '/am/testimonials', permanent: true },
       { source: '/am/index.html', destination: '/am', permanent: true },
       { source: '/am/giveaway.html', destination: '/am/giveaway', permanent: true },
       { source: '/am/partners.html', destination: '/am/partners', permanent: true },

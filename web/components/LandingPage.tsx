@@ -22,6 +22,8 @@ export type LandingContent = {
   title: string;
   /** Optional SERP title; defaults to `{title} | Lingua`. */
   metaTitle?: string;
+  /** Optional SERP description; defaults to first 158 chars of lede. */
+  metaDescription?: string;
   lede: string;
   keywords?: string[];
   primaryCta: { label: string; href: string };
