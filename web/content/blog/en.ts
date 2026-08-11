@@ -147,15 +147,25 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'universities-accept-duolingo-english-test',
-    title: 'Universities that accept the Duolingo English Test (Ethiopian applicants)',
+    title: 'Universities accepting the Duolingo English Test',
     description:
-      'Which universities accept the Duolingo English Test — with score minimums Ethiopian students should aim for.',
+      'A starting point for Ethiopian applicants researching universities that accept the Duolingo English Test, with university-specific requirement guides.',
     datePublished: '2026-07-10',
     readingMinutes: 7,
     eyebrow: 'Admissions',
     intro:
-      'The Duolingo English Test is now accepted by more than 5,000 universities and programs worldwide, including the majority of top US universities. This guide focuses on the destinations Ethiopian students actually apply to, with realistic minimum scores.',
+      'Many universities accept the Duolingo English Test, but each degree controls its own English-proficiency policy. Start with the university guides below, then verify the current requirement for your exact program and intake on the official admissions page.',
     sections: [
+      {
+        heading: 'University-specific DET guides',
+        list: [
+          'Arizona State University Duolingo English Test requirements.',
+          'University of Arizona Duolingo English Test requirements.',
+          'Northeastern University Duolingo English Test requirements.',
+        ],
+        callout:
+          'A university accepting DET does not mean every program has the same score requirement. Check the official program page before booking.',
+      },
       {
         heading: 'United States',
         paragraphs: [
@@ -221,6 +231,9 @@ export const blogEn: BlogPost[] = [
       secondary: 'Message on Telegram',
     },
     related: [
+      { label: 'Arizona State University DET requirements', path: '/blog/arizona-state-university-duolingo-english-test-requirements' },
+      { label: 'University of Arizona DET requirements', path: '/blog/university-of-arizona-duolingo-english-test-requirements' },
+      { label: 'Northeastern University DET requirements', path: '/blog/northeastern-university-duolingo-english-test-requirements' },
       { label: 'DET score chart and CEFR guide', path: '/blog/duolingo-english-test-score-chart-cefr' },
       { label: 'Study abroad checklist for Ethiopian students', path: '/blog/study-abroad-checklist-ethiopian-students' },
       { label: 'DET prep course', path: '/duolingo-test-preparation' },
@@ -391,6 +404,150 @@ export const blogEn: BlogPost[] = [
       { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
       { label: 'DET vs IELTS', path: '/duolingo-vs-ielts' },
       { label: 'DET prep course', path: '/duolingo-test-preparation' },
+    ],
+  },
+  {
+    slug: 'arizona-state-university-duolingo-english-test-requirements',
+    title: 'Arizona State University Duolingo English Test requirements',
+    description:
+      'Does Arizona State University accept the Duolingo English Test? A practical guide for Ethiopian applicants on checking current ASU program requirements.',
+    datePublished: '2026-08-11',
+    readingMinutes: 4,
+    eyebrow: 'University guide',
+    intro:
+      'Arizona State University accepts the Duolingo English Test for eligible applicants, but the required score and whether DET is accepted can vary by degree, campus, and intake. Use this guide to check the right requirement before you book your test.',
+    sections: [
+      {
+        heading: 'Does Arizona State University accept the DET?',
+        paragraphs: [
+          'Arizona State University lists the Duolingo English Test among the English-proficiency options for eligible applicants. Acceptance is not a guarantee for every program: the admissions page for your exact degree is the source that controls your application.',
+        ],
+      },
+      {
+        heading: 'How to check your ASU requirement',
+        listOrdered: true,
+        list: [
+          'Open the official Arizona State University admissions page for your degree and intake.',
+          'Confirm that the page lists Duolingo English Test as an accepted English-proficiency test.',
+          'Record the required overall DET score and any section or subscore requirement.',
+          'Check the application deadline and the latest date ASU will accept your score.',
+          'Send your official score only after your result meets the published requirement.',
+        ],
+      },
+      {
+        heading: 'Plan your DET score safely',
+        paragraphs: [
+          'Do not prepare only for the published minimum. Aim above it, especially when your program is competitive or your score report may take time to reach the university. Keep a copy of the requirement and its date because university policies can change between admission cycles.',
+        ],
+        callout:
+          'Before paying for a test, verify the current requirement directly with Arizona State University and confirm that it applies to your program.',
+      },
+    ],
+    ctaCard: {
+      title: 'Preparing for Arizona State University?',
+      text: 'Bring your program requirement to Lingua and we will help you plan your DET preparation and test date.',
+      primary: 'Book a consultation',
+      secondary: 'Message on Telegram',
+    },
+    related: [
+      { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
+      { label: 'DET score chart and CEFR guide', path: '/blog/duolingo-english-test-score-chart-cefr' },
+      { label: 'How to prepare for the DET', path: '/blog/how-to-prepare-duolingo-english-test-ethiopia' },
+    ],
+  },
+  {
+    slug: 'university-of-arizona-duolingo-english-test-requirements',
+    title: 'University of Arizona Duolingo English Test requirements',
+    description:
+      'Does the University of Arizona accept the Duolingo English Test? Learn how Ethiopian applicants can check the current requirement for their program.',
+    datePublished: '2026-08-11',
+    readingMinutes: 4,
+    eyebrow: 'University guide',
+    intro:
+      'The University of Arizona accepts the Duolingo English Test for eligible applicants. Because minimum scores and test options can differ by degree and admission type, confirm the policy for your exact program before you register.',
+    sections: [
+      {
+        heading: 'Does the University of Arizona accept the DET?',
+        paragraphs: [
+          'The University of Arizona includes the Duolingo English Test among English-proficiency options for eligible applicants. Your program may set its own minimum score, deadline, or additional requirement, so use the official program admissions page as the final authority.',
+        ],
+      },
+      {
+        heading: 'Check your University of Arizona program',
+        listOrdered: true,
+        list: [
+          'Find the official University of Arizona admissions page for your degree and intended intake.',
+          'Confirm that the Duolingo English Test is listed as an accepted test for that program.',
+          'Write down the required overall DET score and any subscore requirement.',
+          'Confirm the test-score submission deadline before choosing your DET date.',
+        ],
+      },
+      {
+        heading: 'Choose a test date with room for a retake',
+        paragraphs: [
+          'Schedule early enough to receive your result, send it to the university, and prepare again if your first score is short of the requirement. A score above the minimum gives your application more flexibility than aiming exactly at the cutoff.',
+        ],
+        callout:
+          'Requirements can change by admission cycle. Verify the current University of Arizona policy directly before you pay for a DET attempt.',
+      },
+    ],
+    ctaCard: {
+      title: 'Applying to the University of Arizona?',
+      text: 'Share your program requirement with Lingua and we will help you choose a realistic DET target and test date.',
+      primary: 'Book a consultation',
+      secondary: 'Message on Telegram',
+    },
+    related: [
+      { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
+      { label: 'Arizona State University DET requirements', path: '/blog/arizona-state-university-duolingo-english-test-requirements' },
+      { label: 'DET score chart and CEFR guide', path: '/blog/duolingo-english-test-score-chart-cefr' },
+    ],
+  },
+  {
+    slug: 'northeastern-university-duolingo-english-test-requirements',
+    title: 'Northeastern University Duolingo English Test requirements',
+    description:
+      'Does Northeastern University accept the Duolingo English Test? A guide for Ethiopian applicants to verify current program-level DET requirements.',
+    datePublished: '2026-08-11',
+    readingMinutes: 4,
+    eyebrow: 'University guide',
+    intro:
+      'Northeastern University accepts the Duolingo English Test for eligible applicants. Test requirements can differ across undergraduate, graduate, and campus-specific programs, so confirm the policy for your intended degree before planning your score.',
+    sections: [
+      {
+        heading: 'Does Northeastern University accept the DET?',
+        paragraphs: [
+          'Northeastern University lists the Duolingo English Test as an English-proficiency option for eligible applicants. The relevant requirement is the one published for your specific program, not a general score mentioned on another school or degree page.',
+        ],
+      },
+      {
+        heading: 'What to verify before you book',
+        list: [
+          'Your degree, campus, and admission term.',
+          'Whether your program accepts DET for applicants educated outside an English-medium system.',
+          'The published overall score and any required subscores.',
+          'The score-report deadline and any rules for combining results.',
+        ],
+      },
+      {
+        heading: 'Prepare for the score your program needs',
+        paragraphs: [
+          'A general university acceptance statement is only the first step. Build your preparation plan around the score for your program, leave time for a retake, and send your official result through the required process before the deadline.',
+        ],
+        callout:
+          'Use Northeastern University’s official admissions page for the current policy. Lingua does not set university score requirements.',
+      },
+    ],
+    ctaCard: {
+      title: 'Planning a Northeastern application?',
+      text: 'Bring the current program requirement to Lingua for help planning your DET score target and exam date.',
+      primary: 'Book a consultation',
+      secondary: 'Message on Telegram',
+    },
+    related: [
+      { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
+      { label: 'University of Arizona DET requirements', path: '/blog/university-of-arizona-duolingo-english-test-requirements' },
+      { label: 'How to prepare for the DET', path: '/blog/how-to-prepare-duolingo-english-test-ethiopia' },
     ],
   },
 ];

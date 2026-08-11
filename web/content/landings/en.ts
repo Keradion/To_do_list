@@ -38,8 +38,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         'duolingo test center',
         'det center',
       ],
-      lede:
-        'Take the Duolingo English Test in Addis Ababa with Lingua. Our 14,499 ETB package includes the official $70 DET payment, test room, equipment, support, and 24-hour results.',
+      lede: '',
       primaryCta: { label: 'Book your test room', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20DET%20test%20room.' },
       secondaryCta: { label: 'View package price', href: '/duolingo-english-test-price-ethiopia' },
       breadcrumbs: crumbs(locale, 'DET in Ethiopia', '/duolingo-english-test-ethiopia'),

@@ -85,7 +85,7 @@ export function LandingPage({
             </dl>
           ) : null}
 
-          <p className="landing__lede">{content.lede}</p>
+          {content.lede ? <p className="landing__lede">{content.lede}</p> : null}
 
           <div className="landing__actions">
             <a
