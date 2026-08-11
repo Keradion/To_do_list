@@ -19,7 +19,7 @@ export type BlogPost = {
     callout?: string;
   }[];
   ctaCard: { title: string; text: string; primary: string; secondary: string };
-  related: { label: string; path: string }[];
+  related: { label: string; path?: string; href?: string }[];
 };
 
 /** EN-only for now; Amharic content held for a later pass. */

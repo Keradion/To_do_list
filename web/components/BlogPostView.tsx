@@ -119,11 +119,23 @@ export function BlogPostView({
             <section className="landing__related">
               <h2>Keep reading</h2>
               <ul className="landing__related-list">
-                {post.related.map((r) => (
-                  <li key={r.path}>
-                    <Link href={localePath(locale, r.path)}>{r.label}</Link>
-                  </li>
-                ))}
+                {post.related.map((r) => {
+                  if (r.href) {
+                    return (
+                      <li key={r.href}>
+                        <a href={r.href} target="_blank" rel="noopener noreferrer">
+                          {r.label}
+                        </a>
+                      </li>
+                    );
+                  }
+
+                  return r.path ? (
+                    <li key={r.path}>
+                      <Link href={localePath(locale, r.path)}>{r.label}</Link>
+                    </li>
+                  ) : null;
+                })}
               </ul>
             </section>
           ) : null}

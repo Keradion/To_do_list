@@ -231,6 +231,7 @@ export const blogEn: BlogPost[] = [
       secondary: 'Message on Telegram',
     },
     related: [
+      { label: 'Official Duolingo accepting institutions list', href: 'https://englishtest.duolingo.com/institutions' },
       { label: 'Arizona State University DET requirements', path: '/blog/arizona-state-university-duolingo-english-test-requirements' },
       { label: 'University of Arizona DET requirements', path: '/blog/university-of-arizona-duolingo-english-test-requirements' },
       { label: 'Northeastern University DET requirements', path: '/blog/northeastern-university-duolingo-english-test-requirements' },
