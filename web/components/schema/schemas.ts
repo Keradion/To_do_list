@@ -119,28 +119,34 @@ export function courseSchema({
   };
 }
 
-/** Lingua DET Package — includes the official DET exam payment. */
+/** Lingua DET Package is an in-person testing and support service, not a retail product. */
 export function packageOfferSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'Service',
     name: 'Lingua DET Package',
     description:
       'Lingua DET Package in Addis Ababa, Ethiopia: 14,499 ETB. Includes the official $70 Duolingo English Test payment, free prep material, quiet room, laptop, internet, pre-test setup support, and 24-hour result delivery.',
-    brand: { '@type': 'Brand', name: siteConfig.name },
-    url: `${siteConfig.url}/#det-price`,
-    offers: [
-      {
-        '@type': 'Offer',
-        name: 'Lingua DET Package',
-        price: '14499',
-        priceCurrency: 'ETB',
-        availability: 'https://schema.org/InStock',
-        url: `${siteConfig.url}/#det-price`,
-        description:
-          'Includes the official $70 Duolingo English Test payment; free prep material; quiet room; laptop; internet; pre-test setup support; 24-hour result delivery',
+    provider: { '@id': `${siteConfig.url}/#organization` },
+    areaServed: {
+      '@type': 'City',
+      name: siteConfig.business.locality,
+      address: {
+        '@type': 'PostalAddress',
+        addressCountry: siteConfig.business.country,
       },
-    ],
+    },
+    url: `${siteConfig.url}/#det-price`,
+    offers: {
+      '@type': 'Offer',
+      name: 'Lingua DET Package',
+      price: '14499',
+      priceCurrency: 'ETB',
+      availability: 'https://schema.org/InStock',
+      url: `${siteConfig.url}/#det-price`,
+      description:
+        'Includes the official $70 Duolingo English Test payment; free prep material; quiet room; laptop; internet; pre-test setup support; 24-hour result delivery',
+    },
   };
 }
 
