@@ -109,8 +109,8 @@ const en = {
     testPriceLabel: 'Official Duolingo English Test fee',
     testPrice: '$70',
     testCurrency: 'USD',
-    includedTestPayment: 'Includes the official $70 Duolingo English Test payment',
-    includedFeeNote: 'You do not pay the test fee separately.',
+    includedTestPayment: 'Official $70 DET payment included',
+    includedFeeNote: '',
     includesLabel: 'Included in the Lingua DET Package',
     includes:
       'Free prep material; Quiet room; Laptop; Internet; Pre-test setup support; 24-hour result delivery',
@@ -535,8 +535,8 @@ const am: Dictionary = {
     testPriceLabel: 'ኦፊሴላዊ የዱኦሊንጎ እንግሊዝኛ ፈተና ክፍያ',
     testPrice: '$70',
     testCurrency: 'ዶላር',
-    includedTestPayment: 'ኦፊሴላዊ 70 ዶላር የDuolingo English Test ክፍያ ተካትቷል',
-    includedFeeNote: 'የፈተና ክፍያውን ለብቻዎ አይከፍሉም።',
+    includedTestPayment: 'ኦፊሴላዊ 70 ዶላር የDET ክፍያ ተካትቷል',
+    includedFeeNote: '',
     includesLabel: 'በ Lingua DET Package ውስጥ የሚካተቱ',
     includes:
       'ነጻ የዝግጅት ቁሳቁስ፤ ጸጥ ያለ ክፍል፤ ላፕቶፕ፤ ኢንተርኔት፤ የቅድመ-ፈተና ዝግጅት ድጋፍ፤ በ24 ሰዓት ውጤት ማድረስ',
