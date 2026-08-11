@@ -41,6 +41,18 @@ export function BlogPostView({
             <span aria-hidden="true">·</span>
             <span>{post.readingMinutes} min read</span>
           </p>
+          {post.sourceLink ? (
+            <p>
+              <a
+                href={post.sourceLink.href}
+                className="btn btn--teal"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {post.sourceLink.label}
+              </a>
+            </p>
+          ) : null}
           <div className="blog__body">
             <p>{post.intro}</p>
             {post.sections.map((section, i) => (

@@ -9,6 +9,7 @@ export type BlogPost = {
   readingMinutes: number;
   eyebrow: string;
   intro: string;
+  sourceLink?: { label: string; href: string };
   sections: {
     heading?: string;
     paragraphs?: string[];

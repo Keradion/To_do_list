@@ -155,6 +155,10 @@ export const blogEn: BlogPost[] = [
     eyebrow: 'Admissions',
     intro:
       'Planning a bachelor’s or master’s degree from Ethiopia? Many universities in the USA, Canada, and Europe accept the Duolingo English Test (DET). Always check your exact degree and intake before booking, because score requirements can differ by program.',
+    sourceLink: {
+      label: 'Find accepting institutions on Duolingo',
+      href: 'https://englishtest.duolingo.com/test_takers/accepting_institutions',
+    },
     sections: [
       {
         heading: 'USA universities accepting the DET',
