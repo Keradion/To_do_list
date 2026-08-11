@@ -166,7 +166,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           list: [
             'Call or message us at 09-47-44-84-40 to choose a test time.',
             'We confirm your booking and prepare your test setup.',
-            'Come with your government-issued photo ID on test day.',
+            'Bring your passport or national ID on test day.',
           ],
         },
         {
