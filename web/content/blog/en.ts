@@ -147,86 +147,48 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'universities-accept-duolingo-english-test',
-    title: 'Universities accepting the Duolingo English Test',
+    title: 'Universities Accepting Duolingo English Test for Ethiopian Students',
     description:
-      'A starting point for Ethiopian applicants researching universities that accept the Duolingo English Test, with university-specific requirement guides.',
+      'Find universities in the USA, Canada, and Europe that accept the Duolingo English Test for undergraduate and master’s applicants from Ethiopia.',
     datePublished: '2026-07-10',
-    readingMinutes: 7,
+    readingMinutes: 4,
     eyebrow: 'Admissions',
     intro:
-      'Many universities accept the Duolingo English Test, but each degree controls its own English-proficiency policy. Start with the university guides below, then verify the current requirement for your exact program and intake on the official admissions page.',
+      'Planning a bachelor’s or master’s degree from Ethiopia? Many universities in the USA, Canada, and Europe accept the Duolingo English Test (DET). Always check your exact degree and intake before booking, because score requirements can differ by program.',
     sections: [
       {
-        heading: 'University-specific DET guides',
+        heading: 'USA universities accepting the DET',
+        paragraphs: [
+          'The USA has the broadest DET acceptance. It can be a practical option for Ethiopian students applying to undergraduate or master’s programs when a university lists DET as an accepted English-proficiency test.',
+        ],
+      },
+      {
+        heading: 'Canada universities accepting the DET',
+        paragraphs: [
+          'Some Canadian universities and colleges accept DET for undergraduate and graduate admission. Requirements are commonly set by faculty or program, so confirm the test and score on the official admissions page.',
+        ],
+      },
+      {
+        heading: 'Europe universities accepting the DET',
+        paragraphs: [
+          'DET acceptance in Europe varies more widely. Check English-taught bachelor’s and master’s programs in the UK, Ireland, the Netherlands, Italy, and other destinations individually before relying on the test.',
+        ],
+      },
+      {
+        heading: 'How to check your university requirement',
         list: [
-          'Arizona State University Duolingo English Test requirements.',
-          'University of Arizona Duolingo English Test requirements.',
-          'Northeastern University Duolingo English Test requirements.',
+          'Search the official Duolingo accepting-institutions directory.',
+          'Open the admissions page for your exact bachelor’s or master’s program.',
+          'Confirm that DET is accepted, the minimum score, and the score deadline.',
+          'Book your test early enough to receive and send your result before the deadline.',
         ],
         callout:
-          'A university accepting DET does not mean every program has the same score requirement. Check the official program page before booking.',
-      },
-      {
-        heading: 'United States',
-        paragraphs: [
-          'Almost every US university that Ethiopian students apply to accepts the DET as of 2026. Because visa officers still ask about English proficiency at the embassy interview, having a DET score also strengthens your visa file.',
-        ],
-        table: {
-          headers: ['Institution type', 'Typical minimum DET score'],
-          rows: [
-            ['Community colleges', '85–100'],
-            ['State universities (undergrad)', '105–115'],
-            ['Private universities (undergrad, top 100)', '115–125'],
-            ['Ivy League and top 20 (undergrad)', '125–140'],
-            ['Masters programs (mid-tier)', '115–125'],
-            ['Masters programs (top 20)', '125–140'],
-            ['PhD programs (top 20)', '130+'],
-          ],
-        },
-      },
-      {
-        heading: 'Canada',
-        list: [
-          'University of Toronto, McGill, UBC: 120+.',
-          'University of Alberta, Waterloo, McMaster: 115+.',
-          'York, Concordia, Ottawa: 110+.',
-          'Most colleges (2-year programs and pathway): 100–110.',
-        ],
-      },
-      {
-        heading: 'Europe',
-        paragraphs: [
-          'European acceptance is more mixed than in North America. UK universities largely accept DET post-2023; German public universities still prefer IELTS or TOEFL for taught masters. Italy, Poland, Hungary, and the Netherlands have wide DET acceptance at private and English-taught programs.',
-        ],
-        list: [
-          'UK Russell Group universities: 120+ (check each program).',
-          'UK post-92 universities: 105–115.',
-          'Italian universities (English-taught): 105–115.',
-          'Dutch universities of applied sciences: 110–120.',
-        ],
-      },
-      {
-        heading: 'Scholarships that accept the DET',
-        paragraphs: [
-          'A growing number of scholarships accept the DET score as proof of English. This matters for Ethiopian students specifically because turnaround time is fast — scholarship deadlines often fall inside 8-week windows.',
-        ],
-        list: [
-          'MasterCard Foundation Scholars Program (some partner universities).',
-          'Fulbright Foreign Student Program (some placements accept DET).',
-          'Chevening Scholarships (UK, at some partner universities).',
-          'Erasmus Mundus (varies by consortium).',
-        ],
-      },
-      {
-        heading: 'Always verify with the program directly',
-        paragraphs: [
-          'This list is a starting point, not a substitute for the university admissions page. Program requirements change each cycle and departments within the same university can differ.',
-        ],
+          'The university and program admissions page is the final source for DET acceptance and score requirements.',
       },
     ],
     ctaCard: {
-      title: 'Applying this cycle?',
-      text: 'Share your shortlist and target scores with us — we will confirm DET acceptance and map out your prep timeline.',
+      title: 'Planning university applications from Ethiopia?',
+      text: 'Bring your shortlist and we will help you plan your DET preparation and test date.',
       primary: 'Book a consultation',
       secondary: 'Message on Telegram',
     },
