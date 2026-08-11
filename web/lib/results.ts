@@ -160,15 +160,15 @@ export const allResults: ResultItem[] = [
   {
     id: 'det-4',
     score: 95,
-    cefr: 'CEFR B2',
-    level: 'Upper Intermediate',
+    cefr: 'CEFR B1',
+    level: 'Intermediate',
     name: 'Betewoin A.',
     exam: 'DET',
     dateEn: 'June 2026',
     dateAm: 'ሰኔ 2026',
     image: 'det-4',
-    captionEn: 'Betewoin A. · DET 95 · Upper Intermediate B2 · June 2026',
-    captionAm: 'Betewoin A. · DET 95 · Upper Intermediate B2 · ሰኔ 2026',
+    captionEn: 'Betewoin A. · DET 95 · Intermediate B1 · June 2026',
+    captionAm: 'Betewoin A. · DET 95 · Intermediate B1 · ሰኔ 2026',
   },
 ];
 

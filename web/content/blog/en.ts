@@ -86,42 +86,36 @@ export const blogEn: BlogPost[] = [
     title: 'Duolingo English Test score chart and CEFR guide',
     description:
       'A clear map of Duolingo English Test scores (10–160) to CEFR levels (A1–C2), plus which score you need for major universities.',
-    datePublished: '2026-07-05',
+    datePublished: '2026-08-11',
     readingMinutes: 6,
     eyebrow: 'Score guide',
     intro:
-      'Duolingo English Test scores run from 10 to 160 in 5-point increments. This is a look-up guide for what each range means, what CEFR level it maps to, and which score is realistically needed for university admissions abroad.',
+      'Duolingo English Test scores run from 10 to 160 in 5-point increments. This guide uses the current Duolingo score bands and their CEFR alignment. Always check the score requirement for your exact university program.',
     sections: [
       {
         heading: 'DET score to CEFR mapping',
         table: {
           headers: ['DET Score', 'CEFR', 'Descriptor', 'What it means'],
           rows: [
-            ['10–55', 'A1 / A2', 'Beginner to Elementary', 'Can handle very simple exchanges. Not enough for most universities.'],
-            ['60–85', 'B1', 'Intermediate', 'Can hold conversations on familiar topics. Accepted by some pathway programs.'],
-            ['90–115', 'B2', 'Upper Intermediate', 'Can study and work in English. Accepted by most undergraduate programs.'],
-            ['120–145', 'C1', 'Advanced', 'Can study at postgraduate level. Accepted by top universities.'],
-            ['150–160', 'C2', 'Proficient', 'Near-native — competitive scholarships and top graduate programs.'],
+            ['10–55', 'A1 / A2', 'Basic', 'Can understand and use simple English.'],
+            ['60–95', 'B1', 'Intermediate', 'Can communicate on familiar topics.'],
+            ['100–125', 'B2', 'Upper-Intermediate', 'Can work and study in English with confidence.'],
+            ['130–150', 'C1', 'Advanced', 'Can use English effectively for demanding academic work.'],
+            ['155–160', 'C2', 'Proficient', 'Can understand and express complex ideas with high precision.'],
           ],
         },
       },
       {
-        heading: 'Score needed for common admission targets',
-        list: [
-          'US community colleges and pathway programs: 85–100.',
-          'US undergraduate (mid-tier universities): 105–115.',
-          'US undergraduate (top 50 universities): 120–125.',
-          'US graduate programs (masters): 115–125.',
-          'US graduate programs (PhD, top 20): 125+.',
-          'Canadian universities: 105–120 depending on institution.',
-          'European universities that accept DET: 100–115 for most programs.',
+        heading: 'Choose your target score',
+        paragraphs: [
+          'Universities set their own DET minimums. Use the official admissions page for your exact undergraduate or master’s program, then aim above the minimum to give your application room for error.',
         ],
       },
       {
         heading: 'How the DET subscores work',
         paragraphs: [
-          'Your overall score comes from four subscores: Literacy (reading + writing), Comprehension (reading + listening), Conversation (listening + speaking), and Production (writing + speaking).',
-          'Universities look mostly at the overall score. A few programs — especially journalism, medicine, and law — will look at subscores too, particularly Production. Aim for balance within 15 points of your overall.',
+          'The current DET score report includes four individual subscores: Reading, Writing, Listening, and Speaking, alongside your overall score.',
+          'Most programs focus on the overall score, but some may also set requirements for an individual skill. Check the official program page before sending your result.',
         ],
       },
       {
