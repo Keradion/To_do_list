@@ -115,7 +115,7 @@ const en = {
     includes:
       'Free prep material; Quiet room; Laptop; Internet; Pre-test setup support; 24-hour result delivery',
     cta: 'Book Lingua DET Package',
-    moreLink: 'Full Duolingo English Test price in Ethiopia →',
+    moreLink: 'Register now and practice for free',
   },
   services: {
     label: 'How Lingua helps',
@@ -541,7 +541,7 @@ const am: Dictionary = {
     includes:
       'ነጻ የዝግጅት ቁሳቁስ፤ ጸጥ ያለ ክፍል፤ ላፕቶፕ፤ ኢንተርኔት፤ የቅድመ-ፈተና ዝግጅት ድጋፍ፤ በ24 ሰዓት ውጤት ማድረስ',
     cta: 'Lingua DET Package ይያዙ',
-    moreLink: 'ሙሉ የDET ዋጋ በኢትዮጵያ →',
+    moreLink: 'አሁን ይመዝገቡ እና በነጻ ይለማመዱ',
   },
   services: {
     label: 'ሊንጉዋ እንዴት እንደሚረዳ',

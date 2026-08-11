@@ -69,18 +69,20 @@ iframe {
 /* ── ≤767px ── */
 @media (max-width: 767px) {
   .info-bar__inner {
+    align-items: flex-start;
+    flex-direction: column;
     padding: 0.35rem 0.8rem;
-    gap: 0.5rem;
+    gap: 0.25rem;
     font-size: 0.7rem;
   }
 
-  .info-bar__address-full,
-  .info-bar__phone span {
-    display: none;
+  .info-bar__address-full {
+    display: inline;
   }
 
-  .info-bar__address-short {
-    display: inline;
+  .info-bar__address-short,
+  .info-bar__phone span {
+    display: none;
   }
 
   .info-bar__phone + .info-bar__phone {

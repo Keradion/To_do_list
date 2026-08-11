@@ -1,8 +1,7 @@
-import Link from 'next/link';
 import type { Dictionary } from '@/content/dictionaries';
 import { JsonLd } from '@/components/schema/JsonLd';
 import { packageOfferSchema } from '@/components/schema/schemas';
-import { localePath, type Locale } from '@/lib/i18n';
+import { type Locale } from '@/lib/i18n';
 import { siteConfig } from '@/lib/site';
 
 export function PackagePrice({
@@ -58,12 +57,14 @@ export function PackagePrice({
           >
             {dict.cta}
           </a>
-          <Link
-            href={localePath(locale, '/duolingo-english-test-price-ethiopia')}
+          <a
+            href="https://englishtest.duolingo.com/"
             className="package__more"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             {dict.moreLink}
-          </Link>
+          </a>
         </div>
       </div>
     </section>
