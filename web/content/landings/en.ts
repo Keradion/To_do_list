@@ -141,8 +141,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         'duolingo test center ethiopia',
         'duolingo english test',
       ],
-      lede:
-        'Take your Duolingo English Test in a quiet room with reliable internet, laptop support, and pre-test setup help. The Lingua DET Package is 14,499 ETB and includes the official $70 test payment.',
+      lede: '',
       primaryCta: { label: 'Book your test room', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20DET%20test%20room.' },
       secondaryCta: { label: 'Register and practice free', href: 'https://englishtest.duolingo.com/' },
       breadcrumbs: crumbs(locale, 'DET center', '/duolingo-test-center-addis-ababa'),
@@ -165,7 +164,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'How to book',
           list: [
-            'Message us to choose a test time.',
+            'Call or message us at 09-47-44-84-40 to choose a test time.',
             'We confirm your booking and prepare your test setup.',
             'Come with your government-issued photo ID on test day.',
           ],
