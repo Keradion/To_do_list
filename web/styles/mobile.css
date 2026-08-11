@@ -159,6 +159,20 @@ iframe {
     margin-bottom: 1.25rem;
   }
 
+  .landing__facts {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .landing__fact {
+    padding: 0.9rem 1rem;
+  }
+
+  .landing__fact dd {
+    font-size: 1.3rem;
+  }
+
   .landing__actions {
     margin-bottom: 1.75rem;
   }

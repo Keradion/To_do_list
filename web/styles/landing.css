@@ -32,6 +32,37 @@
   letter-spacing: -0.02em;
 }
 
+.landing__facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 760px;
+  margin: 0 0 28px;
+}
+
+.landing__fact {
+  padding: 16px;
+  border: 1px solid var(--color-line, #e5e9ee);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.landing__fact dt {
+  margin: 0 0 6px;
+  color: var(--color-ink-muted, #3f4c58);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.landing__fact dd {
+  margin: 0;
+  color: var(--color-teal, #0b7a75);
+  font-size: clamp(1.15rem, 2.5vw, 1.55rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
 .landing__lede {
   font-size: clamp(17px, 1.5vw, 20px);
   line-height: 1.55;
