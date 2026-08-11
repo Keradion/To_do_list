@@ -15,9 +15,9 @@ export async function generateMetadata({
   if (!isLocale(localeParam)) return {};
   const locale = localeParam as Locale;
   return buildMetadata({
-    title: 'Blog — Duolingo English Test guides | Lingua Ethiopia',
+    title: 'Duolingo English Test Blog for Ethiopian Students | Lingua',
     description:
-      'Guides for Ethiopian students on Duolingo English Test prep, scores, universities, format, and study-abroad checklists.',
+      'Duolingo English Test guides for Ethiopian students: preparation, scores, universities in the USA, Canada, and Europe, test format, and study abroad.',
     path: '/blog',
     locale,
   });
@@ -45,10 +45,10 @@ export default async function BlogIndexPage({
         <div className="blog__index-inner">
           <header className="blog__index-header">
             <p className="blog__eyebrow">Lingua blog</p>
-            <h1 className="blog__index-title">Duolingo English Test guides for Ethiopia</h1>
+            <h1 className="blog__index-title">Duolingo English Test Guides for Ethiopian Students</h1>
             <p className="blog__index-subtitle">
-              Practical articles on prep, scores, universities, and study-abroad logistics — written for
-              students in Addis Ababa.
+              Clear guidance on DET preparation, scores, universities, and study abroad for students in
+              Ethiopia.
             </p>
           </header>
           <div className="blog__grid">

@@ -3,9 +3,9 @@ import type { BlogPost } from './registry';
 export const blogEn: BlogPost[] = [
   {
     slug: 'how-to-prepare-duolingo-english-test-ethiopia',
-    title: 'How to prepare for the Duolingo English Test from Ethiopia',
+    title: 'Duolingo English Test Preparation in Ethiopia',
     description:
-      'A step-by-step guide to preparing for the Duolingo English Test in Ethiopia — study plan, practice resources, score targets, test-day logistics.',
+      'Duolingo English Test preparation in Ethiopia: a four-week study plan, free practice resources, score planning, and Addis Ababa test-day advice.',
     datePublished: '2026-07-01',
     readingMinutes: 8,
     eyebrow: 'Preparation guide',
@@ -83,14 +83,14 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'duolingo-english-test-score-chart-cefr',
-    title: 'Duolingo English Test score chart and CEFR guide',
+    title: 'Duolingo English Test Score Chart for Ethiopian Students',
     description:
-      'A clear map of Duolingo English Test scores (10–160) to CEFR levels (A1–C2), plus which score you need for major universities.',
+      'Duolingo English Test score chart for Ethiopian students: current DET 10-160 to CEFR mapping and how to check your university score requirement.',
     datePublished: '2026-08-11',
     readingMinutes: 6,
     eyebrow: 'Score guide',
     intro:
-      'Duolingo English Test scores run from 10 to 160 in 5-point increments. This guide uses the current Duolingo score bands and their CEFR alignment. Always check the score requirement for your exact university program.',
+      'For Ethiopian students applying abroad, Duolingo English Test scores run from 10 to 160 in 5-point increments. This guide shows the current Duolingo CEFR alignment; always confirm the required score for your exact university program.',
     sections: [
       {
         heading: 'DET score to CEFR mapping',
@@ -203,14 +203,14 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'duolingo-english-test-format-explained',
-    title: 'Duolingo English Test format explained (adaptive questions, timing)',
+    title: 'Duolingo English Test Format for Ethiopian Students',
     description:
-      'Every question type on the Duolingo English Test, how the adaptive engine picks difficulty, and how to spend your minutes.',
+      'Duolingo English Test format explained for Ethiopian students: question types, timing, adaptive scoring, and test-day requirements.',
     datePublished: '2026-07-15',
     readingMinutes: 9,
     eyebrow: 'Format guide',
     intro:
-      'The Duolingo English Test is a computer-adaptive exam — meaning the questions you see depend on how you answered the previous ones. This guide breaks down every question type, how much they contribute to your final score, and what a passing test session actually feels like.',
+      'Taking the Duolingo English Test from Ethiopia? This guide explains the computer-adaptive format, question types, timing, and test-day rules so you can prepare with confidence.',
     sections: [
       {
         heading: 'Overall structure',
@@ -284,14 +284,14 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'study-abroad-checklist-ethiopian-students',
-    title: 'Study abroad checklist for Ethiopian students (with English proficiency)',
+    title: 'Study Abroad Checklist for Ethiopian Students',
     description:
-      'A month-by-month checklist for Ethiopian students planning to study abroad — university shortlisting, English proficiency, applications, visa, departure.',
+      'Study abroad checklist for Ethiopian students applying to the USA, Canada, or Europe: university shortlist, English test, applications, visa, and departure.',
     datePublished: '2026-07-20',
     readingMinutes: 10,
     eyebrow: 'Study abroad',
     intro:
-      'Applying to a foreign university from Ethiopia is a project that runs 12 to 18 months. This checklist lays out what to do each month — from picking programs to landing in your new country — with a specific focus on where English proficiency fits into the timeline.',
+      'Applying from Ethiopia to universities in the USA, Canada, or Europe can take 12 to 18 months. Use this checklist to plan your university shortlist, English test, applications, visa, and travel in the right order.',
     sections: [
       {
         heading: '12 months before intake — Shortlist and self-assessment',
@@ -369,9 +369,9 @@ export const blogEn: BlogPost[] = [
   },
   {
     slug: 'arizona-state-university-duolingo-english-test-requirements',
-    title: 'Arizona State University Duolingo English Test requirements',
+    title: 'Arizona State University DET Requirements for Ethiopian Students',
     description:
-      'Does Arizona State University accept the Duolingo English Test? A practical guide for Ethiopian applicants on checking current ASU program requirements.',
+      'Arizona State University Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
     datePublished: '2026-08-11',
     readingMinutes: 4,
     eyebrow: 'University guide',
@@ -418,9 +418,9 @@ export const blogEn: BlogPost[] = [
   },
   {
     slug: 'university-of-arizona-duolingo-english-test-requirements',
-    title: 'University of Arizona Duolingo English Test requirements',
+    title: 'University of Arizona DET Requirements for Ethiopian Students',
     description:
-      'Does the University of Arizona accept the Duolingo English Test? Learn how Ethiopian applicants can check the current requirement for their program.',
+      'University of Arizona Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
     datePublished: '2026-08-11',
     readingMinutes: 4,
     eyebrow: 'University guide',
@@ -466,9 +466,9 @@ export const blogEn: BlogPost[] = [
   },
   {
     slug: 'northeastern-university-duolingo-english-test-requirements',
-    title: 'Northeastern University Duolingo English Test requirements',
+    title: 'Northeastern University DET Requirements for Ethiopian Students',
     description:
-      'Does Northeastern University accept the Duolingo English Test? A guide for Ethiopian applicants to verify current program-level DET requirements.',
+      'Northeastern University Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
     datePublished: '2026-08-11',
     readingMinutes: 4,
     eyebrow: 'University guide',
