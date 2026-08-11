@@ -129,9 +129,9 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
 
     'duolingo-test-center-addis-ababa': () => ({
       eyebrow: 'DET center · Addis Ababa · Ethiopia · 2026',
-      title: 'Duolingo English Test Center in Addis Ababa, Ethiopia (2026)',
+      title: 'Duolingo Test Center in Addis Ababa',
       metaTitle: 'Duolingo Test Center Addis Ababa 2026 | Lingua',
-      metaDescription: 'Duolingo test center in Addis Ababa — stable internet, power backup & proctor support. Don\'t risk a failed exam at home. Book your DET slot with Lingua.',
+      metaDescription: 'Duolingo test center in Addis Ababa: 14,499 ETB all-in, including the official $70 DET payment, quiet room, laptop, internet, setup support, and 24-hour results.',
       keywords: [
         'duolingo english test center',
         'duolingo test center',
@@ -142,44 +142,38 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         'duolingo english test',
       ],
       lede:
-        'Duolingo English Test Center in Addis Ababa, Ethiopia — Lingua’s DET center for the Duolingo English Test. Quiet, proctored exam room with high-speed internet and power backup so connectivity never ends your session early. Lingua DET Package is 14,499 ETB and includes the official $70 test payment.',
-      primaryCta: { label: 'Reserve exam room consult', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
-      secondaryCta: { label: 'See DET overview', href: '/duolingo-english-test-ethiopia' },
+        'Take your Duolingo English Test in a quiet room with reliable internet, laptop support, and pre-test setup help. The Lingua DET Package is 14,499 ETB and includes the official $70 test payment.',
+      primaryCta: { label: 'Book your test room', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20DET%20test%20room.' },
+      secondaryCta: { label: 'Register and practice free', href: 'https://englishtest.duolingo.com/' },
       breadcrumbs: crumbs(locale, 'DET center', '/duolingo-test-center-addis-ababa'),
       stats: [
-        { strong: 'Stable Wi-Fi', label: 'Built for live proctoring' },
-        { strong: 'Power backup', label: 'Keeps your session online' },
-        { strong: 'Quiet room', label: 'Exam-day focus' },
+        { strong: '14,499 ETB', label: 'All-in package price' },
+        { strong: '$70 included', label: 'Official DET payment' },
+        { strong: '24 hours', label: 'Result delivery' },
       ],
       sections: [
         {
-          heading: 'Why choose a Duolingo English Test center in Ethiopia',
-          paragraphs: [
-            'The Duolingo English Test is strictly proctored. If your connection drops, power fails, or noise interrupts the session, the attempt can end — and it still counts toward your monthly limit.',
-            'Home setups in Addis Ababa are often good enough on paper but fail under exam pressure. A dedicated DET center removes that risk so you can focus on score, not logistics.',
-          ],
-        },
-        {
-          heading: 'What our DET center exam room includes',
+          heading: 'What is included',
           list: [
-            'Stable high-speed internet suitable for video proctoring.',
-            'Power backup to protect against outages mid-test.',
-            'Quiet environment with minimal interruptions.',
-            'Help checking your ID, camera, and microphone before you start.',
-            'Coordination with secure test purchase and scheduling.',
+            'Official $70 Duolingo English Test payment',
+            'Quiet test room with reliable internet and power backup',
+            'Laptop and camera setup',
+            'Pre-test check for your ID, camera, and microphone',
+            'Free preparation material and 24-hour result delivery',
           ],
         },
         {
-          heading: 'How booking a Duolingo test center slot works',
-          paragraphs: [
-            'Book a short consultation. We confirm your preferred test window, purchase and schedule the official DET when you are ready, and reserve the room for exam day.',
-            'You do not need to be enrolled in a long prep course to use the room — though most students combine room support with 1:1 preparation for a higher first-attempt score.',
+          heading: 'How to book',
+          list: [
+            'Message us to choose a test time.',
+            'We confirm your booking and prepare your test setup.',
+            'Come with your government-issued photo ID on test day.',
           ],
         },
         {
-          heading: 'Duolingo English Test center location — Addis Ababa',
+          heading: 'Location',
           paragraphs: [
-            `We are based in ${siteConfig.business.streetAddress}, ${siteConfig.business.locality}, Ethiopia. Exact arrival instructions are shared after you book.`,
+            `${siteConfig.business.streetAddress}, ${siteConfig.business.locality}, Ethiopia. We share arrival instructions after you book.`,
           ],
           callout: 'Bring a valid government-issued photo ID that matches the name on your Duolingo account.',
         },
@@ -188,24 +182,20 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Duolingo English Test Center FAQ',
         items: [
           {
-            q: 'What is a Duolingo English Test Center?',
-            a: 'A Duolingo English Test Center is a place where you can sit the official Duolingo English Test in a secure room built for proctoring. Lingua’s Duolingo English Test Center in Addis Ababa provides high-speed internet, power backup, and pre-exam setup support.',
+            q: 'What does the package cost?',
+            a: 'Lingua DET Package is 14,499 ETB. It includes the official $70 Duolingo English Test payment, test room, laptop, internet, pre-test setup support, preparation material, and 24-hour results.',
           },
           {
-            q: 'Is there a Duolingo English Test center / DET center in Addis Ababa?',
-            a: 'Yes. Lingua operates a Duolingo English Test center (DET center) in Addis Ababa with a secure exam room, high-speed internet, and power backup for proctored sessions.',
+            q: 'Do I pay the $70 test fee separately?',
+            a: 'No. The official $70 Duolingo English Test payment is included in the 14,499 ETB package.',
           },
           {
-            q: 'Is Lingua an official Duolingo test centre?',
-            a: 'Lingua provides a secure Duolingo test center room and logistics support for students taking the official Duolingo English Test. The exam itself is Duolingo’s online proctored test.',
+            q: 'What should I bring?',
+            a: 'Bring a valid government-issued photo ID that matches the name on your Duolingo account.',
           },
           {
             q: 'Can I take the test at home instead?',
-            a: 'Yes, if your home meets Duolingo’s technical and environment rules. Many students still choose our DET center to avoid internet and power risk.',
-          },
-          {
-            q: 'How much does the Duolingo English Test cost in Addis Ababa?',
-            a: 'Lingua DET Package is 14,499 ETB and includes the official $70 USD DET payment, exam-room support, and preparation support in Addis Ababa.',
+            a: 'Yes, if your internet, room, laptop, camera, and power meet Duolingo’s rules. Our test room is available for students who want a ready setup.',
           },
         ],
       },
