@@ -68,6 +68,99 @@ iframe {
 
 /* ── ≤767px ── */
 @media (max-width: 767px) {
+  .nav__contact-inner {
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.7rem;
+  }
+
+  .nav__address-full {
+    display: none;
+  }
+
+  .nav__address-short {
+    display: inline;
+  }
+
+  .nav__contact-links {
+    gap: 0.25rem;
+    padding-left: 0.5rem;
+  }
+
+  .nav__contact-link span {
+    display: none;
+  }
+
+  .nav__contact-link svg {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .hero__value-strip {
+    padding: 0 0.8rem 1.25rem;
+  }
+
+  .hero__value-card {
+    padding: 1.1rem;
+    border-radius: 14px;
+  }
+
+  .hero__value-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+  }
+
+  .hero__price-box {
+    margin-top: 0.8rem;
+    padding-top: 0.9rem;
+  }
+
+  .hero__price-value {
+    font-size: 1.75rem;
+  }
+
+  .hero__price-included {
+    padding: 0.75rem 0.8rem;
+  }
+
+  .hero__price-included strong {
+    font-size: 0.92rem;
+  }
+
+  .hero__price-included span {
+    font-size: 0.84rem;
+  }
+
+  .hero__value-grid {
+    margin-top: 0.85rem;
+  }
+
+  .hero__value-item--full {
+    padding-inline: 0.35rem;
+  }
+
+  .hero__value-list li {
+    padding: 0.5rem 0;
+    font-size: 0.98rem;
+  }
+
+  .hero__price-cta {
+    width: 100%;
+    justify-content: center;
+    margin-top: 0.85rem;
+  }
+
+  .hero__value-cta {
+    margin-top: 0.85rem;
+  }
+
+  .floating-contact {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+
   /* Full-width CTAs — easier thumbs */
   .landing__actions,
   .landing__cta-card-actions,
