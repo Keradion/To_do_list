@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/content/dictionaries';
 import { localePath, switchLocalePath, type Locale } from '@/lib/i18n';
 import { siteConfig } from '@/lib/site';
+import { InfoBar } from '@/components/InfoBar';
 
 type NavDict = Dictionary['nav'];
 
@@ -45,6 +46,7 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
 
   return (
     <header className="nav">
+      <InfoBar />
       <div className="nav__inner">
         <Link href={home} className="logo" aria-label={dict.homeAria} onClick={close}>
           <img

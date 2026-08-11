@@ -1,11 +1,8 @@
-const PLACEHOLDER_PHONE = '+251 900 000 000';
-const configuredPhone = process.env.NEXT_PUBLIC_BUSINESS_PHONE || '';
-const publicPhone =
-  configuredPhone && configuredPhone !== PLACEHOLDER_PHONE ? configuredPhone : '';
+const publicPhone = process.env.NEXT_PUBLIC_BUSINESS_PHONE || '+251947448440';
 
 const STREET =
   process.env.NEXT_PUBLIC_BUSINESS_STREET ||
-  'TM-5 Apartment Tower 2nd Floor, Behind Bole Mega Hintsa near to Bole Dembel';
+  'Bole Dembel Shewadabo, Behind Mega Building, TM-5 Tower - 2nd Floor';
 
 /** Book consultation / contact messaging */
 const TELEGRAM_CONSULT =

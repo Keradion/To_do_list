@@ -12,6 +12,8 @@ export function PackagePrice({
   locale: Locale;
   dict: Dictionary['package'];
 }) {
+  const includes = [dict.includedTestPayment, ...dict.includes.split(/[;፤]/)].filter(Boolean);
+
   return (
     <section
       id="det-price"
@@ -26,7 +28,6 @@ export function PackagePrice({
           <h2 id="package-title" className="package__title">
             {dict.title}
           </h2>
-          <p className="package__subtitle">{dict.subtitle}</p>
         </header>
 
         <div className="package__prices" role="group" aria-label={dict.pricesAria}>
@@ -36,18 +37,17 @@ export function PackagePrice({
               <span className="package__amount">{dict.packagePrice}</span>
               <span className="package__currency">{dict.packageCurrency}</span>
             </p>
-          </div>
-          <div className="package__price-card package__price-card--test">
-            <p className="package__price-label">{dict.testPriceLabel}</p>
-            <p className="package__price package__price--test">
-              <span className="package__amount package__amount--test">{dict.testPrice}</span>
-              <span className="package__currency">{dict.testCurrency}</span>
-            </p>
+            <div className="package__payment-included">
+              <strong>{dict.includedTestPayment}</strong>
+              <span>{dict.includedFeeNote}</span>
+            </div>
           </div>
         </div>
 
         <p className="package__includes-label">{dict.includesLabel}</p>
-        <p className="package__includes">{dict.includes}</p>
+        <ul className="package__includes">
+          {includes.map((item) => <li key={item}>{item}</li>)}
+        </ul>
 
         <div className="package__actions">
           <a

@@ -3,7 +3,6 @@ import { getDictionary } from '@/content/dictionaries';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { SiteChrome } from '@/components/SiteChrome';
 import { HtmlLang } from '@/components/HtmlLang';
-import { InfoBar } from '@/components/InfoBar';
 import { JsonLd } from '@/components/schema/JsonLd';
 import { organizationSchema, localBusinessSchema } from '@/components/schema/schemas';
 
@@ -48,7 +47,6 @@ export default async function LocaleLayout({
   return (
     <>
       <HtmlLang locale={locale} />
-      <InfoBar />
       <JsonLd data={organizationSchema()} />
       <JsonLd data={localBusinessSchema()} />
       <SiteChrome locale={locale} dict={dict}>

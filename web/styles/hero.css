@@ -112,6 +112,54 @@
   display: none;
 }
 
+.floating-contact {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 90;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.floating-contact__link {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--color-white);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.24);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.floating-contact__link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.3);
+}
+
+.floating-contact__link--phone {
+  background: var(--color-teal);
+}
+
+.floating-contact__link--telegram {
+  background: #229ed9;
+}
+
+.floating-contact__link svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.floating-contact__link--telegram svg {
+  fill: currentColor;
+  stroke: none;
+}
+
 .nav__actions {
   display: flex;
   align-items: center;
