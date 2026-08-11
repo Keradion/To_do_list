@@ -21,7 +21,7 @@ const en = {
       '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription:
-      '2026 answers: DET price in Ethiopia (13,500 Birr / $70), Addis Ababa test room, prep since 2022, ~24 hr results, and the monthly free DET giveaway.',
+      '2026 answers: Lingua DET Package 14,499 ETB including the official $70 test payment, Addis Ababa test room, prep since 2022, ~24 hr results, and the monthly free DET giveaway.',
   },
   nav: {
     ariaMain: 'Main navigation',
@@ -279,7 +279,7 @@ const en = {
       },
       {
         q: 'How much is DET / the Duolingo English Test price in Ethiopia?',
-        a: 'Official Duolingo English Test fee is $70 USD (separate). Lingua DET Package is 14,500 ETB and includes: Free prep material; Quiet room; Laptop; Internet; Pre-test setup support; 24-hour result delivery.',
+        a: 'Lingua DET Package is 14,499 ETB and includes the official $70 Duolingo English Test payment, free prep material, a quiet room, laptop, internet, pre-test setup support, and 24-hour result delivery.',
       },
       {
         q: 'What services does Lingua provide?',
@@ -681,7 +681,7 @@ const am: Dictionary = {
       },
       {
         q: 'የዱኦሊንጎ እንግሊዝኛ ፈተና ምን ያህል ያስከፍላል?',
-        a: 'ኦፊሴላዊ የዱኦሊንጎ እንግሊዝኛ ፈተና ክፍያ $70 ዶላር ነው (ተለይቶ)። Lingua DET Package 14,500 ብር ነው እና የሚከተሉትን ያካትታል፦ ነጻ የዝግጅት ቁሳቁስ፤ ጸጥ ያለ ክፍል፤ ላፕቶፕ፤ ኢንተርኔት፤ የቅድመ-ፈተና ዝግጅት ድጋፍ፤ በ24 ሰዓት ውጤት ማድረስ።',
+        a: 'Lingua DET Package 14,499 ብር ነው እና ኦፊሴላዊውን 70 ዶላር የDuolingo English Test ክፍያ፣ ነጻ የዝግጅት ቁሳቁስ፣ ጸጥ ያለ ክፍል፣ ላፕቶፕ፣ ኢንተርኔት፣ የቅድመ-ፈተና ዝግጅት ድጋፍ እና በ24 ሰዓት ውጤት ማድረስን ያካትታል።',
       },
       {
         q: 'ሊንጉዋ ምን አገልግሎቶች ትሰጣለች?',

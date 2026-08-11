@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { LandingPage } from '@/components/LandingPage';
 import { getLanding, isLandingSlug, landingSlugs } from '@/content/landings';
 import { isLocale, type Locale } from '@/lib/i18n';
@@ -23,6 +23,9 @@ export async function generateMetadata({
   const { locale: localeParam, slug } = await params;
   if (!isLocale(localeParam) || !isLandingSlug(slug)) return {};
   const locale = localeParam as Locale;
+  if (locale === 'am') {
+    redirect(`/${slug}`);
+  }
   const content = getLanding(slug, locale);
   if (!content) return {};
   return buildMetadata({

@@ -14,7 +14,7 @@ const bilingualCorePaths = [
   '/blog',
 ];
 
-/** EN SEO landings — Next also serves `/am/...` locale routes (EN copy until AM landings ship). */
+/** English SEO landings. Amharic landing translations will be added when localized content is ready. */
 const landingPaths = landingSlugs.map((s) => `/${s}`);
 
 function enUrl(path: string) {
@@ -44,12 +44,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
       },
     });
-    entries.push({
-      url: amUrl(path),
-      lastModified: now,
-      changeFrequency: isHome ? 'weekly' : 'monthly',
-      priority: isHome ? 0.9 : 0.7,
-    });
+    if (bilingualCorePaths.includes(path)) {
+      entries.push({
+        url: amUrl(path),
+        lastModified: now,
+        changeFrequency: isHome ? 'weekly' : 'monthly',
+        priority: isHome ? 0.9 : 0.7,
+      });
+    }
   }
 
   for (const slug of getBlogSlugs()) {
