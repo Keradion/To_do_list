@@ -18,7 +18,7 @@ const en = {
       '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription:
-      '2026 answers: Duolingo English Test 12,999 ETB, Lingua Addis Ababa testing center 14,999 ETB, pay-after-result for eligible students, prep since 2022, and how to book.',
+      '2026 answers: Lingua DET Package 14,999 ETB including the official $70 test payment, pay-after-result for eligible students, prep since 2022, and how to book.',
   },
   nav: {
     ariaMain: 'Main navigation',
@@ -64,15 +64,14 @@ const en = {
     title: 'Duolingo English Test price in Ethiopia',
     subtitle: 'Two clear options. Eligible students pay after their result.',
     pricesAria: 'Duolingo English Test prices',
-    testPurchaseLabel: 'Duolingo English Test',
-    testPurchasePrice: '12,999',
-    testingCenterLabel: 'Lingua testing center',
-    testingCenterPrice: '14,999',
+    priceLabel: 'Lingua DET Package',
+    price: '14,999',
     currency: 'ETB',
+    feeIncluded: 'Official $70 Duolingo English Test payment included',
     payAfter: 'Pay after your result for eligible students. Terms apply.',
-    includesLabel: 'What the testing-center option includes',
+    includesLabel: 'What your package includes',
     includes:
-      'Prepared test room in Addis Ababa; Laptop and camera setup; Reliable internet and power backup; Pre-test setup support; Local test-day support',
+      'Official $70 test payment; Prepared test room in Addis Ababa; Laptop and camera setup; Reliable internet and power backup; Pre-test setup support; Local test-day support',
     cta: 'Check your eligibility',
     moreLink: 'See full price details',
   },
@@ -233,7 +232,7 @@ const en = {
       },
       {
         q: 'How much is DET / the Duolingo English Test price in Ethiopia?',
-        a: 'The Duolingo English Test is 12,999 ETB through Lingua. If you want to test at Lingua’s Addis Ababa testing center with a prepared test-day setup, the price is 14,999 ETB. Eligible students can pay after their result.',
+        a: 'The Lingua DET Package is 14,999 ETB and includes the official $70 Duolingo English Test payment. Eligible students can pay after their result.',
       },
       {
         q: 'Can I pay after my result?',

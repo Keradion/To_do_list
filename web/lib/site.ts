@@ -53,10 +53,10 @@ export const siteConfig = {
 
 /** Single source of truth for DET pricing and payment policy. Update here only. */
 export const detPricing = {
-  testPurchaseEtb: 12999,
-  testPurchaseEtbLabel: '12,999 ETB',
-  testingCenterEtb: 14999,
-  testingCenterEtbLabel: '14,999 ETB',
+  priceEtb: 14999,
+  priceEtbLabel: '14,999 ETB',
+  officialFeeUsd: '$70',
+  feeIncludedNote: 'Official $70 Duolingo English Test payment included',
   paymentPolicy: 'Pay after your result for eligible students. Terms apply.',
   lastVerified: '2026-08-20',
 };

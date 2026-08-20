@@ -35,21 +35,15 @@ export function PackagePrice({
         </header>
 
         <div className="package__prices" role="group" aria-label={dict.pricesAria}>
-          <div className="package__price-card">
-            <p className="package__price-label">{dict.testPurchaseLabel}</p>
-            <p className="package__price">
-              <span className="package__amount">{dict.testPurchasePrice}</span>
-              <span className="package__currency">{dict.currency}</span>
-            </p>
-          </div>
           <div className="package__price-card package__price-card--package">
-            <p className="package__price-label">{dict.testingCenterLabel}</p>
+            <p className="package__price-label">{dict.priceLabel}</p>
             <p className="package__price">
-              <span className="package__amount">{dict.testingCenterPrice}</span>
+              <span className="package__amount">{dict.price}</span>
               <span className="package__currency">{dict.currency}</span>
             </p>
             <div className="package__payment-included">
-              <strong>{dict.payAfter}</strong>
+              <strong>{dict.feeIncluded}</strong>
+              <span>{dict.payAfter}</span>
             </div>
           </div>
         </div>
