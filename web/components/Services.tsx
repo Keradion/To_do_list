@@ -54,17 +54,6 @@ export function Services({ dict }: { dict: Dictionary['services'] }) {
                 {'hook' in card && card.hook ? (
                   <p className="services__hook">{card.hook}</p>
                 ) : null}
-                {'speedFast' in card && card.speedFast ? (
-                  <p className="services__speed" aria-label={card.speedAria}>
-                    <span className="services__speed-fast">
-                      <strong>{card.speedFast}</strong> {card.speedFastLabel}
-                    </span>
-                    <span className="services__speed-vs">{card.speedVs}</span>
-                    <span className="services__speed-std">
-                      <strong>{card.speedStd}</strong> {card.speedStdLabel}
-                    </span>
-                  </p>
-                ) : null}
                 <p className="services__desc">{card.desc}</p>
                 <ul className="services__features">
                   {card.features.map((f) => (

@@ -16,6 +16,7 @@ import '@/styles/path.css';
 import '@/styles/programs.css';
 import '@/styles/results.css';
 import '@/styles/testimonials.css';
+import '@/styles/promo-bar.css';
 import '@/styles/faq.css';
 import '@/styles/peer-card.css';
 import '@/styles/entry.css';
