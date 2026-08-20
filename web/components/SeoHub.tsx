@@ -7,6 +7,7 @@ const links = [
   { href: '/duolingo-test-center-addis-ababa', label: 'Duolingo English Test Center' },
   { href: '/duolingo-test-preparation', label: 'DET preparation' },
   { href: '/duolingo-test-materials', label: 'DET materials & practice' },
+  { href: '/duolingo-vs-ielts-vs-toefl-ethiopia', label: 'Duolingo vs IELTS vs TOEFL in Ethiopia' },
   { href: '/duolingo-vs-ielts', label: 'Duolingo vs IELTS' },
   { href: '/duolingo-vs-toefl', label: 'Duolingo vs TOEFL' },
   { href: '/ielts-in-ethiopia', label: 'IELTS in Ethiopia' },

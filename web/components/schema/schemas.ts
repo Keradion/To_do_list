@@ -1,4 +1,4 @@
-import { siteConfig } from '@/lib/site';
+import { siteConfig, detPricing, partnerNetwork } from '@/lib/site';
 import type { Locale } from '@/lib/i18n';
 
 const org = () => ({
@@ -9,7 +9,7 @@ const org = () => ({
   url: siteConfig.url,
   logo: `${siteConfig.url}/assets/logos/lingua-horizontal.svg`,
   description:
-    'Duolingo English Test preparation, purchase, and exam-room support in Addis Ababa, Ethiopia (2026). Lingua DET Package 14,499 ETB includes the official $70 Duolingo English Test payment, free prep material, quiet room, laptop, internet, pre-test setup support, and 24-hour result delivery.',
+    'Duolingo English Test purchase, testing center, and preparation in Addis Ababa, Ethiopia (2026). Take the DET for 12,999 ETB, or use the Lingua Addis Ababa testing center for 14,999 ETB with a prepared test-day setup. Eligible students can pay after their result.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: siteConfig.business.streetAddress,
@@ -17,6 +17,11 @@ const org = () => ({
     addressCountry: siteConfig.business.country,
   },
   areaServed: { '@type': 'Country', name: siteConfig.business.countryName },
+  memberOf: {
+    '@type': 'Organization',
+    name: partnerNetwork.name,
+    ...(partnerNetwork.profileUrl ? { url: partnerNetwork.profileUrl } : {}),
+  },
   ...(siteConfig.business.phone ? { telephone: siteConfig.business.phone } : {}),
   email: siteConfig.business.email,
   sameAs: [
@@ -37,7 +42,7 @@ export function organizationSchema() {
         url: siteConfig.url,
         name: siteConfig.name,
         publisher: { '@id': `${siteConfig.url}/#organization` },
-        inLanguage: ['en', 'am'],
+        inLanguage: 'en',
       },
     ],
   };
@@ -119,14 +124,15 @@ export function courseSchema({
   };
 }
 
-/** Lingua DET Package is an in-person testing and support service, not a retail product. */
+/** Duolingo English Test purchase and testing-center service in Addis Ababa, not a retail product. */
 export function packageOfferSchema() {
+  const priceUrl = `${siteConfig.url}/duolingo-english-test-price-ethiopia`;
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: 'Lingua DET Package',
+    name: 'Duolingo English Test in Ethiopia — purchase & testing center',
     description:
-      'Lingua DET Package in Addis Ababa, Ethiopia: 14,499 ETB. Includes the official $70 Duolingo English Test payment, free prep material, quiet room, laptop, internet, pre-test setup support, and 24-hour result delivery.',
+      'Take the Duolingo English Test through Lingua in Ethiopia for 12,999 ETB, or use the Addis Ababa testing center for 14,999 ETB with a prepared test-day setup. Eligible students can pay after their result.',
     provider: { '@id': `${siteConfig.url}/#organization` },
     areaServed: {
       '@type': 'City',
@@ -136,17 +142,28 @@ export function packageOfferSchema() {
         addressCountry: siteConfig.business.country,
       },
     },
-    url: `${siteConfig.url}/#det-price`,
-    offers: {
-      '@type': 'Offer',
-      name: 'Lingua DET Package',
-      price: '14499',
-      priceCurrency: 'ETB',
-      availability: 'https://schema.org/InStock',
-      url: `${siteConfig.url}/#det-price`,
-      description:
-        'Includes the official $70 Duolingo English Test payment; free prep material; quiet room; laptop; internet; pre-test setup support; 24-hour result delivery',
-    },
+    url: priceUrl,
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Duolingo English Test purchase',
+        price: String(detPricing.testPurchaseEtb),
+        priceCurrency: 'ETB',
+        availability: 'https://schema.org/InStock',
+        url: priceUrl,
+        description: 'Duolingo English Test purchase through Lingua in Ethiopia.',
+      },
+      {
+        '@type': 'Offer',
+        name: 'Lingua Addis Ababa testing center',
+        price: String(detPricing.testingCenterEtb),
+        priceCurrency: 'ETB',
+        availability: 'https://schema.org/InStock',
+        url: priceUrl,
+        description:
+          'Duolingo English Test at the Lingua Addis Ababa testing center with a prepared test-day setup. Eligible students can pay after their result.',
+      },
+    ],
   };
 }
 

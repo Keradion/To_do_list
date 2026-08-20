@@ -3,10 +3,9 @@ import { siteConfig } from '@/lib/site';
 import { getBlogSlugs } from '@/content/blog/registry';
 import { landingSlugs } from '@/content/landings';
 
-/** Core pages that exist in both EN and AM locales in the Next app. */
-const bilingualCorePaths = [
+/** Core public pages. The English site is the sole indexable version. */
+const corePaths = [
   '',
-  '/giveaway',
   '/partners',
   '/results',
   '/testimonials',
@@ -14,22 +13,18 @@ const bilingualCorePaths = [
   '/blog',
 ];
 
-/** English SEO landings. Amharic landing translations will be added when localized content is ready. */
+/** English SEO landing pages. */
 const landingPaths = landingSlugs.map((s) => `/${s}`);
 
 function enUrl(path: string) {
   return `${siteConfig.url}${path || '/'}`;
 }
 
-function amUrl(path: string) {
-  return `${siteConfig.url}/am${path}`;
-}
-
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
   const now = new Date();
 
-  for (const path of [...bilingualCorePaths, ...landingPaths]) {
+  for (const path of [...corePaths, ...landingPaths]) {
     const isHome = path === '';
     entries.push({
       url: enUrl(path),
@@ -39,19 +34,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: {
         languages: {
           en: enUrl(path),
-          am: amUrl(path),
           'x-default': enUrl(path),
         },
       },
     });
-    if (bilingualCorePaths.includes(path)) {
-      entries.push({
-        url: amUrl(path),
-        lastModified: now,
-        changeFrequency: isHome ? 'weekly' : 'monthly',
-        priority: isHome ? 0.9 : 0.7,
-      });
-    }
   }
 
   for (const slug of getBlogSlugs()) {
@@ -64,16 +50,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: {
         languages: {
           en: enUrl(path),
-          am: amUrl(path),
           'x-default': enUrl(path),
         },
       },
-    });
-    entries.push({
-      url: amUrl(path),
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.5,
     });
   }
 

@@ -2,21 +2,21 @@ const publicPhone = process.env.NEXT_PUBLIC_BUSINESS_PHONE || '+251947448440';
 
 const STREET =
   process.env.NEXT_PUBLIC_BUSINESS_STREET ||
-  'Bole Dembel Shewadabo, Behind Mega Building, TM-5 Tower - 2nd Floor';
+  'Bole Dembel Shewadabo, Behind Mega Building, TM-5 Tower (next to 3 Real Estate Building) - 2nd Floor';
 
 /** Book consultation / contact messaging */
 const TELEGRAM_CONSULT =
   process.env.NEXT_PUBLIC_TELEGRAM_CONSULT ||
   'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.';
 
-/** Brand / channel (giveaway, public profile) */
+/** Brand / channel (public profile) */
 const TELEGRAM_CHANNEL =
   process.env.NEXT_PUBLIC_TELEGRAM_CHANNEL || 'https://t.me/linguatesting';
 
 export const siteConfig = {
   name: 'Lingua Proficiency Testing Ethiopia',
   legalName: 'Lingua Proficiency Testing Ethiopia',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://linguatesting.com',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.linguatesting.com',
   formEndpoint: process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT || '',
   /** Primary contact CTA — book consultation & contact us */
   telegram: TELEGRAM_CONSULT,
@@ -49,6 +49,26 @@ export const siteConfig = {
     ],
     gbpUrl: process.env.NEXT_PUBLIC_GBP_URL || '',
   },
+};
+
+/** Single source of truth for DET pricing and payment policy. Update here only. */
+export const detPricing = {
+  testPurchaseEtb: 12999,
+  testPurchaseEtbLabel: '12,999 ETB',
+  testingCenterEtb: 14999,
+  testingCenterEtbLabel: '14,999 ETB',
+  paymentPolicy: 'Pay after your result for eligible students. Terms apply.',
+  lastVerified: '2026-08-20',
+};
+
+/** Duolingo English Test Global Partner Network (GPN) membership — single source of truth. */
+export const partnerNetwork = {
+  name: 'Duolingo English Test Global Partner Network',
+  shortName: 'GPN',
+  statement:
+    'Lingua is a member of the Duolingo English Test Global Partner Network (GPN), delivering the Duolingo English Test in Addis Ababa, Ethiopia.',
+  proofLine: 'Duolingo English Test Global Partner Network (GPN) member · Addis Ababa, Ethiopia',
+  profileUrl: '',
 };
 
 /** Priority order mirrors GSC demand (highest volume / gaps first). */

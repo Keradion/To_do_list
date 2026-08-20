@@ -78,8 +78,7 @@ export function TestimonialsGrid({
 
         <ul className="testimonials__grid">
           {items.map((item) => {
-            const quote =
-              locale === 'am' ? item.quoteAm || item.quoteEn : item.quoteEn;
+            const quote = item.quoteEn;
             return (
               <li key={item.id}>
                 <article className="testimonials__card">

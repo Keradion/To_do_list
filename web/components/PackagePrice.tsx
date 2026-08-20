@@ -1,7 +1,8 @@
+import Link from 'next/link';
 import type { Dictionary } from '@/content/dictionaries';
 import { JsonLd } from '@/components/schema/JsonLd';
 import { packageOfferSchema } from '@/components/schema/schemas';
-import { type Locale } from '@/lib/i18n';
+import { localePath, type Locale } from '@/lib/i18n';
 import { siteConfig } from '@/lib/site';
 
 export function PackagePrice({
@@ -11,7 +12,10 @@ export function PackagePrice({
   locale: Locale;
   dict: Dictionary['package'];
 }) {
-  const includes = [dict.includedTestPayment, ...dict.includes.split(/[;፤]/)].filter(Boolean);
+  const includes = dict.includes
+    .split(/[;፤]/)
+    .map((s) => s.trim())
+    .filter(Boolean);
 
   return (
     <section
@@ -27,18 +31,25 @@ export function PackagePrice({
           <h2 id="package-title" className="package__title">
             {dict.title}
           </h2>
+          {dict.subtitle ? <p className="package__subtitle">{dict.subtitle}</p> : null}
         </header>
 
         <div className="package__prices" role="group" aria-label={dict.pricesAria}>
-          <div className="package__price-card package__price-card--package">
-            <p className="package__price-label">{dict.packagePriceLabel}</p>
+          <div className="package__price-card">
+            <p className="package__price-label">{dict.testPurchaseLabel}</p>
             <p className="package__price">
-              <span className="package__amount">{dict.packagePrice}</span>
-              <span className="package__currency">{dict.packageCurrency}</span>
+              <span className="package__amount">{dict.testPurchasePrice}</span>
+              <span className="package__currency">{dict.currency}</span>
+            </p>
+          </div>
+          <div className="package__price-card package__price-card--package">
+            <p className="package__price-label">{dict.testingCenterLabel}</p>
+            <p className="package__price">
+              <span className="package__amount">{dict.testingCenterPrice}</span>
+              <span className="package__currency">{dict.currency}</span>
             </p>
             <div className="package__payment-included">
-              <strong>{dict.includedTestPayment}</strong>
-              {dict.includedFeeNote ? <span>{dict.includedFeeNote}</span> : null}
+              <strong>{dict.payAfter}</strong>
             </div>
           </div>
         </div>
@@ -57,14 +68,12 @@ export function PackagePrice({
           >
             {dict.cta}
           </a>
-          <a
-            href="https://englishtest.duolingo.com/"
+          <Link
+            href={localePath(locale, '/duolingo-english-test-price-ethiopia')}
             className="package__more"
-            target="_blank"
-            rel="noopener noreferrer"
           >
             {dict.moreLink}
-          </a>
+          </Link>
         </div>
       </div>
     </section>

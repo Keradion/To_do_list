@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { Dictionary } from '@/content/dictionaries';
 import { localePath, type Locale } from '@/lib/i18n';
-import { siteConfig } from '@/lib/site';
+import { siteConfig, partnerNetwork } from '@/lib/site';
 
 export function Footer({
   locale,
@@ -24,6 +24,7 @@ export function Footer({
           />
         </Link>
         <p className="footer__tagline">{dict.tagline}</p>
+        <p className="footer__partner-network">{partnerNetwork.statement}</p>
         <address className="footer__nap">
           <span className="footer__nap-line">
             <strong>{siteConfig.name}</strong> · {b.streetAddress}, {b.locality}, {b.countryName}

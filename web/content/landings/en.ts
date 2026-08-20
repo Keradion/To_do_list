@@ -13,6 +13,7 @@ export const landingSlugs = [
   'toefl-in-ethiopia',
   'duolingo-vs-ielts',
   'duolingo-vs-toefl',
+  'duolingo-vs-ielts-vs-toefl-ethiopia',
 ] as const;
 
 export type LandingSlug = (typeof landingSlugs)[number];
@@ -30,7 +31,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       eyebrow: 'Duolingo English Test · Ethiopia · 2026',
       title: 'Duolingo English Test in Ethiopia (2026) — prep, purchase & exam room',
       metaTitle: 'Duolingo English Test Ethiopia 2026 — Prep & Exam Room | Lingua',
-      metaDescription: 'Take the Duolingo English Test in Ethiopia without the stress. 1:1 prep since 2022, quiet exam room in Addis Ababa. Results in ~24 hrs. Free consultation.',
+      metaDescription: 'Take the Duolingo English Test in Ethiopia without the stress. 1:1 prep since 2022, a prepared testing center in Addis Ababa, and a pay-after-result option for eligible students. Free consultation.',
       keywords: [
         'duolingo english test in ethiopia',
         'duolingo english test ethiopia',
@@ -44,8 +45,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       breadcrumbs: crumbs(locale, 'DET in Ethiopia', '/duolingo-english-test-ethiopia'),
       stats: [
         { strong: 'Since 2022', label: 'DET prep in Addis Ababa' },
-        { strong: '24 hr', label: 'Result delivery with Lingua' },
-        { strong: '14,499 Birr', label: 'All-in DET package (official $70 payment included)' },
+        { strong: '12,999 ETB', label: 'Duolingo English Test' },
+        { strong: '14,999 ETB', label: 'Testing center (pay after result for eligible students)' },
       ],
       sections: [
         {
@@ -55,12 +56,12 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           ],
         },
         {
-          heading: 'What your 14,499 ETB package includes',
+          heading: 'Duolingo English Test price in Ethiopia',
           list: [
-            'Official $70 Duolingo English Test payment',
-            'Quiet exam room in Addis Ababa with reliable internet and power backup',
-            'Laptop, camera setup, and pre-test support',
-            'Free DET preparation material and 24-hour result delivery',
+            'Duolingo English Test: 12,999 ETB',
+            'Lingua Addis Ababa testing center: 14,999 ETB',
+            'Prepared test room, laptop, reliable internet, and power backup',
+            'Local test-day support, with a pay-after-result option for eligible students',
           ],
         },
         {
@@ -77,19 +78,19 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           {
             q: 'How much is the Duolingo English Test in Ethiopia?',
-            a: 'Lingua DET Package is 14,499 ETB. It includes the official $70 Duolingo English Test payment, test room, laptop, internet, pre-test setup support, free preparation material, and 24-hour results.',
+            a: 'The Duolingo English Test is 12,999 ETB through Lingua. Testing at Lingua’s Addis Ababa center with a prepared test-day setup is 14,999 ETB, and eligible students can pay after their result.',
           },
           {
             q: 'Can I take the Duolingo English Test in Addis Ababa?',
-            a: 'Yes. You can take it at home when your room, internet, and equipment meet Duolingo rules, or book Lingua’s ready test room in Addis Ababa.',
+            a: 'Yes. You can take it at home when your room, internet, and equipment meet Duolingo rules, or book Lingua’s prepared test room in Addis Ababa.',
           },
           {
             q: 'What do I need to bring to the test?',
             a: 'Bring your passport or national ID. It must match the name on your Duolingo account.',
           },
           {
-            q: 'How fast are DET results?',
-            a: 'Standard DET results often arrive in about 48 hours. When you purchase through Lingua, we typically deliver results in about 24 hours.',
+            q: 'Can I pay after my result?',
+            a: 'Eligible students can test at Lingua’s Addis Ababa center and pay after their result is available. Terms and eligibility apply.',
           },
         ],
       },
@@ -114,7 +115,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       eyebrow: 'DET center · Addis Ababa · Ethiopia · 2026',
       title: 'Duolingo Test Center in Addis Ababa',
       metaTitle: 'Duolingo Test Center Addis Ababa 2026 | Lingua',
-      metaDescription: 'Duolingo test center in Addis Ababa: 14,499 ETB all-in, including the official $70 DET payment, quiet room, laptop, internet, setup support, and 24-hour results.',
+      metaDescription: 'Duolingo English Test center in Addis Ababa: test with a prepared room, laptop, internet, and power backup for 14,999 ETB. Eligible students can pay after their result.',
       keywords: [
         'duolingo english test center',
         'duolingo test center',
@@ -129,19 +130,25 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       secondaryCta: { label: 'Register and practice free', href: 'https://englishtest.duolingo.com/' },
       breadcrumbs: crumbs(locale, 'DET center', '/duolingo-test-center-addis-ababa'),
       stats: [
-        { strong: '14,499 ETB', label: 'All-in package price' },
-        { strong: '$70 included', label: 'Official DET payment' },
-        { strong: '24 hours', label: 'Result delivery' },
+        { strong: '14,999 ETB', label: 'Testing-center option' },
+        { strong: 'Pay after result', label: 'For eligible students' },
+        { strong: 'Addis Ababa', label: 'Prepared test room' },
       ],
       sections: [
         {
+          heading: 'A Duolingo Global Partner Network member in Addis Ababa',
+          paragraphs: [
+            'Lingua is a member of the Duolingo English Test Global Partner Network (GPN), delivering the Duolingo English Test in Addis Ababa, Ethiopia. Testing with an authorized partner means a verified, reliable environment for your exam.',
+          ],
+        },
+        {
           heading: 'What is included',
           list: [
-            'Official $70 Duolingo English Test payment',
-            'Quiet test room with reliable internet and power backup',
+            'Prepared test room in Addis Ababa',
+            'Reliable internet and power backup',
             'Laptop and camera setup',
             'Pre-test check for your ID, camera, and microphone',
-            'Free preparation material and 24-hour result delivery',
+            'Local test-day support',
           ],
         },
         {
@@ -164,12 +171,12 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Duolingo English Test Center FAQ',
         items: [
           {
-            q: 'What does the package cost?',
-            a: 'Lingua DET Package is 14,499 ETB. It includes the official $70 Duolingo English Test payment, test room, laptop, internet, pre-test setup support, preparation material, and 24-hour results.',
+            q: 'What does the testing-center option cost?',
+            a: 'Testing at Lingua’s Addis Ababa center is 14,999 ETB with a prepared test room, laptop, internet, power backup, and local test-day support. The Duolingo English Test on its own is 12,999 ETB.',
           },
           {
-            q: 'Do I pay the $70 test fee separately?',
-            a: 'No. The official $70 Duolingo English Test payment is included in the 14,499 ETB package.',
+            q: 'Can I pay after my result?',
+            a: 'Yes — eligible students can test at the Addis Ababa center and pay after their result is available. Terms and eligibility apply; message us to confirm.',
           },
           {
             q: 'What should I bring?',
@@ -177,14 +184,14 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           },
           {
             q: 'Can I take the test at home instead?',
-            a: 'Yes, if your internet, room, laptop, camera, and power meet Duolingo’s rules. Our test room is available for students who want a ready setup.',
+            a: 'Yes, if your internet, room, laptop, camera, and power meet Duolingo’s rules. The testing center is for students who want a ready, reliable setup.',
           },
         ],
       },
       ctaCard: {
         title: 'Book the Duolingo English Test Center',
-        text: 'Message us to reserve a consultation for test purchase and Duolingo English Test Center support in Addis Ababa.',
-        primary: 'Book consultation',
+        text: 'Message us to check eligibility, reserve a test time, and get testing-center support in Addis Ababa.',
+        primary: 'Check your eligibility',
         secondary: 'Message on Telegram',
       },
       related: {
@@ -200,8 +207,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-english-test-price-ethiopia': () => ({
       eyebrow: 'DET price · Ethiopia · Addis Ababa · 2026',
       title: 'Duolingo English Test Price in Ethiopia (2026)',
-      metaTitle: 'DET Price Ethiopia 2026: 14,499 ETB All-In | Lingua',
-      metaDescription: 'Lingua DET Package in Addis Ababa: 14,499 ETB including the official $70 Duolingo English Test payment, quiet room, laptop, internet, prep material, and 24-hour results.',
+      metaTitle: 'Duolingo English Test Price in Ethiopia (2026): 12,999 ETB | Test Center 14,999 ETB',
+      metaDescription: 'The Duolingo English Test costs 12,999 ETB through Lingua. Use Lingua’s Addis Ababa testing center for 14,999 ETB, with a prepared test-day setup and an eligible pay-after-result option.',
       keywords: [
         'duolingo test price in ethiopia',
         'duolingo english test price in ethiopia',
@@ -212,56 +219,63 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         'duolingo english test',
       ],
       lede:
-        'Lingua DET Package is 14,499 ETB. The official $70 Duolingo English Test payment is included.',
+        'The Duolingo English Test costs 12,999 ETB through Lingua. Students who use Lingua’s Addis Ababa testing center pay 14,999 ETB. Eligible students can take the test first and pay after their result is available.',
       primaryCta: {
-        label: 'Book your test room',
+        label: 'Check your eligibility',
         href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.',
       },
-      secondaryCta: { label: 'Register and practice free', href: 'https://englishtest.duolingo.com/' },
+      secondaryCta: { label: 'View the testing center', href: '/duolingo-test-center-addis-ababa' },
       breadcrumbs: crumbs(locale, 'DET price', '/duolingo-english-test-price-ethiopia'),
       stats: [
-        { strong: '14,499 ETB', label: 'Lingua DET Package' },
-        { strong: '$70 USD', label: 'Official test payment included' },
-        { strong: '1 hour', label: 'Duration' },
-        { strong: '24 hours', label: 'Results (vs typical 48)' },
+        { strong: '12,999 ETB', label: 'Duolingo English Test' },
+        { strong: '14,999 ETB', label: 'Testing center in Addis Ababa' },
+        { strong: 'Pay after result', label: 'For eligible students' },
       ],
       sections: [
         {
-          heading: '14,499 ETB covers your full test-day setup',
+          heading: 'Duolingo English Test price options',
           paragraphs: [
-            'You pay one package price. The official $70 Duolingo English Test payment is included, along with the room, equipment, support, and results service below.',
+            'Choose the option that fits how you want to test. The test purchase is for students with a compliant home setup. The testing-center option adds a prepared test-day environment in Addis Ababa.',
           ],
           table: {
-            headers: ['Included in your 14,499 ETB package'],
+            headers: ['Option', 'Price', 'Best for'],
             rows: [
-              ['Official $70 Duolingo English Test payment'],
-              ['Quiet exam room in Addis Ababa'],
-              ['Reliable internet and power backup'],
-              ['Laptop and camera setup'],
-              ['Pre-test setup support'],
-              ['Free DET preparation material'],
-              ['24-hour result delivery'],
+              ['Duolingo English Test purchase', '12,999 ETB', 'Students with a compliant home setup'],
+              ['Lingua testing center (Addis Ababa)', '14,999 ETB', 'Students who want a prepared test-day setup'],
             ],
           },
+          callout: 'Lingua is a member of the Duolingo English Test Global Partner Network (GPN), delivering the Duolingo English Test in Addis Ababa, Ethiopia.',
         },
         {
-          heading: 'What is included',
+          heading: 'Pay after your result',
+          paragraphs: [
+            'Eligible students can take the Duolingo English Test at Lingua’s Addis Ababa testing center and pay after their result is available. This helps you avoid paying the full amount before you know your test was completed.',
+          ],
+          callout: 'Pay-after-result is available to eligible students at the testing center. Terms and eligibility apply — message us to confirm before you book.',
+        },
+        {
+          heading: 'What the testing-center option includes',
           list: [
-            'Official $70 Duolingo English Test payment',
-            '24-hour result delivery (vs typical 48 hours)',
-            'Free DET preparation material',
+            'Prepared test room in Addis Ababa',
+            'Laptop and camera setup',
             'Reliable internet and power backup',
-            'Laptop',
             'Pre-test setup support',
-            'Quiet exam room in Addis Ababa',
+            'Local test-day support',
+          ],
+        },
+        {
+          heading: 'Should you test at home or at the center?',
+          list: [
+            'Choose the 12,999 ETB test purchase if you have a quiet room, stable internet, power backup, and a compatible device.',
+            'Choose the 14,999 ETB testing-center option if you want a reliable, prepared setup and local support on test day.',
           ],
         },
         {
           heading: 'How to book',
           list: [
-            'Call or message us at 09-47-44-84-40 to choose a test time.',
+            'Call or message us at 09-47-44-84-40 to check eligibility and choose a test time.',
             'We confirm your booking and prepare your test setup.',
-            'Bring your passport or national ID on test day.',
+            'Bring your passport or national ID that matches your Duolingo account.',
           ],
         },
       ],
@@ -269,27 +283,31 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Duolingo English Test price FAQ',
         items: [
           {
-            q: 'How much is the Duolingo English Test package?',
-            a: 'Lingua DET Package is 14,499 ETB. It includes the official $70 Duolingo English Test payment, a quiet room, laptop, internet, pre-test setup support, free preparation material, and 24-hour results.',
+            q: 'How much is the Duolingo English Test in Ethiopia?',
+            a: 'The Duolingo English Test is 12,999 ETB through Lingua. Testing at Lingua’s Addis Ababa center with a prepared test-day setup is 14,999 ETB.',
           },
           {
-            q: 'Do I pay the $70 test fee separately?',
-            a: 'No. The official $70 Duolingo English Test payment is included in the 14,499 ETB package.',
+            q: 'Why is the testing-center option 14,999 ETB?',
+            a: 'The 14,999 ETB option adds a prepared test room in Addis Ababa with a laptop, camera setup, reliable internet, power backup, and local test-day support.',
+          },
+          {
+            q: 'Can I pay after my result?',
+            a: 'Yes — eligible students can test at the Addis Ababa center and pay after their result is available. Terms and eligibility apply; message us to confirm.',
+          },
+          {
+            q: 'Can I take the test from home?',
+            a: 'Yes, if your room, internet, power, and device meet Duolingo’s requirements. Many students prefer the testing center to avoid setup and connection problems.',
           },
           {
             q: 'What do I need to bring?',
             a: 'Bring your passport or national ID. It must match the name on your Duolingo account.',
           },
-          {
-            q: 'When do I receive my results?',
-            a: 'With the Lingua Package, results are typically delivered in 24 hours — not the typical 48-hour wait.',
-          },
         ],
       },
       ctaCard: {
-        title: 'Book the Lingua Package',
-        text: 'Book your slot with Lingua and get a complete, well-prepared test-day setup in Addis Ababa.',
-        primary: 'Book consultation',
+        title: 'Check your eligibility to pay after your result',
+        text: 'Message us to confirm eligibility, choose a test time, and book your Duolingo English Test in Addis Ababa.',
+        primary: 'Check your eligibility',
         secondary: 'Message on Telegram',
       },
       related: {
@@ -297,7 +315,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           { label: 'DET overview', path: '/duolingo-english-test-ethiopia' },
           { label: 'Duolingo test center', path: '/duolingo-test-center-addis-ababa' },
-          { label: 'Free giveaway', path: '/giveaway' },
+          { label: 'Duolingo vs IELTS vs TOEFL cost', path: '/duolingo-vs-ielts-vs-toefl-ethiopia' },
         ],
       },
     }),
@@ -524,7 +542,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         'toefl price ethiopia',
       ],
       lede:
-        'Looking for TOEFL exam price in Ethiopia or TOEFL Addis Ababa guidance? TOEFL iBT usually costs more than Lingua’s 14,499 ETB Duolingo English Test package, which includes the official $70 test payment. Lingua’s TOEFL program is launching soon — meanwhile we help you compare TOEFL vs DET for your shortlist.',
+        'Looking for TOEFL exam price in Ethiopia or TOEFL Addis Ababa guidance? TOEFL iBT usually costs more than the Duolingo English Test, which is 12,999 ETB through Lingua (14,999 ETB to test at the Addis Ababa center). Lingua’s TOEFL program is launching soon — meanwhile we help you compare TOEFL vs DET for your shortlist.',
       primaryCta: { label: 'Discuss TOEFL vs DET', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Compare DET vs TOEFL', href: '/duolingo-vs-toefl' },
       breadcrumbs: crumbs(locale, 'TOEFL in Ethiopia', '/toefl-in-ethiopia'),
@@ -532,7 +550,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'TOEFL exam price in Ethiopia',
           paragraphs: [
-            'TOEFL exam price in Ethiopia varies with ETS registration fees (typically paid in USD) plus any local logistics. It is almost always higher than Lingua’s Duolingo English Test package at 14,499 ETB, including the official $70 test payment.',
+            'TOEFL exam price in Ethiopia varies with ETS registration fees (typically paid in USD) plus any local logistics. It is almost always higher than the Duolingo English Test, which is 12,999 ETB through Lingua (14,999 ETB to test at the Addis Ababa center).',
             'Confirm the live ETS fee on the official TOEFL site before you budget. If every school on your list accepts DET, you may save both money and weeks of prep time.',
           ],
         },
@@ -565,7 +583,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           {
             q: 'What is the TOEFL exam price in Ethiopia?',
-            a: 'TOEFL exam price in Ethiopia follows the official ETS TOEFL iBT fee (USD) plus any local costs. It is typically higher than Lingua’s Duolingo English Test package at 14,499 ETB, including the official $70 test payment. Check ETS for the current registration fee.',
+            a: 'TOEFL exam price in Ethiopia follows the official ETS TOEFL iBT fee (USD) plus any local costs. It is typically higher than the Duolingo English Test, which is 12,999 ETB through Lingua (14,999 ETB to test at the Addis Ababa center). Check ETS for the current registration fee.',
           },
           {
             q: 'Can I use DET instead of TOEFL?',
@@ -711,6 +729,107 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'DET vs IELTS', path: '/duolingo-vs-ielts' },
           { label: 'DET preparation', path: '/duolingo-test-preparation' },
           { label: 'DET price', path: '/duolingo-english-test-price-ethiopia' },
+        ],
+      },
+    }),
+
+    'duolingo-vs-ielts-vs-toefl-ethiopia': () => ({
+      eyebrow: 'Comparison · Ethiopia · 2026',
+      title: 'Duolingo vs IELTS vs TOEFL in Ethiopia (2026): Price, Format & Which Test to Take',
+      metaTitle: 'Duolingo vs IELTS vs TOEFL in Ethiopia (2026): Prices & Comparison | Lingua',
+      metaDescription: 'Compare Duolingo, IELTS, and TOEFL in Ethiopia for 2026: prices, test length, format, university acceptance, results timing, and which English test fits your study-abroad plan.',
+      keywords: [
+        'duolingo vs ielts vs toefl ethiopia',
+        'ielts toefl duolingo price ethiopia',
+        'english test comparison ethiopia',
+        'which english test to take ethiopia',
+        'duolingo vs ielts',
+        'duolingo vs toefl',
+      ],
+      lede:
+        'Choosing between the Duolingo English Test, IELTS, and TOEFL in Ethiopia depends on your university list, budget, deadline, and preferred test format. This 2026 comparison explains the cost, duration, format, and acceptance for each test.',
+      primaryCta: {
+        label: 'Get a recommendation',
+        href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.',
+      },
+      secondaryCta: { label: 'See DET price', href: '/duolingo-english-test-price-ethiopia' },
+      breadcrumbs: crumbs(locale, 'Duolingo vs IELTS vs TOEFL', '/duolingo-vs-ielts-vs-toefl-ethiopia'),
+      sections: [
+        {
+          heading: 'Quick answer: check university acceptance first',
+          paragraphs: [
+            'Always confirm which test each university on your list accepts before you pay. When the Duolingo English Test is accepted, it is usually the faster and more affordable option for Ethiopian students. Choose IELTS or TOEFL when a specific program or visa route requires it.',
+          ],
+        },
+        {
+          heading: 'Duolingo vs IELTS vs TOEFL in Ethiopia (2026)',
+          table: {
+            headers: ['Test', 'Ethiopia price', 'Duration', 'Best for'],
+            rows: [
+              ['Duolingo English Test', '12,999 ETB (14,999 ETB at Lingua center)', '~1 hour', 'Universities that accept DET'],
+              ['IELTS', 'Confirm with the official Ethiopian provider', '~2 hours 45 min', 'UK, visa, or IELTS-required programs'],
+              ['TOEFL iBT', 'Confirm with ETS / the Ethiopian provider', '~2 hours', 'US programs or TOEFL-required departments'],
+            ],
+          },
+          callout: 'We do not publish unverified IELTS or TOEFL fees. Confirm the current price with the official provider before you budget.',
+        },
+        {
+          heading: 'Duolingo English Test',
+          paragraphs: [
+            'The DET is a computer-adaptive online test accepted by thousands of universities. Through Lingua it is 12,999 ETB, or 14,999 ETB to test at the Addis Ababa center with a prepared setup — and eligible students can pay after their result.',
+          ],
+        },
+        {
+          heading: 'IELTS',
+          paragraphs: [
+            'IELTS (Academic) is widely accepted for the UK, Canada, Australia, and much of Europe, and is sometimes required for visas. It is a longer, four-skill test. Confirm the current fee with the official Ethiopian provider.',
+          ],
+        },
+        {
+          heading: 'TOEFL iBT',
+          paragraphs: [
+            'TOEFL iBT is preferred or required by some US programs and departments. It is longer and usually more expensive than the DET. Confirm the current ETS registration fee before you budget.',
+          ],
+        },
+        {
+          heading: 'Which test should you take?',
+          list: [
+            'All your programs accept DET → the Duolingo English Test is usually the practical, faster, lower-cost choice.',
+            'A must-have university or visa route lists IELTS → plan for IELTS.',
+            'A dream program is TOEFL-only → schedule TOEFL early and use DET for schools that allow it.',
+          ],
+        },
+      ],
+      faq: {
+        title: 'Duolingo vs IELTS vs TOEFL FAQ',
+        items: [
+          {
+            q: 'Which English test is cheapest in Ethiopia?',
+            a: 'The Duolingo English Test is usually the most affordable at 12,999 ETB through Lingua (14,999 ETB to test at the Addis Ababa center). IELTS and TOEFL fees are typically higher — confirm current fees with the official providers.',
+          },
+          {
+            q: 'Do universities accept the Duolingo English Test?',
+            a: 'Thousands of universities accept the DET, including many popular destinations for Ethiopian students. Always confirm on each program’s admissions page.',
+          },
+          {
+            q: 'Can I pay after my result with Lingua?',
+            a: 'Eligible students can take the Duolingo English Test at Lingua’s Addis Ababa center and pay after their result. Terms and eligibility apply.',
+          },
+        ],
+      },
+      ctaCard: {
+        title: 'Not sure which test to take?',
+        text: 'Send your university list — we will tell you whether DET, IELTS, or TOEFL fits best, and how to book.',
+        primary: 'Book consultation',
+        secondary: 'Message on Telegram',
+      },
+      related: {
+        title: 'Related guides',
+        items: [
+          { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
+          { label: 'Duolingo test center Addis Ababa', path: '/duolingo-test-center-addis-ababa' },
+          { label: 'IELTS in Ethiopia', path: '/ielts-in-ethiopia' },
+          { label: 'TOEFL in Ethiopia', path: '/toefl-in-ethiopia' },
         ],
       },
     }),

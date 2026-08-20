@@ -49,10 +49,15 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary['hero'
               </a>
               {dict.ctaNote ? <p className="hero__cta-note">{dict.ctaNote}</p> : null}
             </div>
-            <Link href={localePath(locale, '/giveaway')} className="btn btn--outline">
+            <Link
+              href={localePath(locale, '/duolingo-english-test-price-ethiopia')}
+              className="btn btn--outline"
+            >
               {dict.ctaSecondary}
             </Link>
           </div>
+
+          {dict.proof ? <p className="hero__proof">{dict.proof}</p> : null}
 
           <div className="hero__trust">
             {dict.stats.map((stat) => (

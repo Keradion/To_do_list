@@ -30,7 +30,7 @@ export function ResultsGrid({
   const viewAllLabel = formatViewAllLabel(dict.viewMore, totalCount);
 
   const open = (item: ResultItem) => {
-    const caption = locale === 'am' ? item.captionAm : item.captionEn;
+    const caption = item.captionEn;
     const src = `/assets/results/${item.image}.jpg`;
     setPreview({ src, caption });
     dialogRef.current?.showModal();
@@ -69,7 +69,7 @@ export function ResultsGrid({
 
         <ul className="results__grid">
           {items.map((item) => {
-            const date = locale === 'am' ? item.dateAm : item.dateEn;
+            const date = item.dateEn;
             return (
               <li key={item.id}>
                 <article className="results__card">

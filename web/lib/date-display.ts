@@ -2,7 +2,7 @@ import type { Locale } from '@/lib/i18n';
 
 /** Human-readable month + year that advances automatically (e.g. "August 2026"). */
 export function formatMonthYear(locale: Locale, date: Date = new Date()): string {
-  return new Intl.DateTimeFormat(locale === 'am' ? 'am-ET' : 'en-US', {
+  return new Intl.DateTimeFormat('en-US', {
     month: 'long',
     year: 'numeric',
   }).format(date);

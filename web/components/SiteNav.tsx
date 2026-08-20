@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/content/dictionaries';
-import { localePath, switchLocalePath, type Locale } from '@/lib/i18n';
+import { localePath, type Locale } from '@/lib/i18n';
 import { siteConfig } from '@/lib/site';
 import { InfoBar } from '@/components/InfoBar';
 
@@ -25,13 +25,9 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
 
   const servicesHref = isHome ? '#services' : `${home}#services`;
   const programsHref = isHome ? '#programs' : `${home}#programs`;
-  const giveawayHref = isHome ? '#free-det' : `${home}#free-det`;
   const resultsHref = isHome ? '#results' : results;
   const testimonialsHref = isHome ? '#testimonials' : testimonials;
   const contactHref = siteConfig.telegram;
-
-  const enHref = switchLocalePath(locale, 'en', pathname);
-  const amHref = switchLocalePath(locale, 'am', pathname);
 
   const close = () => setOpen(false);
 
@@ -73,35 +69,13 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
               <Link href={testimonialsHref}>{dict.testimonials}</Link>
             </li>
             <li>
-              <a href={giveawayHref}>{dict.giveaway}</a>
-            </li>
-            <li>
+
               <Link href={partners}>{dict.partners}</Link>
             </li>
           </ul>
         </nav>
 
         <div className="nav__actions">
-          <div className="lang-switch" aria-label={dict.ariaLang}>
-            <Link
-              href={enHref}
-              className={`lang-switch__link${locale === 'en' ? ' is-active' : ''}`}
-              lang="en"
-              hrefLang="en"
-              aria-current={locale === 'en' ? 'page' : undefined}
-            >
-              EN
-            </Link>
-            <Link
-              href={amHref}
-              className={`lang-switch__link${locale === 'am' ? ' is-active' : ''}`}
-              lang="am"
-              hrefLang="am"
-              aria-current={locale === 'am' ? 'page' : undefined}
-            >
-              አማ
-            </Link>
-          </div>
           <a
             href={contactHref}
             className="btn btn--teal nav__cta--desktop"
@@ -143,32 +117,10 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
         <Link href={testimonialsHref} onClick={close}>
           {dict.testimonials}
         </Link>
-        <a href={giveawayHref} onClick={close}>
-          {dict.giveaway}
-        </a>
+
         <Link href={partners} onClick={close}>
           {dict.partners}
         </Link>
-        <div className="lang-switch" aria-label={dict.ariaLang}>
-          <Link
-            href={enHref}
-            className={`lang-switch__link${locale === 'en' ? ' is-active' : ''}`}
-            lang="en"
-            hrefLang="en"
-            onClick={close}
-          >
-            EN
-          </Link>
-          <Link
-            href={amHref}
-            className={`lang-switch__link${locale === 'am' ? ' is-active' : ''}`}
-            lang="am"
-            hrefLang="am"
-            onClick={close}
-          >
-            አማ
-          </Link>
-        </div>
         <a
           href={contactHref}
           className="btn btn--teal"

@@ -8,7 +8,7 @@ export function isLandingSlug(slug: string): slug is LandingSlug {
   return (landingSlugs as readonly string[]).includes(slug);
 }
 
-/** EN content for all locales for now (Amharic held). */
+/** English landing-page content. */
 export function getLanding(slug: string, locale: Locale): LandingContent | undefined {
   if (!isLandingSlug(slug)) return undefined;
   return getLandingEn(slug, locale);

@@ -4,6 +4,12 @@ import { defaultLocale, locales } from './lib/i18n';
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
+  if (pathname === '/am' || pathname.startsWith('/am/')) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.slice(3) || '/';
+    return NextResponse.redirect(url, 308);
+  }
+
   if (
     pathname.startsWith('/_next') ||
     pathname.startsWith('/api') ||

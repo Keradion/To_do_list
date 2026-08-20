@@ -25,7 +25,7 @@ export async function generateMetadata({
   });
 }
 
-function reviewsSchema(locale: Locale) {
+function reviewsSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'EducationalOrganization',
@@ -46,7 +46,7 @@ function reviewsSchema(locale: Locale) {
         ratingValue: t.rating,
         bestRating: 5,
       },
-      reviewBody: locale === 'am' ? t.quoteAm : t.quoteEn,
+      reviewBody: t.quoteEn,
     })),
   };
 }
@@ -63,7 +63,7 @@ export default async function TestimonialsPage({
 
   return (
     <>
-      <JsonLd data={reviewsSchema(locale)} />
+      <JsonLd data={reviewsSchema()} />
       <main>
         <TestimonialsGrid
           locale={locale}

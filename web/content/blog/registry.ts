@@ -23,7 +23,7 @@ export type BlogPost = {
   related: { label: string; path?: string; href?: string }[];
 };
 
-/** EN-only for now; Amharic content held for a later pass. */
+/** English-language blog content. */
 export function getBlogPosts(_locale: Locale): BlogPost[] {
   return blogEn;
 }

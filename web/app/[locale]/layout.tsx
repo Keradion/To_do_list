@@ -16,8 +16,6 @@ import '@/styles/path.css';
 import '@/styles/programs.css';
 import '@/styles/results.css';
 import '@/styles/testimonials.css';
-import '@/styles/giveaway.css';
-import '@/styles/promo-bar.css';
 import '@/styles/faq.css';
 import '@/styles/peer-card.css';
 import '@/styles/entry.css';
@@ -29,7 +27,7 @@ import '@/styles/mobile.css';
 import '@/styles/portal.css';
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'am' }];
+  return [{ locale: 'en' }];
 }
 
 export default async function LocaleLayout({

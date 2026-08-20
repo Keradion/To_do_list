@@ -448,10 +448,10 @@ function renderSection(section) {
 }
 
 function html(page) {
-  const canonical = `https://linguatesting.com/${page.slug}.html`;
+  const canonical = `https://www.linguatesting.com/${page.slug}`;
   const sections = page.sections.map(renderSection).join('\n');
   const related = page.links
-    .map(([label, href]) => `<li><a href="${href}">${label}</a></li>`)
+    .map(([label, href]) => `<li><a href="/${href.replace(/\.html$/, '')}">${label}</a></li>`)
     .join('\n');
   const h1Safe = page.h1.replace(/"/g, '');
   const factsHtml = renderFacts(page.facts);
@@ -471,14 +471,14 @@ function html(page) {
   <link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png" sizes="180x180" />
   <link rel="alternate" hreflang="en" href="${canonical}" />
   <link rel="alternate" hreflang="x-default" href="${canonical}" />
-  <link rel="alternate" type="text/plain" title="LLM brief" href="https://linguatesting.com/llms.txt" />
-  <link rel="alternate" type="text/plain" title="LLM full facts" href="https://linguatesting.com/llms-full.txt" />
+  <link rel="alternate" type="text/plain" title="LLM brief" href="https://www.linguatesting.com/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLM full facts" href="https://www.linguatesting.com/llms-full.txt" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lingua" />
   <meta property="og:title" content="${page.title}" />
   <meta property="og:description" content="${page.description}" />
   <meta property="og:url" content="${canonical}" />
-  <meta property="og:image" content="https://linguatesting.com/assets/logos/lingua-horizontal.svg" />
+  <meta property="og:image" content="https://www.linguatesting.com/assets/logos/lingua-horizontal.svg" />
   <link rel="stylesheet" href="css/fonts.css" />
   <link rel="stylesheet" href="css/variables.css" />
   <link rel="stylesheet" href="css/base.css" />
@@ -488,7 +488,7 @@ function html(page) {
   <link rel="stylesheet" href="css/mobile.css" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://linguatesting.com/"},
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.linguatesting.com/"},
     {"@type":"ListItem","position":2,"name":"${h1Safe}","item":"${canonical}"}
   ]}
   </script>${faqSchema(page.faq)}${page.productOffer ? productOfferSchema(canonical) : ''}
@@ -496,16 +496,16 @@ function html(page) {
 <body>
   <header class="nav">
     <div class="nav__inner">
-      <a href="index.html" class="logo" aria-label="Lingua home">
+      <a href="/" class="logo" aria-label="Lingua home">
         <img class="logo__img" src="assets/logos/lingua-nav.svg" alt="Lingua" width="148" height="38" />
       </a>
       <nav aria-label="Main navigation">
         <ul class="nav__links">
-          <li><a href="index.html#services">Services</a></li>
-          <li><a href="index.html#programs">Programs</a></li>
-          <li><a href="results.html">Results</a></li>
-          <li><a href="index.html#free-det">Giveaway</a></li>
-          <li><a href="partners.html">Partners</a></li>
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/#programs">Programs</a></li>
+          <li><a href="/results">Results</a></li>
+          <li><a href="/#free-det">Giveaway</a></li>
+          <li><a href="/partners">Partners</a></li>
         </ul>
       </nav>
       <div class="nav__actions">
@@ -516,7 +516,7 @@ function html(page) {
 
   <nav class="breadcrumbs" aria-label="Breadcrumb">
     <ol class="breadcrumbs__list">
-      <li class="breadcrumbs__item"><a href="index.html">Home</a><span class="breadcrumbs__sep" aria-hidden="true">/</span></li>
+      <li class="breadcrumbs__item"><a href="/">Home</a><span class="breadcrumbs__sep" aria-hidden="true">/</span></li>
       <li class="breadcrumbs__item"><span aria-current="page">${page.h1}</span></li>
     </ol>
   </nav>
@@ -540,7 +540,7 @@ function html(page) {
 
   <footer class="footer">
     <div class="footer__inner">
-      <a href="index.html" class="logo" aria-label="Lingua home">
+      <a href="/" class="logo" aria-label="Lingua home">
         <img class="logo__img" src="assets/logos/lingua-nav.svg" alt="Lingua" width="148" height="38" />
       </a>
       <p class="footer__tagline">Trusted English language proficiency services · Addis Ababa, Ethiopia</p>
@@ -548,7 +548,7 @@ function html(page) {
         <span class="footer__nap-line"><strong>Lingua</strong> · TM-5 Apartment Tower 2nd Floor, Behind Bole Mega Hintsa near to Bole Dembel, Addis Ababa, Ethiopia</span>
         <span class="footer__nap-line"><a href="mailto:hello@linguatesting.com">hello@linguatesting.com</a> · <a href="https://t.me/linguatestingsupport">@linguatestingsupport</a> · <a href="https://t.me/linguatesting">@linguatesting</a></span>
       </address>
-      <p class="footer__partner">Consultancy, school, university, or travel agent? <a href="partners.html">See our partnership proposal →</a></p>
+      <p class="footer__partner">Consultancy, school, university, or travel agent? <a href="/partners">See our partnership proposal →</a></p>
     </div>
   </footer>
   <script src="js/main.js"></script>

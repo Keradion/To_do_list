@@ -15,7 +15,7 @@ export function ProgramsSlider({
 }) {
   const [current, setCurrent] = useState(0);
   const slides = dict.slides;
-  const giveaway = localePath(locale, '/giveaway');
+  const priceHref = localePath(locale, '/duolingo-english-test-price-ethiopia');
 
   useEffect(() => {
     const id = window.setInterval(() => {
@@ -86,8 +86,8 @@ export function ProgramsSlider({
                       </div>
                       {slide.actions === 'active' ? (
                         <div className="programs__actions">
-                          <Link href={giveaway} className="btn btn--teal">
-                            {dict.winFree}
+                          <Link href={priceHref} className="btn btn--teal">
+                            {dict.viewPrice}
                           </Link>
                           <a
                             href={siteConfig.telegram}

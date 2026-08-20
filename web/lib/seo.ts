@@ -23,7 +23,6 @@ export function buildMetadata({
 }: SeoInput): Metadata {
   const url = `${siteConfig.url}${localePath(locale, path)}`;
   const enUrl = `${siteConfig.url}${path === '/' ? '/' : path}`;
-  const amUrl = `${siteConfig.url}/am${path === '/' ? '' : path}`;
   const ogImage = image || `${siteConfig.url}/opengraph-image`;
 
   return {
@@ -34,7 +33,6 @@ export function buildMetadata({
       canonical: url,
       languages: {
         en: enUrl,
-        am: amUrl,
         'x-default': enUrl,
       },
     },
@@ -43,7 +41,7 @@ export function buildMetadata({
       description,
       url,
       siteName: siteConfig.name,
-      locale: locale === 'am' ? 'am_ET' : 'en_ET',
+      locale: 'en_ET',
       type: 'website',
       images: [{ url: ogImage }],
     },

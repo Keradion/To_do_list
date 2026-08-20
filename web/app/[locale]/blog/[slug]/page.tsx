@@ -7,7 +7,7 @@ import { buildMetadata } from '@/lib/seo';
 
 export function generateStaticParams() {
   const params: { locale: string; slug: string }[] = [];
-  for (const locale of ['en', 'am'] as const) {
+  for (const locale of ['en'] as const) {
     for (const slug of getBlogSlugs()) {
       params.push({ locale, slug });
     }

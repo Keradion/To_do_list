@@ -55,8 +55,8 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://linguatesting.com/sitemap.xml
+Sitemap: https://www.linguatesting.com/sitemap.xml
 
 # Machine-readable brief for LLMs:
-# https://linguatesting.com/llms.txt
-# https://linguatesting.com/llms-full.txt
+# https://www.linguatesting.com/llms.txt
+# https://www.linguatesting.com/llms-full.txt
