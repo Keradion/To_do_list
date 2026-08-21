@@ -62,7 +62,6 @@ export default async function HomePage({
         <PackagePrice locale={locale} dict={dict.package} />
         <Services dict={dict.services} />
         <Path dict={dict.path} />
-        <ProgramsSlider locale={locale} dict={dict.programs} />
         <ResultsGrid locale={locale} dict={dict.results} items={homeResults} showMore />
         <TestimonialsGrid
           locale={locale}
@@ -70,6 +69,7 @@ export default async function HomePage({
           items={homeTestimonials}
           showMore
         />
+        <ProgramsSlider locale={locale} dict={dict.programs} />
         <SeoHub locale={locale} />
         <FaqSection locale={locale} dict={dict.faq} />
       </main>
