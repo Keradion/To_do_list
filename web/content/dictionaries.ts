@@ -45,7 +45,7 @@ const en = {
     titleAccent: 'Duolingo English Test',
     titleAfter: ' Now. Pay After Your Result.',
     subtitle:
-      'Lingua gives eligible students in Addis Ababa a prepared test environment, reliable equipment, and local test-day support — with payment due after the result is available.',
+      'At Lingua, we are committed to helping every student in Addis Ababa succeed on the Duolingo English Test — with focused preparation, a reliable test-day setup, and support at every step.',
     location: '',
     ctaPrimary: 'Check your eligibility',
     ctaNote: 'Available to eligible students. Terms apply.',
