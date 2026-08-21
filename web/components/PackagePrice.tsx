@@ -43,7 +43,6 @@ export function PackagePrice({
             </p>
             <div className="package__payment-included">
               <strong>{dict.feeIncluded}</strong>
-              <span>{dict.payAfter}</span>
             </div>
           </div>
         </div>

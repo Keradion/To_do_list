@@ -62,13 +62,12 @@ const en = {
   package: {
     label: 'Duolingo English Test price in Ethiopia',
     title: 'Duolingo English Test price in Ethiopia',
-    subtitle: 'Two clear options. Eligible students pay after their result.',
+    subtitle: '',
     pricesAria: 'Duolingo English Test prices',
     priceLabel: 'Lingua DET Package',
     price: '14,999',
     currency: 'ETB',
     feeIncluded: 'Official $70 Duolingo English Test payment included',
-    payAfter: 'Pay after your result for eligible students. Terms apply.',
     includesLabel: 'What your package includes',
     includes:
       'Official $70 test payment; Prepared test room in Addis Ababa; Laptop and camera setup; Reliable internet and power backup; Pre-test setup support; Local test-day support',
