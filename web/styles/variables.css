@@ -13,6 +13,16 @@
   --font-family: 'Aeonik', 'Noto Sans Ethiopic', system-ui, -apple-system, sans-serif;
   --max-width: 1200px;
 
+  /* Responsive breakpoints (reference for min-width, mobile-first) */
+  --bp-sm: 480px;
+  --bp-md: 640px;
+  --bp-lg: 768px;
+  --bp-xl: 1024px;
+  --bp-2xl: 1200px;
+
+  /* Fluid gutter used by section inners */
+  --container-pad: clamp(1rem, 4vw, 1.5rem);
+
   --shadow-teal: 0 4px 14px rgba(20, 184, 166, 0.35);
   --shadow-teal-hover: 0 6px 20px rgba(20, 184, 166, 0.4);
   --shadow-card: 0 24px 48px rgba(0, 0, 0, 0.06);
