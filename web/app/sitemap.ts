@@ -6,7 +6,6 @@ import { landingSlugs } from '@/content/landings';
 /** Core public pages. The English site is the sole indexable version. */
 const corePaths = [
   '',
-  '/partners',
   '/results',
   '/testimonials',
   '/faq',

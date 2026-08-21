@@ -7,9 +7,6 @@ const en = {
     homeTitle: 'Duolingo English Test In Ethiopia 2026 | Lingua Proficiency Testing',
     homeDescription:
       'Take the Duolingo English Test in Addis Ababa with Lingua. Eligible students test now and pay after their result — with a prepared test center, reliable equipment, and local support.',
-    partnersTitle: 'Partner with Lingua — English Proficiency Support Addis Ababa',
-    partnersDescription:
-      'Partner with Lingua in Addis Ababa. Refer students for DET, TOEFL & IELTS prep, test purchase, and exam-room support.',
     resultsTitle: 'Student DET Results 2026 | Lingua Addis Ababa',
     resultsDescription:
       'Official Duolingo English Test certificates from Lingua students in Addis Ababa, Ethiopia — scores and results from 2026 prep.',
@@ -30,13 +27,10 @@ const en = {
     programs: 'Programs',
     results: 'Results',
     testimonials: 'Reviews',
-    partners: 'Partners',
     book: 'Book Consultation',
   },
   footer: {
     tagline: 'Trusted English language proficiency services · Addis Ababa, Ethiopia',
-    partnerPrompt: 'Consultancy, school, university, or travel agent?',
-    partnerLink: 'See our partnership proposal →',
   },
   hero: {
     badge: 'Duolingo Partner · Addis Ababa ·',
@@ -264,52 +258,6 @@ const en = {
     steps: ['BSc', 'MSc', 'PhD', 'University discovery', 'Admission guidance', 'Visa application', 'Settling in'],
     cta: 'Express interest on Telegram',
     dismiss: 'Not now',
-  },
-  partners: {
-    eyebrow: 'Partnership proposal',
-    titleBefore: 'Help your students succeed — ',
-    titleAccent: 'we handle English proficiency',
-    credential: 'English proficiency support · Addis Ababa, Ethiopia',
-    lede: [
-      'Your students need an English language proficiency certificate — but weak prep, costly tests, and exam-day logistics keep stalling applications. Whether you guide students abroad, run a school or university, or arrange travel, that pressure lands on you too.',
-      'Lingua is based in Addis Ababa — we handle Duolingo English Test, TOEFL, and IELTS preparation, test purchase, and exam-room support so your students move forward and your team stays focused on placement.',
-    ],
-    audienceTitle: 'Who this is for',
-    audience: ['Study abroad consultancies', 'Schools', 'Universities', 'Travel agents'],
-    audienceText:
-      'If your clients or students need an English proficiency certificate to study, work, or travel abroad, this proposal is for you.',
-    challengesTitle: 'The challenges you face',
-    challenges: [
-      'Students stuck without a certificate — applications on hold, momentum lost',
-      'Your team fielding questions about which test to take, how to buy it, and where to sit the exam',
-      'Delays and failed attempts reflecting on the organization students trusted to guide them',
-    ],
-    helps:
-      'How Lingua helps: we take English proficiency off your plate — structured prep, test purchase, and exam-room support from first consultation to certificate. You keep focus on visas, placement, and counselling. Your students get a path they can actually finish.',
-    bringsTitle: 'What Lingua brings',
-    brings: [
-      'DET preparation in Addis Ababa since 2022, with TOEFL iBT and IELTS launching soon',
-      'Pay-after-result option for eligible students who test at the Lingua Addis Ababa center',
-      'End-to-end support: consultation, 1:1 prep, digital practice, test purchase, and exam-room assistance',
-      'Clear student journey your team can explain in one conversation',
-    ],
-    whyTitle: 'Why partner with us',
-    why: [
-      'Stronger outcomes for the students you refer — better prep means fewer delays and drop-offs',
-      'A trusted English proficiency team in Addis Ababa your organization can stand behind',
-      'Simple referral flow — introduce students, we handle the rest',
-    ],
-    stepsTitle: 'How it works',
-    steps: [
-      { title: 'Intro call', text: 'We learn about your organization, your students, and how a partnership fits your workflow.' },
-      { title: 'Agree terms', text: 'We align on referral process, communication, and what your team and students can expect.' },
-      { title: 'Refer students', text: 'Send students to Lingua for consultation and prep — we keep you in the loop on progress.' },
-      { title: 'Grow together', text: 'Students earn their certificates, you move applications forward, and we build a lasting partnership.' },
-    ],
-    ctaTitle: 'Let’s talk',
-    ctaText: 'Interested in partnering with Lingua? Reach out and we’ll schedule a short introduction call.',
-    ctaTelegram: 'Message us on Telegram',
-    ctaPrograms: 'See our programs',
   },
 };
 

@@ -48,9 +48,6 @@ export function Footer({
           </span>
         </address>
         <p className="footer__partner">
-          {dict.partnerPrompt}{' '}
-          <Link href={localePath(locale, '/partners')}>{dict.partnerLink}</Link>
-          <span aria-hidden="true"> · </span>
           <Link href="/sitemap.xml">Sitemap</Link>
         </p>
       </div>

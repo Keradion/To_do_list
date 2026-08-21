@@ -20,7 +20,6 @@ import '@/styles/promo-bar.css';
 import '@/styles/faq.css';
 import '@/styles/peer-card.css';
 import '@/styles/entry.css';
-import '@/styles/partners.css';
 import '@/styles/breadcrumbs.css';
 import '@/styles/landing.css';
 import '@/styles/blog.css';

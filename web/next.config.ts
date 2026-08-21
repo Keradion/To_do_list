@@ -33,7 +33,6 @@ const nextConfig: NextConfig = {
 
     return [
       { source: '/index.html', destination: '/', permanent: true },
-      { source: '/partners.html', destination: '/partners', permanent: true },
       { source: '/results.html', destination: '/results', permanent: true },
       { source: '/faq.html', destination: '/faq', permanent: true },
       { source: '/testimonials.html', destination: '/testimonials', permanent: true },

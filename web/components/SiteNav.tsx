@@ -14,7 +14,6 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
   const pathname = usePathname() || '/';
   const [open, setOpen] = useState(false);
   const home = localePath(locale, '/');
-  const partners = localePath(locale, '/partners');
   const results = localePath(locale, '/results');
   const testimonials = localePath(locale, '/testimonials');
 
@@ -68,10 +67,7 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
             <li>
               <Link href={testimonialsHref}>{dict.testimonials}</Link>
             </li>
-            <li>
 
-              <Link href={partners}>{dict.partners}</Link>
-            </li>
           </ul>
         </nav>
 
@@ -118,9 +114,6 @@ export function SiteNav({ locale, dict }: { locale: Locale; dict: NavDict }) {
           {dict.testimonials}
         </Link>
 
-        <Link href={partners} onClick={close}>
-          {dict.partners}
-        </Link>
         <a
           href={contactHref}
           className="btn btn--teal"
