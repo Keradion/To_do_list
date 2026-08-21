@@ -39,7 +39,7 @@ const en = {
     partnerLink: 'See our partnership proposal →',
   },
   hero: {
-    badge: 'Addis Ababa ·',
+    badge: 'Duolingo Partner · Addis Ababa ·',
     badgePlace: 'Ethiopia',
     titleBefore: 'Take Your ',
     titleAccent: 'Duolingo English Test',
