@@ -53,12 +53,21 @@ export const siteConfig = {
 
 /** Single source of truth for DET pricing and payment policy. Update here only. */
 export const detPricing = {
-  priceEtb: 14999,
-  priceEtbLabel: '14,999 ETB',
+  priceEtb: 14500,
+  priceEtbLabel: '14,500 ETB',
   officialFeeUsd: '$70',
   feeIncludedNote: 'Official $70 Duolingo English Test payment included',
   paymentPolicy: 'Pay after your result for eligible students. Terms apply.',
-  lastVerified: '2026-08-20',
+  lastVerified: '2026-08-24',
+  /** Shared inclusion list so every page states the same package contents. */
+  inclusions: [
+    'Official $70 Duolingo English Test payment',
+    'Prepared test room in Addis Ababa',
+    'Laptop and camera setup',
+    'Reliable internet and power backup',
+    'Pre-test setup support',
+    'Local test-day support',
+  ],
 };
 
 /** Duolingo English Test Global Partner Network (GPN) membership — single source of truth. */

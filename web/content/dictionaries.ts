@@ -15,7 +15,7 @@ const en = {
       '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription:
-      '2026 answers: Lingua DET Package 14,999 ETB including the official $70 test payment, pay-after-result for eligible students, prep since 2022, and how to book.',
+      '2026 answers: Lingua DET Package 14,500 ETB including the official $70 test payment, pay-after-result for eligible students, prep since 2022, and how to book.',
   },
   nav: {
     ariaMain: 'Main navigation',
@@ -59,7 +59,7 @@ const en = {
     subtitle: '',
     pricesAria: 'Duolingo English Test prices',
     priceLabel: 'Lingua DET Package',
-    price: '14,999',
+    price: '14,500',
     currency: 'ETB',
     feeIncluded: 'Official $70 Duolingo English Test payment included',
     includesLabel: 'What your package includes',
@@ -225,7 +225,7 @@ const en = {
       },
       {
         q: 'How much is DET / the Duolingo English Test price in Ethiopia?',
-        a: 'The Lingua DET Package is 14,999 ETB and includes the official $70 Duolingo English Test payment. Eligible students can pay after their result.',
+        a: 'The Lingua DET Package is 14,500 ETB and includes the official $70 Duolingo English Test payment. Eligible students can pay after their result.',
       },
       {
         q: 'Can I pay after my result?',

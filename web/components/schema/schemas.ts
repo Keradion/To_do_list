@@ -9,8 +9,7 @@ const org = () => ({
   legalName: siteConfig.legalName,
   url: siteConfig.url,
   logo: `${siteConfig.url}/assets/logos/lingua-horizontal.svg`,
-  description:
-    'Duolingo English Test preparation and testing in Addis Ababa, Ethiopia (2026). The Lingua DET Package is 14,999 ETB and includes the official $70 Duolingo English Test payment, a prepared testing center, and support. Eligible students can pay after their result.',
+  description: `Duolingo English Test preparation and testing in Addis Ababa, Ethiopia (2026). The Lingua DET Package is ${detPricing.priceEtbLabel} and includes the official $70 Duolingo English Test payment, a prepared testing center, and support. Eligible students can pay after their result.`,
   address: {
     '@type': 'PostalAddress',
     streetAddress: siteConfig.business.streetAddress,
@@ -132,8 +131,7 @@ export function packageOfferSchema() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'Duolingo English Test in Ethiopia — purchase & testing center',
-    description:
-      'The Lingua DET Package is 14,999 ETB in Addis Ababa, Ethiopia, including the official $70 Duolingo English Test payment and a prepared test-day setup. Eligible students can pay after their result.',
+    description: `The Lingua DET Package is ${detPricing.priceEtbLabel} in Addis Ababa, Ethiopia. Includes: ${detPricing.inclusions.join(', ')}. Eligible students can pay after their result.`,
     provider: { '@id': `${siteConfig.url}/#organization` },
     areaServed: {
       '@type': 'City',
@@ -151,8 +149,7 @@ export function packageOfferSchema() {
       priceCurrency: 'ETB',
       availability: 'https://schema.org/InStock',
       url: priceUrl,
-      description:
-        'Includes the official $70 Duolingo English Test payment and a prepared testing center in Addis Ababa. Eligible students can pay after their result.',
+      description: `Includes: ${detPricing.inclusions.join(', ')}. Eligible students can pay after their result.`,
     },
   };
 }
