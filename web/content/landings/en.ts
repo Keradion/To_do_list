@@ -213,8 +213,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         'duolingo test cost ethiopia',
         'duolingo english test',
       ],
-      lede:
-        'The Lingua DET Package is 14,500 ETB and includes the official $70 Duolingo English Test payment. Take your test at our Addis Ababa center — eligible students can pay after their result.',
+      lede: '',
       primaryCta: {
         label: 'Check your eligibility',
         href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.',
