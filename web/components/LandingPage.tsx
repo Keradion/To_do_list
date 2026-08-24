@@ -53,11 +53,6 @@ export function LandingPage({
   locale: Locale;
   content: LandingContent;
 }) {
-  const primaryHref = resolveHref(locale, content.primaryCta.href);
-  const secondaryHref = content.secondaryCta
-    ? resolveHref(locale, content.secondaryCta.href)
-    : null;
-
   return (
     <>
       {content.schema?.map((s, i) => (
@@ -88,20 +83,9 @@ export function LandingPage({
           {content.lede ? <p className="landing__lede">{content.lede}</p> : null}
 
           <div className="landing__actions">
-            <a
-              href={primaryHref}
-              className="btn btn--teal"
-              {...(primaryHref.startsWith('http')
-                ? { target: '_blank', rel: 'noopener noreferrer' }
-                : {})}
-            >
-              {content.primaryCta.label}
+            <a href={`tel:${siteConfig.business.phoneHref}`} className="btn btn--teal">
+              Call now
             </a>
-            {content.secondaryCta && secondaryHref ? (
-              <Link href={secondaryHref} className="btn btn--outline">
-                {content.secondaryCta.label}
-              </Link>
-            ) : null}
           </div>
 
           {content.sections.map((section, idx) => (
@@ -184,24 +168,9 @@ export function LandingPage({
               <h2>{content.ctaCard.title}</h2>
               <p>{content.ctaCard.text}</p>
               <div className="landing__cta-card-actions">
-                <a
-                  href={siteConfig.telegram}
-                  className="btn btn--teal"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {content.ctaCard.primary}
+                <a href={`tel:${siteConfig.business.phoneHref}`} className="btn btn--teal">
+                  Call now
                 </a>
-                {content.ctaCard.secondary ? (
-                  <a
-                    href={siteConfig.telegram}
-                    className="btn btn--outline"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {content.ctaCard.secondary}
-                  </a>
-                ) : null}
               </div>
             </aside>
           ) : null}

@@ -39,22 +39,11 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary['hero'
 
           <div className="hero__actions">
             <div className="hero__cta-primary">
-              <a
-                href={siteConfig.telegram}
-                className="btn btn--teal"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {dict.ctaPrimary}
+              <a href={`tel:${siteConfig.business.phoneHref}`} className="btn btn--teal">
+                Call now
               </a>
               {dict.ctaNote ? <p className="hero__cta-note">{dict.ctaNote}</p> : null}
             </div>
-            <Link
-              href={localePath(locale, '/duolingo-english-test-price-ethiopia')}
-              className="btn btn--outline"
-            >
-              {dict.ctaSecondary}
-            </Link>
           </div>
 
           {dict.proof ? <p className="hero__proof">{dict.proof}</p> : null}

@@ -53,20 +53,9 @@ export function PackagePrice({
         </ul>
 
         <div className="package__actions">
-          <a
-            href={siteConfig.telegram}
-            className="btn btn--teal"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {dict.cta}
+          <a href={`tel:${siteConfig.business.phoneHref}`} className="btn btn--teal">
+            Call now
           </a>
-          <Link
-            href={localePath(locale, '/duolingo-english-test-price-ethiopia')}
-            className="package__more"
-          >
-            {dict.moreLink}
-          </Link>
         </div>
       </div>
     </section>
