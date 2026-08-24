@@ -1,7 +1,10 @@
 import type { LandingContent } from '@/components/LandingPage';
 import { localePath, type Locale } from '@/lib/i18n';
-import { courseSchema } from '@/components/schema/schemas';
+import { courseSchema, packageOfferSchema, aggregateRatingSchema } from '@/components/schema/schemas';
 import { siteConfig } from '@/lib/site';
+import { testimonialsAggregate } from '@/lib/testimonials';
+
+const ratingStat = { strong: `${testimonialsAggregate.ratingValue}★ (${testimonialsAggregate.reviewCount} reviews)`, label: 'Verified Google rating' };
 
 export const landingSlugs = [
   'duolingo-english-test-ethiopia',
@@ -196,8 +199,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-english-test-price-ethiopia': () => ({
       eyebrow: 'DET price · Ethiopia · Addis Ababa · 2026',
       title: 'Duolingo English Test Price in Ethiopia (2026)',
-      metaTitle: 'Duolingo English Test Price in Ethiopia (2026): 14,999 ETB, $70 Test Included | Lingua',
-      metaDescription: 'The Lingua DET Package is 14,999 ETB, including the official $70 Duolingo English Test payment, a prepared Addis Ababa testing center, and a pay-after-result option for eligible students.',
+      metaTitle: 'DET Price in Ethiopia: 14,999 ETB (2026) | Lingua',
+      metaDescription: '14,999 ETB includes the official $70 test fee, a prepared Addis Ababa center, and pay-after-result for eligible students.',
       keywords: [
         'duolingo test price in ethiopia',
         'duolingo english test price in ethiopia',
@@ -219,6 +222,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         { strong: '14,999 ETB', label: 'Lingua DET Package' },
         { strong: '$70 included', label: 'Official test payment' },
         { strong: 'Pay after result', label: 'For eligible students' },
+        ratingStat,
       ],
       sections: [
         {
@@ -283,6 +287,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'Duolingo vs IELTS vs TOEFL cost', path: '/duolingo-vs-ielts-vs-toefl-ethiopia' },
         ],
       },
+      schema: [packageOfferSchema(), aggregateRatingSchema()],
     }),
 
     'duolingo-test-preparation': () => ({
@@ -701,8 +706,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-vs-ielts-vs-toefl-ethiopia': () => ({
       eyebrow: 'Comparison · Ethiopia · 2026',
       title: 'Duolingo vs IELTS vs TOEFL in Ethiopia (2026): Price, Format & Which Test to Take',
-      metaTitle: 'Duolingo vs IELTS vs TOEFL in Ethiopia (2026): Prices & Comparison | Lingua',
-      metaDescription: 'Compare Duolingo, IELTS, and TOEFL in Ethiopia for 2026: prices, test length, format, university acceptance, results timing, and which English test fits your study-abroad plan.',
+      metaTitle: 'Duolingo vs IELTS vs TOEFL Price Ethiopia | Lingua',
+      metaDescription: 'Compare Duolingo, IELTS, and TOEFL prices in Ethiopia for 2026 — fees, length, format, university acceptance, and which test to take.',
       keywords: [
         'duolingo vs ielts vs toefl ethiopia',
         'ielts toefl duolingo price ethiopia',
@@ -719,6 +724,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       },
       secondaryCta: { label: 'See DET price', href: '/duolingo-english-test-price-ethiopia' },
       breadcrumbs: crumbs(locale, 'Duolingo vs IELTS vs TOEFL', '/duolingo-vs-ielts-vs-toefl-ethiopia'),
+      stats: [ratingStat],
       sections: [
         {
           heading: 'Quick answer: check university acceptance first',
@@ -729,14 +735,14 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'Duolingo vs IELTS vs TOEFL in Ethiopia (2026)',
           table: {
-            headers: ['Test', 'Ethiopia price', 'Duration', 'Best for'],
+            headers: ['Test', 'Ethiopia price (typical)', 'Duration', 'Best for'],
             rows: [
-              ['Duolingo English Test', '14,999 ETB (incl. $70 test)', '~1 hour', 'Universities that accept DET'],
-              ['IELTS', 'Confirm with the official Ethiopian provider', '~2 hours 45 min', 'UK, visa, or IELTS-required programs'],
-              ['TOEFL iBT', 'Confirm with ETS / the Ethiopian provider', '~2 hours', 'US programs or TOEFL-required departments'],
+              ['Duolingo English Test', '14,999 ETB (incl. $70 test, pay after result)', '~1 hour', 'Universities that accept DET'],
+              ['IELTS', '~19,000 ETB', '~2 hours 45 min', 'UK, visa, or IELTS-required programs'],
+              ['TOEFL iBT', '~16,000 ETB', '~2 hours', 'US programs or TOEFL-required departments'],
             ],
           },
-          callout: 'We do not publish unverified IELTS or TOEFL fees. Confirm the current price with the official provider before you budget.',
+          callout: 'IELTS and TOEFL figures are typical Addis Ababa fees reported by local providers as of 2026 and can change — confirm the exact current fee with the official provider before you budget. Only the Duolingo English Test is a live Lingua service today, with a pay-after-result option for eligible students.',
         },
         {
           heading: 'Duolingo English Test',
@@ -788,6 +794,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         primary: 'Book consultation',
         secondary: 'Message on Telegram',
       },
+      schema: [aggregateRatingSchema()],
       related: {
         title: 'Related guides',
         items: [

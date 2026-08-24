@@ -1,4 +1,5 @@
 import { siteConfig, detPricing, partnerNetwork } from '@/lib/site';
+import { testimonialsAggregate } from '@/lib/testimonials';
 import type { Locale } from '@/lib/i18n';
 
 const org = () => ({
@@ -152,6 +153,22 @@ export function packageOfferSchema() {
       url: priceUrl,
       description:
         'Includes the official $70 Duolingo English Test payment and a prepared testing center in Addis Ababa. Eligible students can pay after their result.',
+    },
+  };
+}
+
+/** Attaches the verified Google rating to the org @id so it can surface on any page. */
+export function aggregateRatingSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'EducationalOrganization',
+    '@id': `${siteConfig.url}/#organization`,
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: testimonialsAggregate.ratingValue,
+      reviewCount: testimonialsAggregate.reviewCount,
+      bestRating: testimonialsAggregate.bestRating,
+      worstRating: testimonialsAggregate.worstRating,
     },
   };
 }
