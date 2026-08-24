@@ -42,7 +42,6 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary['hero'
               <a href={`tel:${siteConfig.business.phoneHref}`} className="btn btn--teal">
                 Call now
               </a>
-              {dict.ctaNote ? <p className="hero__cta-note">{dict.ctaNote}</p> : null}
             </div>
           </div>
 
