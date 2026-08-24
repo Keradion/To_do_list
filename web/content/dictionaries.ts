@@ -35,9 +35,9 @@ const en = {
   hero: {
     badge: 'Duolingo Partner · Addis Ababa ·',
     badgePlace: 'Ethiopia',
-    titleBefore: 'Take Your ',
+    titleBefore: 'Take the ',
     titleAccent: 'Duolingo English Test',
-    titleAfter: ' Now. Pay After Your Result.',
+    titleAfter: ' now. Pay after result.',
     subtitle:
       'Lingua supports students in Addis Ababa with focused DET preparation, reliable test-day setup, and local guidance from booking to result.',
     location: '',
