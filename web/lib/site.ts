@@ -47,7 +47,7 @@ export const siteConfig = {
       { day: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:00' },
       { day: ['Saturday'], opens: '09:00', closes: '13:00' },
     ],
-    gbpUrl: process.env.NEXT_PUBLIC_GBP_URL || '',
+    gbpUrl: process.env.NEXT_PUBLIC_GBP_URL || 'https://www.google.com/search?kgmid=/g/11mzpdmmbs',
   },
 };
 
