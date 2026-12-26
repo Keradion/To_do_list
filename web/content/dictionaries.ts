@@ -6,7 +6,7 @@ const en = {
   meta: {
     homeTitle: 'Duolingo English Test In Ethiopia 2026 | Lingua Proficiency Testing',
     homeDescription:
-      'Take the Duolingo English Test in Addis Ababa with Lingua. Eligible students test now and pay after their result — with a prepared test center, reliable equipment, and local support.',
+      'Take the Duolingo English Test in Addis Ababa with an official Duolingo partner: results in 24 hours, a full-test guarantee with backup power, and pay after your result.',
     resultsTitle: 'Student DET Results 2026 | Lingua Addis Ababa',
     resultsDescription:
       'Official Duolingo English Test certificates from Lingua students in Addis Ababa, Ethiopia — scores and results from 2026 prep.',
@@ -15,7 +15,7 @@ const en = {
       '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription:
-      '2026 answers: Lingua DET Package 14,500 ETB including the official $70 test payment, pay-after-result for eligible students, prep since 2022, and how to book.',
+      '2026 answers: Lingua DET Package 16,000 ETB — 13,000 ETB for the official $70 test plus 3,000 ETB for test-center services — pay-after-result for eligible students, and how to book.',
   },
   nav: {
     ariaMain: 'Main navigation',
@@ -50,21 +50,27 @@ const en = {
     stats: [
       { strong: '24-hour results', text: 'The standard is 2 days' },
       { strong: 'Pay after result', text: 'For eligible students' },
-      { strong: 'Priority support', text: 'Faster answers from Duolingo' },
+      { strong: 'Full-test guarantee', text: 'Backup power and internet' },
     ],
   },
   package: {
     label: 'Duolingo English Test price in Ethiopia',
-    title: 'Duolingo English Test price in Ethiopia',
-    subtitle: '',
-    pricesAria: 'Duolingo English Test prices',
-    priceLabel: 'Lingua DET Package',
-    price: '14,500',
+    title: 'One price for your whole test — not just the $70 fee',
+    subtitle:
+      'Your package covers the Duolingo English Test itself and everything you need to finish it without a single interruption.',
+    pricesAria: 'Duolingo English Test price breakdown',
+    priceLabel: 'What your package covers',
+    testFeeName: 'Duolingo English Test fee',
+    testFeeNote: 'The official $70 test — we pay it in dollars for you, no international card needed',
+    servicesName: 'Lingua test-center services',
+    services:
+      'Full-test guarantee: backup power and reliable internet; Prepared test room in Bole; Laptop and camera setup; Setup check before you start; Support on test day; Results in 24 hours (Duolingo charges $39 for its faster-results option)',
+    totalLabel: 'Total',
     currency: 'ETB',
-    feeIncluded: 'Official $70 Duolingo English Test payment included',
-    includesLabel: 'What your package includes',
-    includes:
-      'Official $70 test payment; Prepared test room in Addis Ababa; Laptop and camera setup; Reliable internet and power backup; Pre-test setup support; Local test-day support',
+    totalNote: 'No extra fees · Eligible students pay after their result',
+    guaranteeTitle: 'Full-test guarantee',
+    guaranteeText:
+      'At home, one power cut or dropped connection can end your test early — and you may have to pay for a new one. At our Bole test center, backup power and reliable internet keep your test running from the first question to the last.',
     cta: 'Check your eligibility',
     moreLink: 'See full price details',
   },
@@ -91,8 +97,8 @@ const en = {
         badge: 'Authorized partner',
         name: 'Testing center in Addis Ababa',
         hook: 'Prepared test space in Addis Ababa with reliable setup and local support.',
-        desc: 'A member of the Duolingo English Test Global Partner Network, offering a dependable place to sit your exam in Addis Ababa.',
-        features: ['Duolingo GPN member', 'Reliable internet + power', 'On-site support'],
+        desc: 'A Partner-tier member of the Duolingo English Test Global Partner Network, offering a dependable place to sit your exam in Addis Ababa — with backup power and internet so nothing stops your test.',
+        features: ['Duolingo GPN Partner tier', 'Full-test guarantee', 'On-site support'],
       },
       {
         kind: 'prep' as const,
@@ -225,7 +231,7 @@ const en = {
       },
       {
         q: 'How much is DET / the Duolingo English Test price in Ethiopia?',
-        a: 'The Lingua DET Package is 14,500 ETB and includes the official $70 Duolingo English Test payment. Eligible students can pay after their result.',
+        a: 'The Lingua DET Package is 16,000 ETB in total: 13,000 ETB for the Duolingo English Test (the official $70 fee, which we pay in dollars for you) and 3,000 ETB for our test-center services — test room, laptop and camera, backup power and internet, and test-day support. There is nothing else to pay, and eligible students can pay after their result.',
       },
       {
         q: 'Can I pay after my result?',
@@ -233,7 +239,7 @@ const en = {
       },
       {
         q: 'Is Lingua an authorized Duolingo partner?',
-        a: 'Yes — Lingua is a member of the Duolingo English Test Global Partner Network (GPN), an authorized partner offering the Duolingo English Test in Addis Ababa, Ethiopia.',
+        a: 'Yes — Lingua is a Partner-tier member of the Duolingo English Test Global Partner Network (GPN), one of only three in Africa. Students who book through us get their official result within 24 hours instead of the standard 2 days. You can verify us in Duolingo’s official partner directory.',
       },
       {
         q: 'What services does Lingua provide?',
@@ -241,7 +247,7 @@ const en = {
       },
       {
         q: 'Where is Lingua based?',
-        a: 'Lingua is based in Addis Ababa, Ethiopia. We support students with English proficiency test preparation, test purchase, and a proper testing environment — not just online tips.',
+        a: 'Lingua is in Bole, Addis Ababa — Bole TM-5 Apartment Building, 2nd Floor (right of 3E Real Estate), in the Bole Mega area. Visit us in person or call 09-47-44-84-40. We support students with English proficiency test preparation, test purchase, and a proper testing environment — not just online tips.',
       },
       {
         q: 'How do I book a consultation?',

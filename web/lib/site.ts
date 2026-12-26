@@ -53,20 +53,24 @@ export const siteConfig = {
 
 /** Single source of truth for DET pricing and payment policy. Update here only. */
 export const detPricing = {
-  priceEtb: 14500,
-  priceEtbLabel: '14,500 ETB',
+  priceEtb: 16000,
+  priceEtbLabel: '16,000 ETB',
+  /** Package total = test fee + test-center services. */
+  testFeeEtbLabel: '13,000 ETB',
+  servicesEtbLabel: '3,000 ETB',
   officialFeeUsd: '$70',
   feeIncludedNote: 'Official $70 Duolingo English Test payment included',
   paymentPolicy: 'Pay after your result for eligible students. Terms apply.',
-  lastVerified: '2026-08-24',
+  lastVerified: '2026-12-26',
   /** Shared inclusion list so every page states the same package contents. */
   inclusions: [
-    'Official $70 Duolingo English Test payment',
+    'Official $70 Duolingo English Test payment (13,000 ETB)',
+    'Full-test guarantee: backup power and reliable internet',
     'Prepared test room in Addis Ababa',
     'Laptop and camera setup',
-    'Reliable internet and power backup',
     'Pre-test setup support',
     'Local test-day support',
+    '24-hour results',
   ],
 };
 
@@ -75,8 +79,8 @@ export const partnerNetwork = {
   name: 'Duolingo English Test Global Partner Network',
   shortName: 'GPN',
   statement:
-    'Lingua is a member of the Duolingo English Test Global Partner Network (GPN), delivering the Duolingo English Test in Addis Ababa, Ethiopia.',
-  proofLine: 'Duolingo English Test Global Partner Network (GPN) member · Addis Ababa, Ethiopia',
+    'Lingua is a Partner-tier member of the Duolingo English Test Global Partner Network (GPN), one of three in Africa, delivering the Duolingo English Test in Addis Ababa, Ethiopia.',
+  proofLine: 'Duolingo English Test Global Partner Network (GPN) · Partner tier · Addis Ababa, Ethiopia',
   profileUrl: 'https://gpn.duolingo.com/partners',
 };
 

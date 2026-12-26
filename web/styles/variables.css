@@ -9,8 +9,8 @@
   --color-gray-100: #F4F4F5;
   --color-gray-500: #71717A;
 
-  /* Aeonik (Latin) + Noto Sans Ethiopic (Amharic) */
-  --font-family: 'Aeonik', 'Noto Sans Ethiopic', system-ui, -apple-system, sans-serif;
+  /* Aeonik (Latin) */
+  --font-family: 'Aeonik', system-ui, -apple-system, sans-serif;
   --max-width: 1200px;
 
   /* Responsive breakpoints (reference for min-width, mobile-first) */

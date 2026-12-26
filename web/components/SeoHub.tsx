@@ -21,11 +21,6 @@ const copy = {
     title: 'Explore Duolingo English Test resources',
     text: 'Guides for Duolingo English Test, Duolingo English Test Center, Duolingo test price in Ethiopia, and exam comparisons.',
   },
-  am: {
-    eyebrow: 'መመሪያዎች',
-    title: 'የዱኦሊንጎ እንግሊዝኛ ፈተና ሀብቶችን ያስሱ',
-    text: 'በኢትዮጵያ ለDET ዝግጅት፣ ዋጋ፣ የፈተና ክፍል እና ንጽጽሮች የሚያገለግሉ ጥልቅ መመሪያዎች።',
-  },
 };
 
 export function SeoHub({ locale }: { locale: Locale }) {

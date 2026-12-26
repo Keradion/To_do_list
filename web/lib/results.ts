@@ -6,10 +6,8 @@ export type ResultItem = {
   name: string;
   exam: string;
   dateEn: string;
-  dateAm: string;
   image: string;
   captionEn: string;
-  captionAm: string;
 };
 
 /** Full gallery — sorted highest score first (home preview takes the top slice). */
@@ -22,10 +20,8 @@ export const allResults: ResultItem[] = [
     name: 'Bement K.',
     exam: 'Duolingo English Test',
     dateEn: 'June 2026',
-    dateAm: 'ሰኔ 2026',
     image: 'det-5',
     captionEn: 'Bement K. · DET 140 · Advanced C1 · June 2026',
-    captionAm: 'Bement K. · DET 140 · Advanced C1 · ሰኔ 2026',
   },
   {
     id: 'det-3',
@@ -35,10 +31,8 @@ export const allResults: ResultItem[] = [
     name: 'Samuel G.',
     exam: 'DET',
     dateEn: 'June 2026',
-    dateAm: 'ሰኔ 2026',
     image: 'det-3',
     captionEn: 'Samuel G. · DET 115 · Upper Intermediate B2 · June 2026',
-    captionAm: 'Samuel G. · DET 115 · Upper Intermediate B2 · ሰኔ 2026',
   },
   {
     id: 'det-7',
@@ -48,10 +42,8 @@ export const allResults: ResultItem[] = [
     name: 'Nftalem T.',
     exam: 'DET',
     dateEn: 'April 2026',
-    dateAm: 'ሚያዝያ 2026',
     image: 'det-7',
     captionEn: 'Nftalem T. · DET 115 · Upper Intermediate B2 · April 2026',
-    captionAm: 'Nftalem T. · DET 115 · Upper Intermediate B2 · ሚያዝያ 2026',
   },
   {
     id: 'det-11',
@@ -61,10 +53,8 @@ export const allResults: ResultItem[] = [
     name: 'Hilina M.',
     exam: 'DET',
     dateEn: 'April 2026',
-    dateAm: 'ሚያዝያ 2026',
     image: 'det-11',
     captionEn: 'Hilina M. · DET 115 · Upper Intermediate B2 · April 2026',
-    captionAm: 'Hilina M. · DET 115 · Upper Intermediate B2 · ሚያዝያ 2026',
   },
   {
     id: 'det-0',
@@ -74,10 +64,8 @@ export const allResults: ResultItem[] = [
     name: 'Tinbite A.',
     exam: 'DET',
     dateEn: 'June 2026',
-    dateAm: 'ሰኔ 2026',
     image: 'det-0',
     captionEn: 'Tinbite A. · DET 110 · Upper Intermediate B2 · June 2026',
-    captionAm: 'Tinbite A. · DET 110 · Upper Intermediate B2 · ሰኔ 2026',
   },
   {
     id: 'det-6',
@@ -87,10 +75,8 @@ export const allResults: ResultItem[] = [
     name: 'Gedion H.',
     exam: 'DET',
     dateEn: 'June 2026',
-    dateAm: 'ሰኔ 2026',
     image: 'det-6',
     captionEn: 'Gedion H. · DET 110 · Upper Intermediate B2 · June 2026',
-    captionAm: 'Gedion H. · DET 110 · Upper Intermediate B2 · ሰኔ 2026',
   },
   {
     id: 'det-8',
@@ -100,10 +86,8 @@ export const allResults: ResultItem[] = [
     name: 'Kirubel S.',
     exam: 'DET',
     dateEn: 'April 2026',
-    dateAm: 'ሚያዝያ 2026',
     image: 'det-8',
     captionEn: 'Kirubel S. · DET 110 · Upper Intermediate B2 · April 2026',
-    captionAm: 'Kirubel S. · DET 110 · Upper Intermediate B2 · ሚያዝያ 2026',
   },
   {
     id: 'det-9',
@@ -113,10 +97,8 @@ export const allResults: ResultItem[] = [
     name: 'Bereket D.',
     exam: 'DET',
     dateEn: 'April 2026',
-    dateAm: 'ሚያዝያ 2026',
     image: 'det-9',
     captionEn: 'Bereket D. · DET 110 · Upper Intermediate B2 · April 2026',
-    captionAm: 'Bereket D. · DET 110 · Upper Intermediate B2 · ሚያዝያ 2026',
   },
   {
     id: 'det-1',
@@ -126,10 +108,8 @@ export const allResults: ResultItem[] = [
     name: 'Saron L.',
     exam: 'DET',
     dateEn: 'June 2026',
-    dateAm: 'ሰኔ 2026',
     image: 'det-1',
     captionEn: 'Saron L. · DET 105 · Upper Intermediate B2 · June 2026',
-    captionAm: 'Saron L. · DET 105 · Upper Intermediate B2 · ሰኔ 2026',
   },
   {
     id: 'det-2',
@@ -139,10 +119,8 @@ export const allResults: ResultItem[] = [
     name: 'Abenezer L.',
     exam: 'DET',
     dateEn: 'June 2026',
-    dateAm: 'ሰኔ 2026',
     image: 'det-2',
     captionEn: 'Abenezer L. · DET 105 · Upper Intermediate B2 · June 2026',
-    captionAm: 'Abenezer L. · DET 105 · Upper Intermediate B2 · ሰኔ 2026',
   },
   {
     id: 'det-10',
@@ -152,10 +130,8 @@ export const allResults: ResultItem[] = [
     name: 'Misgana W.',
     exam: 'DET',
     dateEn: 'April 2026',
-    dateAm: 'ሚያዝያ 2026',
     image: 'det-10',
     captionEn: 'Misgana W. · DET 105 · Upper Intermediate B2 · April 2026',
-    captionAm: 'Misgana W. · DET 105 · Upper Intermediate B2 · ሚያዝያ 2026',
   },
   {
     id: 'det-4',
@@ -165,10 +141,8 @@ export const allResults: ResultItem[] = [
     name: 'Betewoin A.',
     exam: 'DET',
     dateEn: 'June 2026',
-    dateAm: 'ሰኔ 2026',
     image: 'det-4',
     captionEn: 'Betewoin A. · DET 95 · Intermediate B1 · June 2026',
-    captionAm: 'Betewoin A. · DET 95 · Intermediate B1 · ሰኔ 2026',
   },
 ];
 
