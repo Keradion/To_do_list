@@ -9,7 +9,7 @@ const org = () => ({
   legalName: siteConfig.legalName,
   url: siteConfig.url,
   logo: `${siteConfig.url}/assets/logos/lingua-horizontal.svg`,
-  description: `Duolingo English Test preparation and testing in Addis Ababa, Ethiopia (2026). The Lingua DET Package is ${detPricing.priceEtbLabel} and includes the official $70 Duolingo English Test payment, a prepared testing center, and support. Eligible students can pay after their result.`,
+  description: `Duolingo English Test purchase, preparation and testing center in Addis Ababa, Ethiopia (2026). The Duolingo English Test costs ${detPricing.testOnlyLabel} through Lingua (official $70 fee paid in dollars for the student), or ${detPricing.packageLabel} with Lingua's Bole test center. Results in 24 hours; eligible test-center students can pay after their result.`,
   address: {
     '@type': 'PostalAddress',
     streetAddress: siteConfig.business.streetAddress,
@@ -131,7 +131,7 @@ export function packageOfferSchema() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'Duolingo English Test in Ethiopia — purchase & testing center',
-    description: `The Lingua DET Package is ${detPricing.priceEtbLabel} in Addis Ababa, Ethiopia. Includes: ${detPricing.inclusions.join(', ')}. Eligible students can pay after their result.`,
+    description: `The Duolingo English Test costs ${detPricing.testOnlyLabel} through Lingua in Addis Ababa, Ethiopia, or ${detPricing.packageLabel} with Lingua's test center. Test-center package includes: ${detPricing.inclusions.join(', ')}. Eligible test-center students can pay after their result.`,
     provider: { '@id': `${siteConfig.url}/#organization` },
     areaServed: {
       '@type': 'City',
@@ -142,15 +142,26 @@ export function packageOfferSchema() {
       },
     },
     url: priceUrl,
-    offers: {
-      '@type': 'Offer',
-      name: 'Lingua DET Package',
-      price: String(detPricing.priceEtb),
-      priceCurrency: 'ETB',
-      availability: 'https://schema.org/InStock',
-      url: priceUrl,
-      description: `Includes: ${detPricing.inclusions.join(', ')}. Eligible students can pay after their result.`,
-    },
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Duolingo English Test (test only)',
+        price: String(detPricing.testOnlyEtb),
+        priceCurrency: 'ETB',
+        availability: 'https://schema.org/InStock',
+        url: priceUrl,
+        description: 'Official $70 Duolingo English Test bought in dollars for you, taken from home. Results in 24 hours.',
+      },
+      {
+        '@type': 'Offer',
+        name: 'Duolingo English Test + Lingua test center',
+        price: String(detPricing.packageEtb),
+        priceCurrency: 'ETB',
+        availability: 'https://schema.org/InStock',
+        url: priceUrl,
+        description: `Includes: ${detPricing.inclusions.join(', ')}. Eligible students can pay after their result.`,
+      },
+    ],
   };
 }
 

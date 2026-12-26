@@ -53,20 +53,24 @@ export const siteConfig = {
 
 /** Single source of truth for DET pricing and payment policy. Update here only. */
 export const detPricing = {
-  priceEtb: 16000,
-  priceEtbLabel: '16,000 ETB',
-  /** Package total = test fee + test-center services. */
-  testFeeEtbLabel: '13,000 ETB',
-  servicesEtbLabel: '3,000 ETB',
+  /** Test only: we buy the official $70 test for the student, who takes it at home. Lead with this price. */
+  testOnlyEtb: 13000,
+  testOnlyLabel: '13,000 birr',
+  /** Test + Lingua test center (room, laptop, backup power, support). */
+  packageEtb: 16000,
+  packageLabel: '16,000 birr',
+  servicesLabel: '3,000 birr',
   officialFeeUsd: '$70',
-  feeIncludedNote: 'Official $70 Duolingo English Test payment included',
-  paymentPolicy: 'Pay after your result for eligible students. Terms apply.',
+  /** ETS TOEFL iBT fee for Ethiopia (ets.org fee table), for comparison copy. */
+  toeflFeeUsd: '$185',
+  toeflFeeBirrLabel: 'over 30,000 birr',
+  paymentPolicy: 'Pay after your result for eligible test-center students. Terms apply.',
   lastVerified: '2026-12-26',
-  /** Shared inclusion list so every page states the same package contents. */
+  /** What the test-center package adds on top of the test. */
   inclusions: [
-    'Official $70 Duolingo English Test payment (13,000 ETB)',
+    'Official $70 Duolingo English Test, paid in dollars for you',
     'Full-test guarantee: backup power and reliable internet',
-    'Prepared test room in Addis Ababa',
+    'Prepared test room in Bole, Addis Ababa',
     'Laptop and camera setup',
     'Pre-test setup support',
     'Local test-day support',

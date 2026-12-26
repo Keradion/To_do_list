@@ -51,55 +51,69 @@
   margin: 0 auto;
 }
 
-.package__prices {
+/* Two options: test only, and test + Lingua test center */
+.package__options {
   display: grid;
   grid-template-columns: 1fr;
+  gap: 1rem;
   max-width: 32rem;
   margin: 0 auto 1.5rem;
   animation: package-rise 0.65s ease-out both;
 }
 
-.package__price-card {
+.package__option {
   text-align: left;
   padding: 1.2rem 1rem;
   border: 1px solid rgba(20, 184, 166, 0.28);
+  border-top: 4px solid var(--color-gray-100);
   border-radius: 8px;
   background: var(--color-white);
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
 }
 
-.package__price-card--package {
-  border-top: 4px solid var(--color-teal);
+.package__option--featured {
+  border-top-color: var(--color-teal);
 }
 
-.package__price-label {
-  margin: 0 0 0.45rem;
+.package__option-tag {
+  margin: 0 0 0.35rem;
   font-size: 0.78rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.07em;
+  color: var(--color-teal-dark);
+}
+
+.package__option-name {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--color-black);
+}
+
+.package__option-note {
+  margin: 0.45rem 0 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.45;
   color: var(--color-gray-500);
 }
 
 .package__price {
   display: flex;
   align-items: baseline;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.4rem;
   margin: 0;
   line-height: 1;
 }
 
 .package__amount {
-  font-size: clamp(2.4rem, 9vw, 3.4rem);
+  font-size: clamp(2.2rem, 8vw, 3rem);
   font-weight: 900;
   letter-spacing: -0.04em;
   color: var(--color-black);
-}
-
-.package__amount--test {
-  font-size: clamp(1.75rem, 6vw, 2.25rem);
-  font-weight: 800;
 }
 
 .package__currency {
@@ -109,46 +123,10 @@
   letter-spacing: 0.04em;
 }
 
-/* Receipt-style breakdown: test fee + services, total last */
-.package__line {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.75rem 0 0.35rem;
-  border-top: 1px solid rgba(15, 23, 42, 0.08);
-}
-
-.package__line-text {
-  display: grid;
-  gap: 0.2rem;
-}
-
-.package__line-text strong {
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.35;
-  color: var(--color-black);
-}
-
-.package__line-text span {
-  font-size: 0.85rem;
-  line-height: 1.45;
-  color: var(--color-gray-500);
-}
-
-.package__line-amount {
-  flex: 0 0 auto;
-  font-size: 1rem;
-  font-weight: 800;
-  white-space: nowrap;
-  color: var(--color-black);
-}
-
 .package__includes {
   display: grid;
   gap: 0.1rem;
-  margin: 0 0 0.75rem;
+  margin: 0;
   padding: 0;
   list-style: none;
   font-size: 0.92rem;
@@ -169,35 +147,6 @@
   flex: 0 0 auto;
   color: var(--color-teal);
   font-weight: 900;
-}
-
-.package__total {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-top: 0.9rem;
-  border-top: 2px solid var(--color-black);
-}
-
-.package__total-label {
-  font-size: 0.95rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--color-black);
-}
-
-.package__total .package__amount {
-  font-size: clamp(2rem, 8vw, 2.8rem);
-}
-
-.package__total-note {
-  margin: 0.5rem 0 0;
-  font-size: 0.85rem;
-  font-weight: 600;
-  line-height: 1.45;
-  color: var(--color-teal-dark);
 }
 
 .package__guarantee {
@@ -261,12 +210,17 @@
     padding: 3.5rem 1.5rem 4rem;
   }
 
-  .package__prices {
-    max-width: 32rem;
+  .package__options {
+    grid-template-columns: 1fr 1fr;
+    max-width: 52rem;
   }
 
-  .package__price-card {
+  .package__option {
     padding: 1.35rem 1.5rem;
+  }
+
+  .package__guarantee {
+    max-width: 52rem;
   }
 
   .package__actions {
@@ -277,7 +231,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .package__prices,
+  .package__options,
   .package__guarantee {
     animation: none;
   }

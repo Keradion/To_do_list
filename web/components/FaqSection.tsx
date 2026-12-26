@@ -9,21 +9,25 @@ export function FaqSection({
   locale,
   dict,
   showMore = true,
+  asPage = false,
 }: {
   locale: Locale;
   dict: Dictionary['faq'];
   showMore?: boolean;
+  /** On the standalone /faq page the heading is the page's h1. */
+  asPage?: boolean;
 }) {
+  const Heading = asPage ? 'h1' : 'h2';
   return (
     <section id="faq" className="faq" aria-labelledby="faq-title">
       <JsonLd data={faqSchema(dict.items)} />
       <div className="faq__inner">
         <header className="faq__header">
           <p className="faq__label">{dict.label}</p>
-          <h2 id="faq-title" className="faq__title">
-            {dict.titleBefore}
-            <span className="accent">{dict.titleAccent}</span>
-          </h2>
+          <Heading id="faq-title" className="faq__title">
+            {asPage ? dict.pageTitleBefore : dict.titleBefore}
+            <span className="accent">{asPage ? dict.pageTitleAccent : dict.titleAccent}</span>
+          </Heading>
           <p className="faq__subtitle">{dict.subtitle}</p>
         </header>
 

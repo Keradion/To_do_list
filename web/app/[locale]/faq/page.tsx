@@ -34,7 +34,7 @@ export default async function FaqPage({
 
   return (
     <main>
-      <FaqSection locale={locale} dict={dict.faq} showMore={false} />
+      <FaqSection locale={locale} dict={dict.faq} showMore={false} asPage />
     </main>
   );
 }

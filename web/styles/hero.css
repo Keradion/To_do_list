@@ -577,7 +577,8 @@ html[lang="am"] .peer-card__title {
     grid-template-columns: 1fr 1fr;
   }
 
-  .hero__stat:last-child {
+  /* Only an odd last stat spans the row, so 4 stats sit in a 2×2 grid */
+  .hero__stat:last-child:nth-child(odd) {
     grid-column: 1 / -1;
   }
 }

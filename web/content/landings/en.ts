@@ -6,13 +6,20 @@ import { testimonialsAggregate } from '@/lib/testimonials';
 
 const ratingStat = { strong: `${testimonialsAggregate.ratingValue}★ (${testimonialsAggregate.reviewCount} reviews)`, label: 'Verified Google rating' };
 
-const { priceEtbLabel, testFeeEtbLabel, servicesEtbLabel } = detPricing;
+const { testOnlyLabel, packageLabel, servicesLabel, toeflFeeUsd, toeflFeeBirrLabel } = detPricing;
 
-/** Shared wording so the test fee + services split reads the same on every page. */
-const packageSplit = `The Lingua DET Package is ${priceEtbLabel} in total: ${testFeeEtbLabel} for the official $70 Duolingo English Test (we pay it in dollars for you) plus ${servicesEtbLabel} for test-center services`;
+/** Shared wording: lead with the test price, then the test-center option. */
+const priceSentence = `Through Lingua the Duolingo English Test costs ${testOnlyLabel} — we pay the official $70 fee in dollars for you, so you don’t need an international card. With our Bole test center (prepared room, laptop and camera, backup power and reliable internet, test-day support) it is ${packageLabel} in total`;
 
 const guaranteeText =
   'At home, one power cut or dropped connection can end your test early — and you may have to pay for a new one. At our Bole test center, backup power and reliable internet keep your test running from the first question to the last.';
+
+const whereToTakeAnswer =
+  'The Duolingo English Test is taken online on a computer, so you can take it at home if you have a quiet room, a laptop with a camera, and internet and power that won’t cut out for an hour. If you don’t, take it at Lingua’s test center in Bole, Addis Ababa (TM-5 Apartment Building, 2nd Floor), with everything set up for you and backup power so nothing stops your test.';
+
+const hoursText = siteConfig.business.hours
+  .map((h) => `${h.day.length > 1 ? `${h.day[0]}–${h.day[h.day.length - 1]}` : h.day[0]} ${h.opens}–${h.closes}`)
+  .join(', ');
 
 export const landingSlugs = [
   'duolingo-english-test-ethiopia',
@@ -42,10 +49,11 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       eyebrow: 'Duolingo English Test · Ethiopia · 2026',
       title: 'Duolingo English Test in Ethiopia (2026) — prep, purchase & exam room',
       metaTitle: 'Duolingo English Test Ethiopia 2026 — Prep & Exam Room | Lingua',
-      metaDescription: 'Take the Duolingo English Test in Ethiopia without the stress. 1:1 prep since 2022, a prepared testing center in Addis Ababa, and a pay-after-result option for eligible students. Free consultation.',
+      metaDescription: `Take the Duolingo English Test in Ethiopia for ${testOnlyLabel}: 24-hour results, 1:1 prep since 2022 and a Bole test center. Pay after result if eligible.`,
       keywords: [
         'duolingo english test in ethiopia',
         'duolingo english test ethiopia',
+        'where can i take the duolingo english test in ethiopia',
         'duolingo english test center',
         'duolingo test center',
         'det center',
@@ -56,8 +64,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       breadcrumbs: crumbs(locale, 'DET in Ethiopia', '/duolingo-english-test-ethiopia'),
       stats: [
         { strong: 'Since 2022', label: 'DET prep in Addis Ababa' },
-        { strong: priceEtbLabel, label: `Full package: ${testFeeEtbLabel} test + ${servicesEtbLabel} services` },
-        { strong: '$70 included', label: 'Official test payment (pay after result for eligible students)' },
+        { strong: testOnlyLabel, label: 'Official $70 test, paid in dollars for you' },
+        { strong: packageLabel, label: 'With our Bole test center (pay after result for eligible students)' },
       ],
       sections: [
         {
@@ -69,8 +77,12 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'Duolingo English Test price in Ethiopia',
           paragraphs: [
-            `${packageSplit}: a full-test guarantee with backup power and reliable internet, a prepared test room, laptop and camera setup, pre-test setup support, and local test-day support. Eligible students can pay after their result. See the price page for the full breakdown.`,
+            `${priceSentence}, with a full-test guarantee. Eligible test-center students can pay after their result. See the price page for the full breakdown.`,
           ],
+        },
+        {
+          heading: 'Where can I take the Duolingo English Test in Ethiopia?',
+          paragraphs: [whereToTakeAnswer],
         },
       ],
       faq: {
@@ -78,11 +90,11 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           {
             q: 'How much is the Duolingo English Test in Ethiopia?',
-            a: `${packageSplit}: a prepared test room, laptop and camera setup, backup power and reliable internet, pre-test setup support, and local test-day support. Eligible students can pay after their result.`,
+            a: `${priceSentence}. There is nothing else to pay.`,
           },
           {
-            q: 'Can I take the Duolingo English Test in Addis Ababa?',
-            a: 'Yes. You can take it at home when your room, internet, and equipment meet Duolingo rules, or book Lingua’s prepared test room in Addis Ababa.',
+            q: 'Where can I take the Duolingo English Test in Ethiopia?',
+            a: whereToTakeAnswer,
           },
           {
             q: 'What do I need to bring to the test?',
@@ -90,7 +102,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           },
           {
             q: 'Can I pay after my result?',
-            a: 'Eligible students can test at Lingua’s Addis Ababa center and pay after their result is available. Terms and eligibility apply.',
+            a: 'Eligible students can test at Lingua’s Bole test center and pay after their result is available. Terms and eligibility apply.',
           },
         ],
       },
@@ -112,14 +124,18 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     }),
 
     'duolingo-test-center-addis-ababa': () => ({
-      eyebrow: 'DET center · Authorized Duolingo partner · Addis Ababa · Ethiopia · 2026',
-      title: 'Duolingo Test Center in Addis Ababa',
-      metaTitle: 'Duolingo Test Center Addis Ababa 2026 | Lingua',
-      metaDescription: `Duolingo English Test center in Addis Ababa: prepared room, laptop, internet, and backup power so your test never stops. ${priceEtbLabel}, pay after result.`,
+      eyebrow: 'Duolingo test & exam center · Bole, Addis Ababa · 2026',
+      title: 'Duolingo English Test & Exam Center in Addis Ababa',
+      metaTitle: 'Duolingo English Test Center in Addis Ababa (Bole) | Lingua',
+      metaDescription: `Where to take the Duolingo English Test in Ethiopia: our Bole exam center with laptop, backup power and internet. Test ${testOnlyLabel}; ${packageLabel} with center.`,
       keywords: [
         'duolingo english test center',
         'duolingo test center',
+        'duolingo exam center',
+        'duolingo exam center addis ababa',
         'duolingo english test center addis ababa',
+        'where can i take the duolingo english test in ethiopia',
+        'duolingo test room addis ababa',
         'det center',
         'duolingo test center addis ababa',
         'duolingo test center ethiopia',
@@ -132,7 +148,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       secondaryCta: { label: 'Register and practice free', href: 'https://englishtest.duolingo.com/' },
       breadcrumbs: crumbs(locale, 'DET center', '/duolingo-test-center-addis-ababa'),
       stats: [
-        { strong: priceEtbLabel, label: 'Full package incl. $70 test' },
+        { strong: packageLabel, label: `Test + test center (test alone: ${testOnlyLabel})` },
         { strong: 'Full-test guarantee', label: 'Backup power and internet' },
         { strong: 'Pay after result', label: 'For eligible students' },
       ],
@@ -144,10 +160,14 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           ],
         },
         {
+          heading: 'Where can I take the Duolingo English Test in Ethiopia?',
+          paragraphs: [whereToTakeAnswer],
+        },
+        {
           heading: 'What is included',
           list: [
             'Full-test guarantee: backup power and reliable internet',
-            'Prepared test room in Addis Ababa',
+            'Prepared test room in Bole, Addis Ababa',
             'Laptop and camera setup',
             'Pre-test check for your ID, camera, and microphone',
             'Local test-day support',
@@ -169,6 +189,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           heading: 'Location',
           paragraphs: [
             `Visit us in person at ${siteConfig.business.streetAddress}, ${siteConfig.business.locality}, Ethiopia. We share arrival instructions after you book.`,
+            `Opening hours: ${hoursText}.`,
           ],
           callout: 'Bring a valid government-issued photo ID that matches the name on your Duolingo account.',
         },
@@ -177,8 +198,16 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Duolingo English Test Center FAQ',
         items: [
           {
-            q: 'What does the testing-center option cost?',
-            a: `${packageSplit}: a prepared test room, laptop and camera setup, backup power and reliable internet, pre-test setup support, and local test-day support.`,
+            q: 'What does the test center cost?',
+            a: `${priceSentence}.`,
+          },
+          {
+            q: 'Is this an official Duolingo exam center?',
+            a: 'The Duolingo English Test is an online test, so Duolingo doesn’t run exam halls. Lingua’s Bole test center is a prepared place to take the official online test, run by a Partner-tier member of Duolingo’s Global Partner Network — with your result in 24 hours.',
+          },
+          {
+            q: 'What happens if the power or internet cuts out during my test?',
+            a: guaranteeText,
           },
           {
             q: 'Can I pay after my result?',
@@ -190,7 +219,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           },
           {
             q: 'Can I take the test at home instead?',
-            a: 'Yes, if your internet, room, laptop, camera, and power meet Duolingo’s rules. The testing center is for students who want a ready, reliable setup.',
+            a: `Yes — buy just the test from us for ${testOnlyLabel} and take it at home if your internet, room, laptop, camera, and power meet Duolingo’s rules. The test center is for students who want a ready, reliable setup.`,
           },
         ],
       },
@@ -212,13 +241,16 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
 
     'duolingo-english-test-price-ethiopia': () => ({
       eyebrow: 'DET price · Ethiopia · Addis Ababa · 2026',
-      title: 'Duolingo English Test Price in Ethiopia (2026)',
-      metaTitle: `DET Price in Ethiopia: ${priceEtbLabel} (2026) | Lingua`,
-      metaDescription: `${priceEtbLabel} total: ${testFeeEtbLabel} for the official $70 Duolingo English Test plus ${servicesEtbLabel} for test-center services. Pay after your result if eligible.`,
+      title: `Duolingo English Test Price in Ethiopia (2026): ${testOnlyLabel}`,
+      metaTitle: `Duolingo English Test Price in Ethiopia: ${testOnlyLabel} (2026)`,
+      metaDescription: `Duolingo English Test price in Ethiopia: ${testOnlyLabel}. We pay the $70 in dollars for you. With our Bole test center: ${packageLabel}, results in 24h.`,
       keywords: [
         'duolingo test price in ethiopia',
         'duolingo price in ethiopia',
         'duolingo english test price in ethiopia',
+        'duolingo test price in birr',
+        'how much is the duolingo test in ethiopia',
+        'duolingo english test fee ethiopia',
         'how much is det',
         'duolingo english test price',
         'duolingo english test price ethiopia',
@@ -233,19 +265,25 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       secondaryCta: { label: 'View the testing center', href: '/duolingo-test-center-addis-ababa' },
       breadcrumbs: crumbs(locale, 'DET price', '/duolingo-english-test-price-ethiopia'),
       stats: [
-        { strong: priceEtbLabel, label: 'Full package, no extra fees' },
-        { strong: testFeeEtbLabel, label: 'Official $70 test fee' },
-        { strong: 'Pay after result', label: 'For eligible students' },
+        { strong: testOnlyLabel, label: 'Duolingo English Test (official $70 fee)' },
+        { strong: packageLabel, label: 'With our Bole test center' },
+        { strong: '24-hour results', label: 'The standard is 2 days' },
         ratingStat,
       ],
       sections: [
         {
-          heading: `What your ${priceEtbLabel} covers`,
+          heading: 'Duolingo English Test price in birr',
           list: [
-            `Duolingo English Test fee — ${testFeeEtbLabel}: the official $70 test, paid in dollars for you (no international card needed)`,
-            `Lingua test-center services — ${servicesEtbLabel}: prepared test room, laptop and camera setup, backup power and reliable internet, setup check, and test-day support`,
-            'Results in 24 hours — Duolingo charges $39 for its faster-results option',
-            `Total: ${priceEtbLabel}, with no extra fees`,
+            `Duolingo English Test only — ${testOnlyLabel}: the official $70 test, bought in dollars for you. Take it from home.`,
+            `Test + Lingua test center — ${packageLabel}: adds ${servicesLabel} of test-center services — a prepared room in Bole, laptop and camera, backup power and reliable internet, setup check and test-day support.`,
+            'Results in 24 hours with either option — Duolingo charges $39 for its faster-results option',
+            'No extra fees',
+          ],
+        },
+        {
+          heading: 'No dollar card? We pay for you',
+          paragraphs: [
+            `Duolingo only accepts payment in dollars, by international card. Most students in Ethiopia don’t have one, so Lingua buys the official $70 test for you and you pay us ${testOnlyLabel} locally.`,
           ],
         },
         {
@@ -255,7 +293,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'Pay after your result',
           paragraphs: [
-            'Eligible students can take the test and pay after their result is available — not in full before test day. Terms and eligibility apply; message us to confirm.',
+            'Eligible students who take the test at our Bole test center can pay after their result is available — not in full before test day. Terms and eligibility apply; message us to confirm.',
           ],
         },
         {
@@ -272,19 +310,23 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           {
             q: 'How much is the Duolingo English Test in Ethiopia?',
-            a: `${packageSplit}: a prepared test room, laptop and camera setup, backup power and reliable internet, pre-test setup support, and local test-day support. There is nothing else to pay.`,
+            a: `${priceSentence}. There is nothing else to pay.`,
           },
           {
-            q: 'What is the Duolingo price in Ethiopia?',
-            a: `The official Duolingo English Test fee is $70. Through Lingua it is ${testFeeEtbLabel}, paid in dollars for you, and the full package with our Addis Ababa test-center services is ${priceEtbLabel}.`,
+            q: 'What is the Duolingo test price in birr?',
+            a: `${testOnlyLabel} for the official $70 Duolingo English Test, or ${packageLabel} if you take it at our Bole test center.`,
+          },
+          {
+            q: 'How do I pay for the Duolingo English Test without a dollar card?',
+            a: `You don’t need one. Lingua buys the official $70 test for you in dollars, and you pay us ${testOnlyLabel} locally.`,
           },
           {
             q: 'Can I pay after my result?',
-            a: 'Yes — eligible students can test at the Addis Ababa center and pay after their result is available. Terms and eligibility apply; message us to confirm.',
+            a: 'Yes — eligible students who test at our Bole test center can pay after their result is available. Terms and eligibility apply; message us to confirm.',
           },
           {
             q: 'Can I take the test from home?',
-            a: 'Yes, if your room, internet, power, and device meet Duolingo’s requirements. Many students prefer the testing center to avoid setup and connection problems.',
+            a: `Yes — buy just the test for ${testOnlyLabel} and take it at home if your room, internet, power, and device meet Duolingo’s requirements. Many students choose the test center to avoid setup and connection problems.`,
           },
           {
             q: 'What do I need to bring?',
@@ -521,17 +563,22 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     }),
 
     'toefl-in-ethiopia': () => ({
-      eyebrow: 'TOEFL · Ethiopia · Price & guidance',
-      title: 'TOEFL in Ethiopia — exam price & Addis Ababa guidance',
-      metaTitle: 'TOEFL Exam Price in Ethiopia (2026) | Lingua',
+      eyebrow: 'TOEFL · Ethiopia · Exam fee 2026',
+      title: `TOEFL Exam Price in Ethiopia (2026): ${toeflFeeUsd}`,
+      metaTitle: `TOEFL Exam Price & Fee in Ethiopia 2026: ${toeflFeeUsd} | Lingua`,
+      metaDescription: `TOEFL iBT exam fee in Ethiopia: ${toeflFeeUsd} (${toeflFeeBirrLabel}). The Duolingo English Test costs ${testOnlyLabel} through Lingua, with results in 24 hours.`,
       keywords: [
         'toefl exam price in ethiopia',
+        'toefl exam fee',
+        'toefl exam fee in ethiopia',
+        'toefl exam in ethiopia',
+        'how much is toefl exam in ethiopia',
         'toefl ethiopia',
         'toefl addis ababa',
         'toefl price ethiopia',
       ],
       lede:
-        `TOEFL iBT usually costs more than the Duolingo English Test (${testFeeEtbLabel} for the official $70 test through Lingua). Lingua’s TOEFL prep is launching soon — meanwhile we help you compare TOEFL vs DET for your shortlist.`,
+        `The TOEFL iBT exam fee in Ethiopia is ${toeflFeeUsd}, paid to ETS in dollars — ${toeflFeeBirrLabel}. If your universities accept the Duolingo English Test, you can take it for ${testOnlyLabel} through Lingua, less than half the price, with results in 24 hours.`,
       primaryCta: { label: 'Discuss TOEFL vs DET', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Compare DET vs TOEFL', href: '/duolingo-vs-toefl' },
       breadcrumbs: crumbs(locale, 'TOEFL in Ethiopia', '/toefl-in-ethiopia'),
@@ -539,9 +586,22 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'TOEFL exam price in Ethiopia',
           paragraphs: [
-            `TOEFL exam price in Ethiopia varies with ETS registration fees (typically paid in USD) plus any local logistics. It is almost always higher than the Duolingo English Test, which is ${testFeeEtbLabel} through Lingua for the official $70 test (${priceEtbLabel} with our test-center services).`,
-            'Confirm the live ETS fee on the official TOEFL site before you budget. If every school on your list accepts DET, you may save both money and weeks of prep time.',
+            `The official TOEFL iBT exam fee in Ethiopia is ${toeflFeeUsd} (ETS fee table, December 2026). ETS charges it in dollars, so in birr it is ${toeflFeeBirrLabel}. Rescheduling and late registration cost extra.`,
+            'ETS can change its fees, so confirm the current amount on the official TOEFL site before you pay.',
           ],
+        },
+        {
+          heading: 'TOEFL exam fee vs Duolingo English Test price',
+          table: {
+            headers: ['', 'TOEFL iBT', 'Duolingo English Test'],
+            rows: [
+              ['Exam fee in Ethiopia', `${toeflFeeUsd} (${toeflFeeBirrLabel})`, `$70 — ${testOnlyLabel} through Lingua`],
+              ['Test length', '~2 hours', '~1 hour'],
+              ['Results', 'Often ~4–8 days', '24 hours through Lingua (2 days standard)'],
+              ['Where to take it', 'ETS test center or at home', `At home, or Lingua’s Bole test center (${packageLabel})`],
+            ],
+          },
+          callout: 'If every university on your list accepts the Duolingo English Test, you save more than half the exam fee and get your result in a day.',
         },
         {
           heading: 'When Ethiopian students need TOEFL',
@@ -572,7 +632,11 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           {
             q: 'What is the TOEFL exam price in Ethiopia?',
-            a: `TOEFL exam price in Ethiopia follows the official ETS TOEFL iBT fee (USD) plus any local costs. It is typically higher than the Duolingo English Test, which is ${testFeeEtbLabel} through Lingua for the official $70 test (${priceEtbLabel} with our test-center services). Check ETS for the current registration fee.`,
+            a: `The TOEFL iBT exam fee in Ethiopia is ${toeflFeeUsd}, paid to ETS in dollars (${toeflFeeBirrLabel}). Rescheduling and late registration cost extra. Confirm the current fee on the ETS site before you pay.`,
+          },
+          {
+            q: 'How much is the TOEFL exam fee compared with the Duolingo English Test?',
+            a: `TOEFL iBT costs ${toeflFeeUsd} in Ethiopia. The Duolingo English Test costs $70 — ${testOnlyLabel} through Lingua, or ${packageLabel} with our Bole test center — so it is less than half the price if your universities accept it.`,
           },
           {
             q: 'Can I use DET instead of TOEFL?',
@@ -676,7 +740,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           table: {
             headers: ['Factor', 'Duolingo English Test', 'TOEFL iBT'],
             rows: [
-              ['Typical fee', '$70', 'Often $200+'],
+              ['Typical fee', '$70', `${toeflFeeUsd} in Ethiopia`],
               ['Length', '~1 hour', '~2 hours'],
               ['Results', '24 hours with Lingua (2 days standard)', 'Often ~4–8 days'],
               ['Format', 'Adaptive integrated skills', 'Reading, listening, speaking, writing sections'],
@@ -756,9 +820,9 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           table: {
             headers: ['Test', 'Ethiopia price (typical)', 'Duration', 'Best for'],
             rows: [
-              ['Duolingo English Test', `${testFeeEtbLabel} test fee (${priceEtbLabel} with Lingua test-center services, pay after result)`, '~1 hour', 'Universities that accept DET'],
+              ['Duolingo English Test', `${testOnlyLabel} test fee (${packageLabel} with Lingua test-center services, pay after result)`, '~1 hour', 'Universities that accept DET'],
               ['IELTS', '~19,000 ETB', '~2 hours 45 min', 'UK, visa, or IELTS-required programs'],
-              ['TOEFL iBT', '~16,000 ETB', '~2 hours', 'US programs or TOEFL-required departments'],
+              ['TOEFL iBT', `${toeflFeeUsd} (${toeflFeeBirrLabel})`, '~2 hours', 'US programs or TOEFL-required departments'],
             ],
           },
           callout: 'IELTS and TOEFL figures are typical Addis Ababa fees reported by local providers as of 2026 and can change — confirm the exact current fee with the official provider before you budget. Only the Duolingo English Test is a live Lingua service today, with a pay-after-result option for eligible students.',
@@ -766,7 +830,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'Duolingo English Test',
           paragraphs: [
-            `The DET is a computer-adaptive online test accepted by thousands of universities. Through Lingua the official $70 test is ${testFeeEtbLabel}, or ${priceEtbLabel} as a full package with a prepared Addis Ababa test center — and eligible students can pay after their result.`,
+            `The DET is a computer-adaptive online test accepted by thousands of universities. Through Lingua the official $70 test is ${testOnlyLabel}, or ${packageLabel} as a full package with a prepared Addis Ababa test center — and eligible students can pay after their result.`,
           ],
         },
         {
@@ -795,7 +859,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           {
             q: 'Which English test is cheapest in Ethiopia?',
-            a: `The Duolingo English Test is usually the most affordable — the official $70 test is ${testFeeEtbLabel} through Lingua (${priceEtbLabel} with our test-center services). IELTS and TOEFL fees are typically higher — confirm current fees with the official providers.`,
+            a: `The Duolingo English Test is usually the most affordable — the official $70 test is ${testOnlyLabel} through Lingua (${packageLabel} with our test-center services). IELTS and TOEFL fees are typically higher — confirm current fees with the official providers.`,
           },
           {
             q: 'Do universities accept the Duolingo English Test?',
