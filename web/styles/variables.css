@@ -2,7 +2,10 @@
   /* Brand colors — Brand Guideline June 2026 */
   --color-orange: #FC7A22;
   --color-teal: #14B8A6;
-  --color-teal-dark: #0f9d8f;
+  --color-teal-dark: #115E59;
+  /* Readable on white (WCAG AA): use for text, buttons and bars with white text */
+  --color-teal-strong: #0F766E;
+  --color-orange-strong: #C2410C;
   --color-black: #000000;
   --color-white: #FFFFFF;
   --color-gray-50: #FAFAFA;

@@ -23,7 +23,10 @@ export function proxy(request: NextRequest) {
   );
 
   if (hasLocale) {
-    return NextResponse.next();
+    // /en/... is the internal path; send visitors and crawlers to the clean URL.
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.slice(`/${defaultLocale}`.length) || '/';
+    return NextResponse.redirect(url, 308);
   }
 
   const url = request.nextUrl.clone();

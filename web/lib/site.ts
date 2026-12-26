@@ -35,7 +35,6 @@ export const siteConfig = {
     /** Empty until a real number is set — never expose placeholder phones to AI/schema. */
     phone: publicPhone,
     phoneHref: publicPhone.replace(/\s+/g, ''),
-    email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || 'hello@linguatesting.com',
     streetAddress: STREET,
     locality: 'Addis Ababa',
     country: 'ET',

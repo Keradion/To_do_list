@@ -34,6 +34,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Body and heading weights are needed for first paint */}
+        <link rel="preload" href="/assets/fonts/Aeonik-Regular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/assets/fonts/Aeonik-Bold.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         {/* Help AI assistants discover citation briefs */}
         <link
           rel="alternate"

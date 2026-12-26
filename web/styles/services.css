@@ -32,7 +32,7 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   margin-bottom: 0.65rem;
 }
 
@@ -141,13 +141,13 @@
 }
 
 .services__card--purchase .services__badge {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   background: rgba(20, 184, 166, 0.1);
   border: 1px solid rgba(20, 184, 166, 0.22);
 }
 
 .services__card--room .services__badge {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
   background: rgba(252, 122, 34, 0.1);
   border: 1px solid rgba(252, 122, 34, 0.22);
 }
@@ -192,7 +192,7 @@
 .services__speed-fast {
   font-size: 0.95rem;
   font-weight: 600;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   line-height: 1.3;
 }
 

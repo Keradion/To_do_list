@@ -4,6 +4,8 @@ import { blogEn } from './en';
 export type BlogPost = {
   slug: string;
   title: string;
+  /** Optional shorter SERP title; defaults to `{title} | Lingua`. */
+  metaTitle?: string;
   description: string;
   datePublished: string;
   readingMinutes: number;

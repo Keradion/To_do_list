@@ -26,7 +26,7 @@ export async function generateMetadata({
   const post = getBlogPost(locale, slug);
   if (!post) return {};
   return buildMetadata({
-    title: `${post.title} | Lingua`,
+    title: post.metaTitle ?? `${post.title} | Lingua`,
     description: post.description,
     path: `/blog/${slug}`,
     locale,

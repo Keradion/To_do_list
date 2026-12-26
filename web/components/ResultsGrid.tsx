@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { useRef, useState } from 'react';
 import type { Dictionary } from '@/content/dictionaries';
@@ -41,6 +42,9 @@ export function ResultsGrid({
     setPreview(null);
   };
 
+  /** On the standalone page this heading is the page h1. */
+  const Heading = pageMode ? 'h1' : 'h2';
+
   return (
     <section
       id={pageMode ? undefined : 'results'}
@@ -57,13 +61,13 @@ export function ResultsGrid({
             <p className="results__label">{dict.label}</p>
           )}
           {!pageMode ? <p className="results__verified">{dict.verified}</p> : null}
-          <h2 id="results-title" className="results__title">
+          <Heading id="results-title" className="results__title">
             {pageMode ? dict.pageTitleBefore : dict.titleBefore}
             <span className="accent">
               {pageMode ? dict.pageTitleAccent : dict.titleAccent}
             </span>
             {pageMode ? dict.pageTitleAfter : dict.titleAfter}
-          </h2>
+          </Heading>
           <p className="results__subtitle">{dict.subtitle}</p>
         </header>
 
@@ -79,20 +83,14 @@ export function ResultsGrid({
                     aria-label={`View ${item.name} certificate, score ${item.score}`}
                     onClick={() => open(item)}
                   >
-                    <picture>
-                      <source
-                        srcSet={`/assets/results/${item.image}.webp`}
-                        type="image/webp"
-                      />
-                      <img
-                        className="results__img"
-                        src={`/assets/results/${item.image}.jpg`}
-                        alt={`Official DET certificate showing overall score ${item.score}`}
-                        width={612}
-                        height={333}
-                        loading="lazy"
-                      />
-                    </picture>
+                    <Image
+                      className="results__img"
+                      src={`/assets/results/${item.image}.webp`}
+                      alt={`Official DET certificate showing overall score ${item.score}`}
+                      width={612}
+                      height={333}
+                      sizes="(min-width: 768px) 588px, 100vw"
+                    />
                     <span className="results__zoom" aria-hidden="true">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
                         <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="2" />

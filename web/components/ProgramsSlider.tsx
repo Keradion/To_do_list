@@ -54,6 +54,7 @@ export function ProgramsSlider({
                   key={slide.exam}
                   className="programs__slide"
                   aria-hidden={i !== current}
+                  inert={i !== current}
                 >
                   <div className={`programs__card programs__card--${slide.statusKind}`}>
                     <div className="programs__logo-wrap">

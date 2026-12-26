@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import type { Dictionary } from '@/content/dictionaries';
 import { siteConfig } from '@/lib/site';
 
@@ -31,7 +32,7 @@ export function Services({ dict }: { dict: Dictionary['services'] }) {
                 aria-hidden={card.kind !== 'prep' ? true : undefined}
               >
                 {card.kind === 'prep' ? (
-                  <img
+                  <Image
                     className="services__det-logo"
                     src="/assets/logos/duolingo.png"
                     alt="Duolingo English Test logo"

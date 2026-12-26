@@ -12,6 +12,8 @@ const links = [
   { href: '/duolingo-vs-toefl', label: 'Duolingo vs TOEFL' },
   { href: '/ielts-in-ethiopia', label: 'IELTS in Ethiopia' },
   { href: '/toefl-in-ethiopia', label: 'TOEFL exam price in Ethiopia' },
+  { href: '/blog/duolingo-english-test-score-chart-cefr', label: 'Duolingo English Test score chart' },
+  { href: '/faq', label: 'Duolingo English Test FAQ' },
   { href: '/blog', label: 'DET guides & blog' },
 ];
 

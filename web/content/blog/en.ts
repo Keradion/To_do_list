@@ -78,16 +78,18 @@ export const blogEn: BlogPost[] = [
       { label: 'DET score chart and CEFR guide', path: '/blog/duolingo-english-test-score-chart-cefr' },
       { label: 'Duolingo English Test materials', path: '/duolingo-test-materials' },
       { label: 'Test center in Addis Ababa', path: '/duolingo-test-center-addis-ababa' },
+      { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
     ],
   },
 
   {
     slug: 'duolingo-english-test-score-chart-cefr',
     title: 'Duolingo English Test Score Chart for Ethiopian Students',
+    metaTitle: 'Duolingo English Test Score Chart: CEFR, IELTS & TOEFL',
     description:
-      'Duolingo English Test score chart for Ethiopian students: current DET 10-160 to CEFR mapping and how to check your university score requirement.',
+      'Duolingo English Test score chart: DET 10–160 to CEFR levels, how DET compares with IELTS and TOEFL, and the scores universities ask for.',
     datePublished: '2026-08-11',
-    readingMinutes: 6,
+    readingMinutes: 8,
     eyebrow: 'Score guide',
     intro:
       'For Ethiopian students applying abroad, Duolingo English Test scores run from 10 to 160 in 5-point increments. This guide shows the current Duolingo CEFR alignment; always confirm the required score for your exact university program.',
@@ -106,9 +108,39 @@ export const blogEn: BlogPost[] = [
         },
       },
       {
+        heading: 'How DET levels compare with IELTS and TOEFL',
+        paragraphs: [
+          'All three tests report against the same CEFR levels, so you can compare them level by level:',
+        ],
+        table: {
+          headers: ['CEFR level', 'Duolingo English Test', 'IELTS band', 'TOEFL iBT (1–6 scale)'],
+          rows: [
+            ['B1 · Intermediate', '60–95', '4.0–5.0', '3'],
+            ['B2 · Upper-Intermediate', '100–125', '5.5–6.5', '4'],
+            ['C1 · Advanced', '130–150', '7.0–8.0', '5'],
+            ['C2 · Proficient', '155–160', '8.5–9.0', '6'],
+          ],
+        },
+        callout:
+          'This is a level-to-level comparison through the CEFR, not an official score conversion. Duolingo publishes its own concordance tables with IELTS and TOEFL, and every university sets its own minimum for each test.',
+      },
+      {
+        heading: 'What DET score do universities ask for?',
+        paragraphs: [
+          'Most universities that accept the DET ask for 105+ for undergraduate programs and 115+ for graduate programs. Competitive programs can ask for 120–130 or more, and some also set a minimum for each subscore.',
+          'See our guides to the requirements at Arizona State University, the University of Arizona and Northeastern University, or check the official admissions page for your exact program.',
+        ],
+      },
+      {
         heading: 'Choose your target score',
         paragraphs: [
           'Universities set their own DET minimums. Use the official admissions page for your exact undergraduate or master’s program, then aim above the minimum to give your application room for error.',
+        ],
+      },
+      {
+        heading: 'What Lingua students score',
+        paragraphs: [
+          'Recent Lingua students have scored 140 (C1, Advanced) and 115 (B2, Upper-Intermediate) on the Duolingo English Test. Every certificate on our results page is an official result.',
         ],
       },
       {
@@ -134,6 +166,12 @@ export const blogEn: BlogPost[] = [
     },
     related: [
       { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
+      { label: 'Arizona State University DET requirements', path: '/blog/arizona-state-university-duolingo-english-test-requirements' },
+      { label: 'University of Arizona DET requirements', path: '/blog/university-of-arizona-duolingo-english-test-requirements' },
+      { label: 'Northeastern University DET requirements', path: '/blog/northeastern-university-duolingo-english-test-requirements' },
+      { label: 'Duolingo English Test preparation', path: '/duolingo-test-preparation' },
+      { label: 'Student results', path: '/results' },
+      { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
       { label: 'DET vs IELTS', path: '/duolingo-vs-ielts' },
       { label: 'DET vs TOEFL', path: '/duolingo-vs-toefl' },
     ],
@@ -142,6 +180,7 @@ export const blogEn: BlogPost[] = [
   {
     slug: 'universities-accept-duolingo-english-test',
     title: 'Universities Accepting Duolingo English Test for Ethiopian Students',
+    metaTitle: 'Universities That Accept the Duolingo English Test (2026)',
     description:
       'Find universities in the USA, Canada, and Europe that accept the Duolingo English Test for undergraduate and master’s applicants from Ethiopia.',
     datePublished: '2026-07-10',
@@ -370,6 +409,7 @@ export const blogEn: BlogPost[] = [
   {
     slug: 'arizona-state-university-duolingo-english-test-requirements',
     title: 'Arizona State University DET Requirements for Ethiopian Students',
+    metaTitle: 'Arizona State University Duolingo Score Requirements',
     description:
       'Arizona State University Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
     datePublished: '2026-08-11',
@@ -419,6 +459,7 @@ export const blogEn: BlogPost[] = [
   {
     slug: 'university-of-arizona-duolingo-english-test-requirements',
     title: 'University of Arizona DET Requirements for Ethiopian Students',
+    metaTitle: 'University of Arizona Duolingo English Test Requirements',
     description:
       'University of Arizona Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
     datePublished: '2026-08-11',
@@ -467,6 +508,7 @@ export const blogEn: BlogPost[] = [
   {
     slug: 'northeastern-university-duolingo-english-test-requirements',
     title: 'Northeastern University DET Requirements for Ethiopian Students',
+    metaTitle: 'Northeastern University Duolingo Score Requirements',
     description:
       'Northeastern University Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
     datePublished: '2026-08-11',

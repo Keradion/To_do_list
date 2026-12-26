@@ -29,7 +29,7 @@
 }
 
 .entry__back:hover {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
 }
 
 .entry {
@@ -62,7 +62,7 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   margin-bottom: 0.5rem;
 }
 
@@ -210,13 +210,13 @@
 }
 
 .entry__step.is-active .entry__step-num {
-  background: var(--color-teal);
+  background: var(--color-teal-strong);
   color: var(--color-white);
 }
 
 .entry__step.is-complete .entry__step-num {
   background: rgba(20, 184, 166, 0.15);
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   font-size: 0;
 }
 
@@ -442,14 +442,14 @@
   font-family: var(--font-family);
   font-size: 0.75rem;
   font-weight: 500;
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
   cursor: pointer;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .entry__edit:hover {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
 }
 
 .entry__telegram {
@@ -530,7 +530,7 @@
   justify-content: center;
   border-radius: 50%;
   background: rgba(20, 184, 166, 0.12);
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
 }
 
 .entry__done-title {

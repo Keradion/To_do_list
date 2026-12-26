@@ -57,7 +57,7 @@ a {
 }
 
 .btn--teal {
-  background: var(--color-teal);
+  background: var(--color-teal-strong);
   color: var(--color-white);
   box-shadow: var(--shadow-teal);
 }
@@ -87,7 +87,7 @@ a {
 }
 
 .btn--ghost:hover {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
   transform: none;
 }
 
@@ -150,7 +150,7 @@ a {
 }
 
 .footer__nap-line a {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   text-decoration: none;
 }
 
@@ -172,14 +172,14 @@ a {
 .footer__partner a {
   display: inline-block;
   margin-top: 0.2rem;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   font-weight: 600;
   text-decoration: none;
   transition: color 0.15s ease;
 }
 
 .footer__partner a:hover {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
 }
 
 @media (min-width: 768px) {

@@ -47,8 +47,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
   const map: Record<LandingSlug, () => LandingContent> = {
     'duolingo-english-test-ethiopia': () => ({
       eyebrow: 'Duolingo English Test · Ethiopia · 2026',
-      title: 'Duolingo English Test in Ethiopia (2026) — prep, purchase & exam room',
-      metaTitle: 'Duolingo English Test Ethiopia 2026 — Prep & Exam Room | Lingua',
+      title: 'How to take the Duolingo English Test in Ethiopia (2026)',
+      metaTitle: 'How to Take the Duolingo English Test in Ethiopia (2026)',
       metaDescription: `Take the Duolingo English Test in Ethiopia for ${testOnlyLabel}: 24-hour results, 1:1 prep since 2022 and a Bole test center. Pay after result if eligible.`,
       keywords: [
         'duolingo english test in ethiopia',
@@ -72,6 +72,17 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           heading: 'Duolingo English Test in Ethiopia',
           paragraphs: [
             'The Duolingo English Test (DET) is a one-hour, computer-adaptive online exam accepted by thousands of universities. Confirm your universities accept the DET before you book.',
+          ],
+        },
+        {
+          heading: 'Step by step: taking the Duolingo English Test in Ethiopia',
+          list: [
+            'Check that every university on your list accepts the Duolingo English Test, and note the score each one asks for.',
+            `Buy the test: Duolingo only accepts dollar payments, so Lingua buys the official $70 test for you — ${testOnlyLabel}.`,
+            'Prepare: practise every question type, or book 1:1 Duolingo English Test prep with Lingua.',
+            `Take the test at home, or at our Bole test center with a prepared room, laptop and backup power (${packageLabel} in total).`,
+            'Bring your passport or national ID — the name must match your Duolingo account.',
+            'Get your official result within 24 hours when you book through Lingua, then send it to your universities from your Duolingo account.',
           ],
         },
         {
@@ -119,6 +130,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'Duolingo test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
           { label: 'DET preparation', path: '/duolingo-test-preparation' },
           { label: 'DET materials', path: '/duolingo-test-materials' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
+          { label: 'Duolingo English Test FAQ', path: '/faq' },
         ],
       },
     }),
@@ -235,6 +248,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'Duolingo English Test in Ethiopia', path: '/duolingo-english-test-ethiopia' },
           { label: 'Duolingo test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
           { label: 'DET prep', path: '/duolingo-test-preparation' },
+          { label: 'Duolingo English Test FAQ', path: '/faq' },
+          { label: 'Student results', path: '/results' },
         ],
       },
     }),
@@ -346,6 +361,9 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'DET overview', path: '/duolingo-english-test-ethiopia' },
           { label: 'Duolingo test center', path: '/duolingo-test-center-addis-ababa' },
           { label: 'Duolingo vs IELTS vs TOEFL cost', path: '/duolingo-vs-ielts-vs-toefl-ethiopia' },
+          { label: 'TOEFL exam price in Ethiopia', path: '/toefl-in-ethiopia' },
+          { label: 'Duolingo English Test preparation', path: '/duolingo-test-preparation' },
+          { label: 'Duolingo English Test FAQ', path: '/faq' },
         ],
       },
       schema: [packageOfferSchema(), aggregateRatingSchema()],
@@ -354,6 +372,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-test-preparation': () => ({
       eyebrow: 'Prep program · Since 2022 · 2026',
       title: 'Duolingo English Test preparation in Addis Ababa (2026)',
+      metaTitle: 'Duolingo English Test Preparation in Addis Ababa | Lingua',
       lede:
         'Lingua’s Duolingo English Test preparation is 1:1 coaching for the adaptive DET format — drills, score targets, and flexible scheduling so you walk in ready.',
       primaryCta: { label: 'Start prep consult', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
@@ -376,6 +395,28 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           ],
         },
         {
+          heading: 'The Duolingo English Test question types we train',
+          paragraphs: [
+            'The DET is adaptive: questions get harder or easier based on your answers, so practising each question type matters more than memorising answers. We work through every type you will see, starting with your weakest:',
+          ],
+          list: [
+            'Reading: Read and Complete, Read and Select, Interactive Reading',
+            'Listening: Listen and Type, Interactive Listening',
+            'Speaking: Read Aloud, Speak About the Photo, Read Then Speak, Listen Then Speak, and the Speaking Sample',
+            'Writing: Write About the Photo, Read Then Write, Interactive Writing, and the Writing Sample',
+          ],
+        },
+        {
+          heading: 'How a Lingua prep plan works',
+          list: [
+            'Free consultation: we look at your target universities and the score they require.',
+            'Baseline practice test to see where you start and which skills cost you the most points.',
+            '1:1 sessions focused on your weakest question types, scheduled around your classes or work.',
+            'Timed mock tests until your practice scores reach your target.',
+            `Book the real test with us when you are ready: ${testOnlyLabel} for the test, or ${packageLabel} at our Bole test center — results in 24 hours.`,
+          ],
+        },
+        {
           heading: 'Who it is for',
           paragraphs: [
             'Students aiming for undergraduate or graduate admission abroad who need a DET score on a deadline. Also for applicants who already tried once and need a focused retake plan.',
@@ -385,6 +426,13 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           heading: 'How long prep takes',
           paragraphs: [
             'Many students improve meaningfully in 3–6 weeks with consistent practice. Exact length depends on your baseline and target (for example 105 vs 125). We set the plan in the first consultation.',
+            'Not sure what score you need? Our Duolingo English Test score chart shows what each score means and how it compares with IELTS and TOEFL levels.',
+          ],
+        },
+        {
+          heading: 'Real scores from Lingua students',
+          paragraphs: [
+            'Lingua students have reached scores up to 140 (CEFR C1, Advanced). Every certificate on our results page is an official Duolingo English Test result from a student who prepared with us.',
           ],
         },
       ],
@@ -396,8 +444,16 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
             a: 'DET is our flagship program since 2022. TOEFL iBT and IELTS preparation are launching soon.',
           },
           {
+            q: 'How many points can I improve?',
+            a: 'It depends on your starting level and how much you practise. Students who prepare properly between attempts often gain 10–20 points; we set a realistic target in your first consultation.',
+          },
+          {
             q: 'Do I have to buy the test through Lingua?',
-            a: 'No, but purchase + room support is available if you want end-to-end logistics.',
+            a: `No, but you can: we buy the official $70 test in dollars for you for ${testOnlyLabel}, or ${packageLabel} with our Bole test center.`,
+          },
+          {
+            q: 'Can you help if I already took the test and scored too low?',
+            a: 'Yes. Bring your score report and we will build a retake plan around the question types that cost you the most points.',
           },
         ],
       },
@@ -411,8 +467,10 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Related guides',
         items: [
           { label: 'DET materials', path: '/duolingo-test-materials' },
-          { label: 'Score chart blog', path: '/blog/duolingo-english-test-score-chart-cefr' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
           { label: 'How to prepare blog', path: '/blog/how-to-prepare-duolingo-english-test-ethiopia' },
+          { label: 'Student results', path: '/results' },
+          { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
         ],
       },
       schema: [
@@ -429,6 +487,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-test-materials': () => ({
       eyebrow: 'Study guide',
       title: 'Duolingo English Test materials & practice (Ethiopia)',
+      metaTitle: 'Duolingo English Test Practice & Materials | Lingua',
       lede:
         'Use the right Duolingo English Test materials: official practice, question-type drills, and a simple study plan. Lingua students in Ethiopia combine free official tools with coached practice for higher first-attempt scores.',
       primaryCta: { label: 'Get a study plan', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
@@ -657,6 +716,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'DET price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
           { label: 'IELTS in Ethiopia', path: '/ielts-in-ethiopia' },
           { label: 'DET prep', path: '/duolingo-test-preparation' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
+          { label: 'Duolingo English Test FAQ', path: '/faq' },
         ],
       },
     }),
@@ -664,6 +725,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-vs-ielts': () => ({
       eyebrow: 'Comparison',
       title: 'Duolingo vs IELTS — which should Ethiopian students take?',
+      metaTitle: 'Duolingo vs IELTS: Price, Format & Which to Take | Lingua',
       lede:
         'Duolingo vs IELTS is one of the most common questions for applicants in Ethiopia. Use this comparison to pick based on university acceptance, cost, speed, and format — not marketing hype.',
       primaryCta: { label: 'Get a recommendation', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
@@ -729,6 +791,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     'duolingo-vs-toefl': () => ({
       eyebrow: 'Comparison',
       title: 'Duolingo vs TOEFL — pick the right test for your applications',
+      metaTitle: 'Duolingo vs TOEFL: Price, Results & Which to Take | Lingua',
       lede:
         'Duolingo vs TOEFL comes down to acceptance lists and timelines. Ethiopian students targeting US schools should verify each department — then choose the faster, cheaper option when DET is allowed.',
       primaryCta: { label: 'Get a recommendation', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
@@ -782,6 +845,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'DET vs IELTS', path: '/duolingo-vs-ielts' },
           { label: 'DET preparation', path: '/duolingo-test-preparation' },
           { label: 'DET price', path: '/duolingo-english-test-price-ethiopia' },
+          { label: 'TOEFL exam price in Ethiopia', path: '/toefl-in-ethiopia' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
         ],
       },
     }),
@@ -885,6 +950,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           { label: 'Duolingo test center Addis Ababa', path: '/duolingo-test-center-addis-ababa' },
           { label: 'IELTS in Ethiopia', path: '/ielts-in-ethiopia' },
           { label: 'TOEFL in Ethiopia', path: '/toefl-in-ethiopia' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
         ],
       },
     }),

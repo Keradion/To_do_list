@@ -23,7 +23,6 @@ const org = () => ({
     ...(partnerNetwork.profileUrl ? { url: partnerNetwork.profileUrl } : {}),
   },
   ...(siteConfig.business.phone ? { telephone: siteConfig.business.phone } : {}),
-  email: siteConfig.business.email,
   sameAs: [
     siteConfig.telegramChannel,
     siteConfig.telegram,
@@ -57,7 +56,6 @@ export function localBusinessSchema() {
     image: `${siteConfig.url}/assets/logos/lingua-horizontal.svg`,
     url: siteConfig.url,
     ...(siteConfig.business.phone ? { telephone: siteConfig.business.phone } : {}),
-    email: siteConfig.business.email,
     priceRange: siteConfig.business.priceRange,
     address: {
       '@type': 'PostalAddress',

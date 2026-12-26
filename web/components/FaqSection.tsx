@@ -82,11 +82,8 @@ export function FaqSection({
             >
               {dict.telegram}
             </a>
-            <a
-              href={`mailto:${siteConfig.business.email}?subject=${encodeURIComponent('Lingua consultation')}`}
-              className="btn btn--outline"
-            >
-              {dict.emailCta || dict.book}
+            <a href={`tel:${siteConfig.business.phoneHref}`} className="btn btn--outline">
+              {dict.callCta}
             </a>
           </div>
         </aside>

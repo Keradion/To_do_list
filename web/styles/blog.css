@@ -13,7 +13,7 @@
 }
 
 .blog__eyebrow {
-  color: var(--color-teal, #0b7a75);
+  color: var(--color-teal-strong);
   font-weight: 600;
   font-size: 14px;
   letter-spacing: 0.08em;
@@ -65,7 +65,7 @@
 }
 
 .blog__body a {
-  color: var(--color-teal, #0b7a75);
+  color: var(--color-teal-strong);
   text-decoration: underline;
   text-underline-offset: 3px;
 }

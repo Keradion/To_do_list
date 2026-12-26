@@ -12,7 +12,7 @@ import { siteConfig } from '@/lib/site';
 
 function Stars({ rating, label }: { rating: number; label: string }) {
   return (
-    <p className="testimonials__stars" aria-label={label.replace('{n}', String(rating))}>
+    <p className="testimonials__stars" role="img" aria-label={label.replace('{n}', String(rating))}>
       {Array.from({ length: 5 }, (_, i) => (
         <span key={i} className={i < rating ? 'is-on' : ''} aria-hidden="true">
           ★
@@ -41,6 +41,9 @@ export function TestimonialsGrid({
   const showViewAll = showMore && remaining > 0;
   const viewAllLabel = formatViewAllLabel(dict.viewMore, totalCount);
 
+  /** On the standalone page this heading is the page h1. */
+  const Heading = pageMode ? 'h1' : 'h2';
+
   return (
     <section
       id={pageMode ? undefined : 'testimonials'}
@@ -66,13 +69,13 @@ export function TestimonialsGrid({
             <span aria-hidden="true"> · </span>
             {dict.verified}
           </p>
-          <h2 id="testimonials-title" className="testimonials__title">
+          <Heading id="testimonials-title" className="testimonials__title">
             {pageMode ? dict.pageTitleBefore : dict.titleBefore}
             <span className="accent">
               {pageMode ? dict.pageTitleAccent : dict.titleAccent}
             </span>
             {pageMode ? dict.pageTitleAfter : dict.titleAfter}
-          </h2>
+          </Heading>
           <p className="testimonials__subtitle">{dict.subtitle}</p>
         </header>
 

@@ -1,7 +1,7 @@
 /* Aeonik — Lingua official typeface (Latin) */
 @font-face {
   font-family: 'Aeonik';
-  src: url('/assets/fonts/Aeonik-Regular.ttf') format('truetype');
+  src: url('/assets/fonts/Aeonik-Regular.woff2') format('woff2'), url('/assets/fonts/Aeonik-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: 'Aeonik';
-  src: url('/assets/fonts/Aeonik-Medium.ttf') format('truetype');
+  src: url('/assets/fonts/Aeonik-Medium.woff2') format('woff2'), url('/assets/fonts/Aeonik-Medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -17,7 +17,7 @@
 
 @font-face {
   font-family: 'Aeonik';
-  src: url('/assets/fonts/Aeonik-Bold.ttf') format('truetype');
+  src: url('/assets/fonts/Aeonik-Bold.woff2') format('woff2'), url('/assets/fonts/Aeonik-Bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: 'Aeonik';
-  src: url('/assets/fonts/Aeonik-Black.ttf') format('truetype');
+  src: url('/assets/fonts/Aeonik-Black.woff2') format('woff2'), url('/assets/fonts/Aeonik-Black.ttf') format('truetype');
   font-weight: 900;
   font-style: normal;
   font-display: swap;

@@ -74,14 +74,14 @@
   padding-right: 2.5rem;
   font-size: 0.72rem;
   font-weight: 600;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
 }
 
 .peer-card__eyebrow-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--color-teal);
+  background: var(--color-teal-strong);
   box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
   flex-shrink: 0;
 }
@@ -127,7 +127,7 @@
 }
 
 .peer-card__steps li:nth-child(-n+3) {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   background: rgba(20, 184, 166, 0.1);
   border-color: rgba(20, 184, 166, 0.22);
 }

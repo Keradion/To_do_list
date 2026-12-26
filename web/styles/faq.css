@@ -32,7 +32,7 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   margin-bottom: 0.65rem;
 }
 
@@ -109,7 +109,7 @@
 
 .faq__item[open] .faq__chevron {
   transform: rotate(180deg);
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
 }
 
 .faq__answer {
@@ -124,14 +124,14 @@
 }
 
 .faq__answer a {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .faq__answer a:hover {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
 }
 
 .faq__more {

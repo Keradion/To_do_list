@@ -62,12 +62,12 @@
 }
 
 .nav__links a:hover {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
   background: rgba(252, 122, 34, 0.06);
 }
 
 .nav__links a[aria-current="page"] {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   background: rgba(20, 184, 166, 0.08);
 }
 
@@ -138,7 +138,7 @@
 }
 
 .floating-contact__link--phone {
-  background: var(--color-teal);
+  background: var(--color-teal-strong);
 }
 
 .floating-contact__link--telegram {
@@ -242,7 +242,7 @@ html[lang="am"] .peer-card__title {
 }
 
 .nav__mobile a[aria-current="page"]:not(.lang-switch__link):not(.btn) {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
 }
 
 .nav__mobile .btn {
@@ -450,14 +450,14 @@ html[lang="am"] .peer-card__title {
 }
 
 .hero__link {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
   font-weight: 500;
   text-decoration: none;
   transition: color 0.15s ease;
 }
 
 .hero__link:hover {
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
 }
 
 .hero__stat strong {
@@ -553,7 +553,7 @@ html[lang="am"] .peer-card__title {
   position: static;
   display: inline-flex;
   margin-top: 0.85rem;
-  background: var(--color-orange);
+  background: var(--color-orange-strong);
   color: var(--color-white);
   padding: 0.7rem 1.1rem;
   border-radius: 10px;

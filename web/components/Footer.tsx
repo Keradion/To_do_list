@@ -36,8 +36,6 @@ export function Footer({
                 <span aria-hidden="true"> · </span>
               </>
             ) : null}
-            <a href={`mailto:${b.email}`}>{b.email}</a>
-            <span aria-hidden="true"> · </span>
             <a href={siteConfig.telegram} target="_blank" rel="noopener noreferrer">
               {siteConfig.telegramHandle}
             </a>

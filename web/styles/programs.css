@@ -22,7 +22,7 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   margin-bottom: 0.75rem;
 }
 
@@ -125,13 +125,13 @@
 
 .programs__status--active {
   background: rgba(20, 184, 166, 0.12);
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   border: 1px solid rgba(20, 184, 166, 0.25);
 }
 
 .programs__status--soon {
   background: rgba(252, 122, 34, 0.1);
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
   border: 1px solid rgba(252, 122, 34, 0.25);
 }
 
@@ -210,7 +210,7 @@
 
 .programs__arrow:hover {
   border-color: var(--color-orange);
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
 }
 
 .programs__arrow:focus-visible {

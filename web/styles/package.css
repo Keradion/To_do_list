@@ -30,7 +30,7 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   margin-bottom: 0.65rem;
 }
 
@@ -81,7 +81,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.07em;
-  color: var(--color-teal-dark);
+  color: var(--color-teal-strong);
 }
 
 .package__option-name {
@@ -119,7 +119,7 @@
 .package__currency {
   font-size: clamp(1rem, 3vw, 1.2rem);
   font-weight: 700;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   letter-spacing: 0.04em;
 }
 
@@ -145,7 +145,7 @@
 .package__includes li::before {
   content: "✓";
   flex: 0 0 auto;
-  color: var(--color-teal);
+  color: var(--color-teal-strong);
   font-weight: 900;
 }
 
@@ -185,13 +185,13 @@
 .package__more {
   font-size: 0.92rem;
   font-weight: 600;
-  color: var(--color-teal-dark);
+  color: var(--color-teal-strong);
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
 .package__more:hover {
-  color: var(--color-orange);
+  color: var(--color-orange-strong);
 }
 
 @keyframes package-rise {
