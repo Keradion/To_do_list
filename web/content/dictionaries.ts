@@ -9,9 +9,9 @@ const en = {
   meta: {
     homeTitle: `Duolingo English Test in Ethiopia: ${testOnlyLabel}, 24h Results`,
     homeDescription: `Official Duolingo partner in Addis Ababa: the test for ${testOnlyLabel}, results in 24 hours, and our Bole test center with backup power. Pay after result.`,
-    resultsTitle: 'Student DET Results 2026 | Lingua Addis Ababa',
+    resultsTitle: 'Duolingo English Test Results: Real Scores from Ethiopia',
     resultsDescription:
-      'Official Duolingo English Test certificates from Lingua students in Addis Ababa, Ethiopia — scores and results from 2026 prep.',
+      'Official Duolingo English Test certificates from Lingua students in Addis Ababa: scores up to 140, what they mean for admission, and how to get yours.',
     testimonialsTitle: 'Student Reviews — DET Testimonials | Lingua Ethiopia',
     testimonialsDescription:
       '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',

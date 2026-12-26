@@ -29,15 +29,24 @@ export function BlogPostView({
           urlPath: path,
           locale,
           datePublished: post.datePublished,
+          dateModified: post.dateModified,
         })}
       />
       <Breadcrumbs items={crumbs} />
-      <article className="blog">
-        <div className="blog__inner">
+      <main className="blog">
+        <article className="blog__inner">
           <p className="blog__eyebrow">{post.eyebrow}</p>
           <h1 className="blog__title">{post.title}</h1>
           <p className="blog__meta">
             <time dateTime={post.datePublished}>{post.datePublished}</time>
+            {post.dateModified ? (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>
+                  Updated <time dateTime={post.dateModified}>{post.dateModified}</time>
+                </span>
+              </>
+            ) : null}
             <span aria-hidden="true">·</span>
             <span>{post.readingMinutes} min read</span>
           </p>
@@ -151,8 +160,8 @@ export function BlogPostView({
               </ul>
             </section>
           ) : null}
-        </div>
-      </article>
+        </article>
+      </main>
     </>
   );
 }

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { siteConfig } from '@/lib/site';
-import { getBlogSlugs } from '@/content/blog/registry';
+import { getBlogPosts } from '@/content/blog/registry';
+import { defaultLocale } from '@/lib/i18n';
 import { landingSlugs } from '@/content/landings';
 
 /** Core public pages. The English site is the sole indexable version. */
@@ -39,11 +40,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  for (const slug of getBlogSlugs()) {
-    const path = `/blog/${slug}`;
+  for (const post of getBlogPosts(defaultLocale)) {
+    const path = `/blog/${post.slug}`;
     entries.push({
       url: enUrl(path),
-      lastModified: now,
+      lastModified: new Date(post.dateModified ?? post.datePublished),
       changeFrequency: 'monthly',
       priority: 0.6,
       alternates: {

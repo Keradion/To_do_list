@@ -11,15 +11,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  icons: {
-    icon: [
-      { url: '/favicon.ico', sizes: 'any' },
-      { url: '/assets/logos/favicon-48.png', type: 'image/png', sizes: '48x48' },
-      { url: '/assets/logos/favicon-192.png', type: 'image/png', sizes: '192x192' },
-      { url: '/assets/logos/favicon.svg', type: 'image/svg+xml' },
-    ],
-    apple: [{ url: '/assets/logos/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
-  },
+  // Icons come from app/favicon.ico, app/icon.svg and app/apple-icon.png (Lingua mark).
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',

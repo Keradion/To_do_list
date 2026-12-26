@@ -35,5 +35,6 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!_next/static|_next/image|favicon.ico|assets|.*\\..*).*)'],
+  // opengraph-image is served from the app root (no locale), so it must skip the rewrite.
+  matcher: ['/((?!_next/static|_next/image|favicon.ico|opengraph-image|assets|.*\\..*).*)'],
 };

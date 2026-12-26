@@ -88,80 +88,9 @@ export function LandingPage({
             </a>
           </div>
 
-          {content.sections.map((section, idx) => (
-            <section className="landing__section" key={idx}>
-              <h2 className="landing__section-title">{section.heading}</h2>
-              {section.paragraphs?.map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-              {section.list ? (
-                <ul className="landing__list">
-                  {section.list.map((li) => (
-                    <li key={li}>{li}</li>
-                  ))}
-                </ul>
-              ) : null}
-              {section.table ? (
-                <div className="table-scroll">
-                  <table className="landing__table">
-                    <thead>
-                      <tr>
-                        {section.table.headers.map((h) => (
-                          <th key={h}>{h}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {section.table.rows.map((row, i) => (
-                        <tr key={i}>
-                          {row.map((cell, j) => (
-                            <td key={j}>{cell}</td>
-                          ))}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              ) : null}
-              {section.callout ? (
-                <p className="landing__callout">{section.callout}</p>
-              ) : null}
-            </section>
-          ))}
+          <LandingSections sections={content.sections} />
 
-          {content.faq ? (
-            <section className="landing__faq">
-              <h2 className="landing__faq-title">{content.faq.title}</h2>
-              <div className="faq__list">
-                {content.faq.items.map((item) => (
-                  <details className="faq__item" key={item.q}>
-                    <summary className="faq__question">
-                      <span>{item.q}</span>
-                      <svg
-                        className="faq__chevron"
-                        width="20"
-                        height="20"
-                        viewBox="0 0 20 20"
-                        fill="none"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M5 7.5L10 12.5L15 7.5"
-                          stroke="currentColor"
-                          strokeWidth="1.75"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                        />
-                      </svg>
-                    </summary>
-                    <div className="faq__answer">
-                      <p>{item.a}</p>
-                    </div>
-                  </details>
-                ))}
-              </div>
-            </section>
-          ) : null}
+          {content.faq ? <LandingFaqList faq={content.faq} /> : null}
 
           {content.ctaCard ? (
             <aside className="landing__cta-card">
@@ -176,19 +105,115 @@ export function LandingPage({
           ) : null}
 
           {content.related && content.related.items.length > 0 ? (
-            <section className="landing__related">
-              <h2>{content.related.title}</h2>
-              <ul className="landing__related-list">
-                {content.related.items.map((r) => (
-                  <li key={r.path}>
-                    <Link href={localePath(locale, r.path)}>{r.label}</Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
+            <LandingRelatedList locale={locale} related={content.related} />
           ) : null}
         </div>
       </main>
     </>
+  );
+}
+
+/** Content sections in the landing layout; also used below the results grid. */
+export function LandingSections({ sections }: { sections: LandingSection[] }) {
+  return (
+    <>
+      {sections.map((section, idx) => (
+        <section className="landing__section" key={idx}>
+          <h2 className="landing__section-title">{section.heading}</h2>
+          {section.paragraphs?.map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+          {section.list ? (
+            <ul className="landing__list">
+              {section.list.map((li) => (
+                <li key={li}>{li}</li>
+              ))}
+            </ul>
+          ) : null}
+          {section.table ? (
+            <div className="table-scroll">
+              <table className="landing__table">
+                <thead>
+                  <tr>
+                    {section.table.headers.map((h) => (
+                      <th key={h}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {section.table.rows.map((row, i) => (
+                    <tr key={i}>
+                      {row.map((cell, j) => (
+                        <td key={j}>{cell}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : null}
+          {section.callout ? (
+            <p className="landing__callout">{section.callout}</p>
+          ) : null}
+        </section>
+      ))}
+    </>
+  );
+}
+
+export function LandingFaqList({ faq }: { faq: { title: string; items: LandingFaq[] } }) {
+  return (
+    <section className="landing__faq">
+      <h2 className="landing__faq-title">{faq.title}</h2>
+      <div className="faq__list">
+        {faq.items.map((item) => (
+          <details className="faq__item" key={item.q}>
+            <summary className="faq__question">
+              <span>{item.q}</span>
+              <svg
+                className="faq__chevron"
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 7.5L10 12.5L15 7.5"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </summary>
+            <div className="faq__answer">
+              <p>{item.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function LandingRelatedList({
+  locale,
+  related,
+}: {
+  locale: Locale;
+  related: { title: string; items: LandingRelated[] };
+}) {
+  return (
+    <section className="landing__related">
+      <h2>{related.title}</h2>
+      <ul className="landing__related-list">
+        {related.items.map((r) => (
+          <li key={r.path}>
+            <Link href={localePath(locale, r.path)}>{r.label}</Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

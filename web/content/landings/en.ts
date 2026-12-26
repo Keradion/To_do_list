@@ -485,9 +485,19 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     }),
 
     'duolingo-test-materials': () => ({
-      eyebrow: 'Study guide',
+      eyebrow: 'Study guide · Duolingo English Test',
       title: 'Duolingo English Test materials & practice (Ethiopia)',
       metaTitle: 'Duolingo English Test Practice & Materials | Lingua',
+      metaDescription:
+        'Free official Duolingo English Test practice, materials for every question type, a weekly study plan and what to avoid, from a Duolingo partner in Addis Ababa.',
+      keywords: [
+        'duolingo english test materials',
+        'duolingo english test practice',
+        'duolingo english test practice test',
+        'duolingo english test preparation materials',
+        'duolingo english test sample questions',
+        'det practice test',
+      ],
       lede:
         'Use the right Duolingo English Test materials: official practice, question-type drills, and a simple study plan. Lingua students in Ethiopia combine free official tools with coached practice for higher first-attempt scores.',
       primaryCta: { label: 'Get a study plan', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
@@ -502,13 +512,31 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           ],
         },
         {
-          heading: 'Core practice areas',
+          heading: 'Free official Duolingo English Test materials',
           list: [
-            'Literacy — reading passages, fill-ins, vocabulary selection.',
-            'Comprehension — listening accuracy and interactive conversations.',
-            'Conversation — spoken responses with clear pronunciation and structure.',
-            'Production — timed writing with enough words and relevant ideas.',
+            'The free practice test on englishtest.duolingo.com — it uses the real question types and gives you an estimated score range.',
+            'The Official Guide for test takers — a free guide from Duolingo that explains every question type, the test rules and how scoring works.',
+            'Repeat the free practice test every week or two to track your progress.',
+            'Your score report after a real attempt — the subscores show which skill to work on next.',
           ],
+          callout:
+            'The Duolingo language-learning app is not Duolingo English Test practice. It builds general English, but it does not train the timed question types you will see on test day.',
+        },
+        {
+          heading: 'Practice materials for each question type',
+          table: {
+            headers: ['Question type', 'Skill it tests', 'How to practise'],
+            rows: [
+              ['Read and Complete', 'Vocabulary and spelling', 'Read short English articles and fill in the missing letters of words'],
+              ['Read and Select', 'Recognising real English words', 'Review academic word lists and common spelling patterns'],
+              ['Listen and Type', 'Listening and spelling', 'Write out short sentences from English audio, then check them'],
+              ['Read Aloud', 'Pronunciation', 'Record yourself reading sentences and compare with a native speaker'],
+              ['Write About the Photo', 'Writing', 'Describe everyday photos in full sentences against a 1-minute timer'],
+              ['Speak About the Photo, Read Then Speak, Listen Then Speak', 'Speaking', 'Answer prompts aloud for at least 30 seconds and record yourself'],
+              ['Read Then Write, Interactive Writing', 'Writing', 'Write 50+ words on a topic in 5 minutes, then edit for grammar'],
+              ['Interactive Reading, Interactive Listening', 'Comprehension', 'Read passages and listen to conversations, then answer questions'],
+            ],
+          },
         },
         {
           heading: 'Sample weekly study plan',
@@ -526,6 +554,21 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           },
         },
         {
+          heading: 'How to use practice test scores',
+          list: [
+            'Take one practice test before you start, and write down your score range.',
+            'Retest every one to two weeks. If your range does not move, change the question types you are drilling.',
+            'Aim about 10 points above your university’s minimum, because your official score can land at the low end of your practice range.',
+            'Book the official test once your practice range sits above your target on two tests in a row.',
+          ],
+        },
+        {
+          heading: 'Everyday English that builds your score',
+          paragraphs: [
+            'Between practice sessions, read and listen to real English for 20–30 minutes a day: news articles, podcasts, lectures and English videos with subtitles. Write down new words with an example sentence, and say your answers out loud. Speaking and writing are where many of our students lose the most points, because they get the least practice.',
+          ],
+        },
+        {
           heading: 'What to avoid',
           paragraphs: [
             'Do not rely only on shared “real test” PDFs. The DET is adaptive; leaked static sets teach the wrong habits. Prefer official practice plus coached feedback on your actual weak types.',
@@ -534,11 +577,27 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         },
       ],
       faq: {
-        title: 'Materials FAQ',
+        title: 'Duolingo English Test materials FAQ',
         items: [
           {
             q: 'Are free DET materials enough?',
             a: 'Free official practice is excellent for familiarity. Students stuck below their target usually need feedback on speaking, writing, and timing.',
+          },
+          {
+            q: 'Is there an official Duolingo English Test guide?',
+            a: 'Yes. Duolingo publishes a free Official Guide for test takers that explains every question type and the test rules. Use it together with the free practice test.',
+          },
+          {
+            q: 'How many practice tests should I take?',
+            a: 'One at the start to find your baseline, then one every one to two weeks to track progress. Spend most of your time drilling weak question types, not repeating full tests.',
+          },
+          {
+            q: 'Can I use the Duolingo app to prepare?',
+            a: 'It helps with general English, but it is not test practice. Use the free official practice test and question-type drills for the Duolingo English Test itself.',
+          },
+          {
+            q: 'Where can I take the test after I practise?',
+            a: whereToTakeAnswer,
           },
         ],
       },
@@ -553,16 +612,29 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           { label: 'DET format explained', path: '/blog/duolingo-english-test-format-explained' },
           { label: 'DET preparation', path: '/duolingo-test-preparation' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
+          { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
+          { label: 'Duolingo test center Addis Ababa', path: '/duolingo-test-center-addis-ababa' },
           { label: 'DET vs IELTS', path: '/duolingo-vs-ielts' },
         ],
       },
     }),
 
     'ielts-in-ethiopia': () => ({
-      eyebrow: 'IELTS · Ethiopia',
+      eyebrow: 'IELTS · Ethiopia · 2026',
       title: 'IELTS in Ethiopia — what students need to know',
+      metaTitle: 'IELTS in Ethiopia 2026: Format, Results & Alternatives',
+      metaDescription: `IELTS in Ethiopia: Academic vs General Training, test format, results and validity — and when the Duolingo English Test (${testOnlyLabel}) is the faster choice.`,
+      keywords: [
+        'ielts in ethiopia',
+        'ielts ethiopia',
+        'ielts addis ababa',
+        'ielts exam in ethiopia',
+        'ielts test ethiopia',
+        'ielts or duolingo',
+      ],
       lede:
-        'Searching for IELTS in Ethiopia? Lingua helps you choose the right test. IELTS prep is launching soon — and if your universities accept the Duolingo English Test, DET is often faster and cheaper.',
+        'Searching for IELTS in Ethiopia? Here is how the test works, how long results take, and when you need it. Lingua’s IELTS prep is launching soon — and if your universities accept the Duolingo English Test, it is usually faster and cheaper.',
       primaryCta: { label: 'Discuss IELTS vs DET', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
       secondaryCta: { label: 'Compare DET vs IELTS', href: '/duolingo-vs-ielts' },
       breadcrumbs: crumbs(locale, 'IELTS in Ethiopia', '/ielts-in-ethiopia'),
@@ -572,6 +644,43 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           paragraphs: [
             'IELTS (Academic) remains widely accepted for UK, Australia, Canada, and many European programs. It tests listening, reading, writing, and speaking, usually over a longer session than the DET, at a higher fee.',
             'In Addis Ababa, students often need IELTS when a target university does not yet accept Duolingo — or when a visa pathway specifically lists IELTS.',
+          ],
+        },
+        {
+          heading: 'IELTS Academic or General Training?',
+          paragraphs: [
+            'IELTS Academic is the version universities ask for. IELTS General Training is mainly for work and migration. Some UK visa routes need a specific version, IELTS for UKVI. Check your university and visa pages before you book, because booking the wrong version means paying again.',
+          ],
+        },
+        {
+          heading: 'IELTS test format',
+          table: {
+            headers: ['Section', 'Time', 'What you do'],
+            rows: [
+              ['Listening', '30 minutes', 'Answer questions on four recordings'],
+              ['Reading', '60 minutes', 'Answer questions on three long passages'],
+              ['Writing', '60 minutes', 'Two tasks: describe a chart or diagram, then write an essay'],
+              ['Speaking', '11–14 minutes', 'A face-to-face interview with an examiner, sometimes on a different day'],
+            ],
+          },
+          callout:
+            'In total IELTS takes about 2 hours 45 minutes, and scores are reported in bands from 0 to 9. The Duolingo English Test takes about 1 hour and is scored from 10 to 160.',
+        },
+        {
+          heading: 'IELTS results and score validity',
+          paragraphs: [
+            'Computer-delivered IELTS results usually arrive within a few days; paper-based results take about 13 days. Most universities accept IELTS scores for two years.',
+            'With Lingua, Duolingo English Test results arrive within 24 hours (the standard is up to 2 days), and the score is also valid for two years.',
+          ],
+        },
+        {
+          heading: 'How to book IELTS in Ethiopia',
+          list: [
+            'Confirm the exact version your university or visa needs: Academic, General Training or IELTS for UKVI.',
+            'Book with an official IELTS test centre in Addis Ababa through the official IELTS website.',
+            'Check the current fee with the test centre before you pay — it is set by the provider, not by Lingua.',
+            'Bring the same passport you used when you booked; the name must match exactly.',
+            'Book early: test dates fill up near university deadlines, and you may need time for a retake.',
           ],
         },
         {
@@ -587,8 +696,8 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           list: [
             'Your universities accept the Duolingo English Test.',
             'You need results within days, not weeks.',
-            'Budget matters — DET is typically $70 vs IELTS often $200+.',
-            'You want prep + exam-room support available now in Addis Ababa.',
+            `Budget matters — the Duolingo English Test is ${testOnlyLabel} through Lingua, while IELTS often costs $200 or more.`,
+            'You want prep and a ready test room available now in Addis Ababa.',
           ],
         },
       ],
@@ -603,6 +712,18 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
             q: 'Should I take IELTS or Duolingo?',
             a: 'Check each university. If DET is accepted and deadlines are tight, DET is often the practical choice.',
           },
+          {
+            q: 'How long does the IELTS test take?',
+            a: 'About 2 hours 45 minutes for Listening, Reading and Writing, plus an 11–14 minute Speaking test that may be on a different day. The Duolingo English Test takes about 1 hour in one sitting.',
+          },
+          {
+            q: 'How long are IELTS and Duolingo English Test scores valid?',
+            a: 'Most universities accept both for two years from the test date. Check each university’s rules, because some ask for a more recent score.',
+          },
+          {
+            q: 'Do universities accept the Duolingo English Test instead of IELTS?',
+            a: 'Thousands of universities do, including many in the USA, Canada and Europe. Visa routes that name IELTS, such as UK visas that need IELTS for UKVI, do not accept it, so check both your university and your visa rules.',
+          },
         ],
       },
       ctaCard: {
@@ -615,7 +736,10 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Related guides',
         items: [
           { label: 'DET vs IELTS', path: '/duolingo-vs-ielts' },
+          { label: 'Duolingo vs IELTS vs TOEFL in Ethiopia', path: '/duolingo-vs-ielts-vs-toefl-ethiopia' },
           { label: 'TOEFL in Ethiopia', path: '/toefl-in-ethiopia' },
+          { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
           { label: 'DET in Ethiopia', path: '/duolingo-english-test-ethiopia' },
         ],
       },
@@ -723,9 +847,18 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
     }),
 
     'duolingo-vs-ielts': () => ({
-      eyebrow: 'Comparison',
+      eyebrow: 'Comparison · 2026',
       title: 'Duolingo vs IELTS — which should Ethiopian students take?',
       metaTitle: 'Duolingo vs IELTS: Price, Format & Which to Take | Lingua',
+      metaDescription: `Duolingo vs IELTS for Ethiopian students: ${testOnlyLabel} vs IELTS fees, 1 hour vs nearly 3, results in 24 hours, acceptance, and which test to take.`,
+      keywords: [
+        'duolingo vs ielts',
+        'duolingo or ielts',
+        'duolingo english test vs ielts',
+        'is duolingo easier than ielts',
+        'duolingo vs ielts ethiopia',
+        'duolingo vs ielts price',
+      ],
       lede:
         'Duolingo vs IELTS is one of the most common questions for applicants in Ethiopia. Use this comparison to pick based on university acceptance, cost, speed, and format — not marketing hype.',
       primaryCta: { label: 'Get a recommendation', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
@@ -733,17 +866,39 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       breadcrumbs: crumbs(locale, 'DET vs IELTS', '/duolingo-vs-ielts'),
       sections: [
         {
-          heading: 'Side-by-side',
+          heading: 'Duolingo vs IELTS side by side',
           table: {
             headers: ['Factor', 'Duolingo English Test', 'IELTS Academic'],
             rows: [
-              ['Typical fee', '$70', 'Often $200+'],
-              ['Length', '~1 hour', '~2 hours 45 min'],
-              ['Results', '24 hours with Lingua (2 days standard)', 'Often several days'],
-              ['Format', 'Adaptive, online', 'Paper or computer; speaking often separate'],
+              ['Typical fee', `$70 — ${testOnlyLabel} through Lingua`, 'Often $200+, set by the test centre'],
+              ['Length', '~1 hour, one sitting', '~2 hours 45 min, Speaking sometimes on another day'],
+              ['Results', '24 hours with Lingua (2 days standard)', 'A few days (computer) to ~13 days (paper)'],
+              ['Format', 'Adaptive, online, at home or at a test center', 'Four sections; Speaking face-to-face with an examiner'],
+              ['Score scale', '10–160', 'Bands 0–9'],
+              ['Valid for', '2 years', '2 years at most universities'],
               ['Best when', 'Universities accept DET; speed/cost matter', 'Required by school or visa pathway'],
             ],
           },
+        },
+        {
+          heading: 'Price in Ethiopia: Duolingo vs IELTS',
+          paragraphs: [
+            `${priceSentence}. You can send your score to as many universities as you like at no extra cost.`,
+            'IELTS fees are set by the official test centre and are usually much higher, often $200 or more, and retaking it means paying again. Confirm the current IELTS fee with the test centre before you budget.',
+          ],
+        },
+        {
+          heading: 'Format: what each test feels like',
+          paragraphs: [
+            'The Duolingo English Test is one hour on a computer. Questions are short and mixed — reading, listening, speaking and writing appear throughout — and they get harder or easier based on your answers. At the end you record a short video answer and a writing sample, which universities receive with your score.',
+            'IELTS is four separate sections: Listening, Reading, Writing and a Speaking interview with a real examiner. The tasks are longer, such as a full essay and long reading passages, so stamina and time management matter more.',
+          ],
+        },
+        {
+          heading: 'How Duolingo and IELTS scores compare',
+          paragraphs: [
+            'Both tests map to the CEFR scale. A Duolingo English Test score of 100–125 is B2 (Upper-Intermediate), about IELTS 5.5–6.5; 130–150 is C1 (Advanced), about IELTS 7.0–8.0. This is a level comparison, not an official conversion, so see our score chart for the full table.',
+          ],
         },
         {
           heading: 'Choose Duolingo if…',
@@ -757,6 +912,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
           heading: 'Choose IELTS if…',
           list: [
             'A must-have university or visa route lists IELTS only.',
+            'Your visa route needs a specific test, such as IELTS for UKVI for some UK visas.',
             'You are more comfortable with the longer, traditional four-skill format.',
           ],
           callout:
@@ -770,6 +926,22 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
             q: 'Is DET easier than IELTS?',
             a: 'Not necessarily — it is different. Adaptive difficulty means hard items appear as you succeed. Prep for the format you will sit.',
           },
+          {
+            q: 'Which is cheaper in Ethiopia, Duolingo or IELTS?',
+            a: `The Duolingo English Test. It costs ${testOnlyLabel} through Lingua (${packageLabel} with our Bole test center), while IELTS often costs $200 or more. Confirm the current IELTS fee with the official test centre.`,
+          },
+          {
+            q: 'Which gives results faster?',
+            a: 'The Duolingo English Test: within 24 hours when you book through Lingua, and up to 2 days as standard. Computer-delivered IELTS usually takes a few days, and paper-based IELTS about 13 days.',
+          },
+          {
+            q: 'Do universities accept Duolingo instead of IELTS?',
+            a: 'Thousands of universities do, including many in the USA, Canada and Europe. Always confirm on your program’s admissions page, and check your visa rules too.',
+          },
+          {
+            q: 'Can I take the Duolingo English Test at home in Ethiopia?',
+            a: whereToTakeAnswer,
+          },
         ],
       },
       ctaCard: {
@@ -782,16 +954,28 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Related guides',
         items: [
           { label: 'DET vs TOEFL', path: '/duolingo-vs-toefl' },
+          { label: 'Duolingo vs IELTS vs TOEFL in Ethiopia', path: '/duolingo-vs-ielts-vs-toefl-ethiopia' },
           { label: 'IELTS in Ethiopia', path: '/ielts-in-ethiopia' },
+          { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
+          { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
           { label: 'Universities accepting DET', path: '/blog/universities-accept-duolingo-english-test' },
         ],
       },
     }),
 
     'duolingo-vs-toefl': () => ({
-      eyebrow: 'Comparison',
+      eyebrow: 'Comparison · 2026',
       title: 'Duolingo vs TOEFL — pick the right test for your applications',
       metaTitle: 'Duolingo vs TOEFL: Price, Results & Which to Take | Lingua',
+      metaDescription: `Duolingo vs TOEFL in Ethiopia: ${testOnlyLabel} vs ${toeflFeeUsd}, 1 hour vs 2, results in 24 hours vs days, and how to choose for US universities.`,
+      keywords: [
+        'duolingo vs toefl',
+        'duolingo or toefl',
+        'duolingo english test vs toefl',
+        'duolingo vs toefl ethiopia',
+        'is duolingo accepted instead of toefl',
+        'duolingo vs toefl price',
+      ],
       lede:
         'Duolingo vs TOEFL comes down to acceptance lists and timelines. Ethiopian students targeting US schools should verify each department — then choose the faster, cheaper option when DET is allowed.',
       primaryCta: { label: 'Get a recommendation', href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.' },
@@ -799,17 +983,50 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
       breadcrumbs: crumbs(locale, 'DET vs TOEFL', '/duolingo-vs-toefl'),
       sections: [
         {
-          heading: 'Side-by-side',
+          heading: 'Duolingo vs TOEFL side by side',
           table: {
             headers: ['Factor', 'Duolingo English Test', 'TOEFL iBT'],
             rows: [
-              ['Typical fee', '$70', `${toeflFeeUsd} in Ethiopia`],
+              ['Exam fee in Ethiopia', `$70 — ${testOnlyLabel} through Lingua`, `${toeflFeeUsd} (${toeflFeeBirrLabel})`],
               ['Length', '~1 hour', '~2 hours'],
               ['Results', '24 hours with Lingua (2 days standard)', 'Often ~4–8 days'],
               ['Format', 'Adaptive integrated skills', 'Reading, listening, speaking, writing sections'],
+              ['Score scale', '10–160', '1–6 bands (0–120 before January 2026)'],
+              ['Valid for', '2 years', '2 years'],
               ['Best when', 'DET accepted; need speed/cost', 'Program requires TOEFL specifically'],
             ],
           },
+        },
+        {
+          heading: 'Price: Duolingo vs TOEFL in Ethiopia',
+          paragraphs: [
+            `The TOEFL iBT exam fee in Ethiopia is ${toeflFeeUsd}, paid to ETS in dollars — ${toeflFeeBirrLabel}. The Duolingo English Test is $70: ${testOnlyLabel} through Lingua, and we pay the dollar fee for you. With our Bole test center it is ${packageLabel} in total.`,
+            'So the Duolingo English Test costs less than half as much as TOEFL, and you can send your score to as many universities as you like at no extra cost.',
+          ],
+        },
+        {
+          heading: 'What changed with TOEFL in 2026',
+          paragraphs: [
+            'TOEFL iBT tests taken from 21 January 2026 are scored on a new 1–6 band scale instead of 0–120, so universities now list both. Arizona State University, for example, asks graduate applicants for TOEFL 4 on the new scale (80 on the old one), or 105 on the Duolingo English Test.',
+          ],
+        },
+        {
+          heading: 'Duolingo vs TOEFL for US universities',
+          paragraphs: [
+            'Most Ethiopian students comparing these tests are applying to the USA. Many US universities accept both, but requirements differ by school and sometimes by level of study. The University of Arizona, for example, accepts the Duolingo English Test for undergraduates, but its Graduate College does not, so graduate applicants there need TOEFL or IELTS.',
+          ],
+          table: {
+            headers: ['University', 'Duolingo English Test', 'TOEFL iBT (from Jan 2026)'],
+            rows: [
+              ['Arizona State University — undergraduate', '95 (most programs)', '3.5 overall, 3.5 per section'],
+              ['Arizona State University — graduate', '105', '4'],
+              ['University of Arizona — undergraduate', '110', '4'],
+              ['University of Arizona — graduate', 'Not accepted', '4.0'],
+              ['Northeastern University — undergraduate', '130–140 (middle 50% admitted)', '5.0–5.5 (middle 50% admitted)'],
+            ],
+          },
+          callout:
+            'Checked on official admissions pages in December 2026. Requirements change and some programs ask for more, so always confirm your exact program.',
         },
         {
           heading: 'Decision rule for Ethiopian applicants',
@@ -829,7 +1046,19 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         items: [
           {
             q: 'Do US universities accept DET?',
-            a: 'Thousands do, including many popular destinations for Ethiopian students — but always confirm the specific program.',
+            a: 'Many do, including Arizona State University, Northeastern University and the University of Arizona (for undergraduates). Requirements differ by program, so always confirm on the admissions page.',
+          },
+          {
+            q: 'Which is cheaper in Ethiopia, Duolingo or TOEFL?',
+            a: `The Duolingo English Test: ${testOnlyLabel} through Lingua, compared with ${toeflFeeUsd} (${toeflFeeBirrLabel}) for TOEFL iBT.`,
+          },
+          {
+            q: 'Is the Duolingo English Test easier than TOEFL?',
+            a: 'It is shorter and its questions are shorter, but it is not easy. It adapts to your level, so harder questions appear as you answer correctly. Many students find the one-hour format less tiring than two hours of TOEFL.',
+          },
+          {
+            q: 'How do I convert my TOEFL requirement to a Duolingo score?',
+            a: 'Don’t convert it yourself. Use the Duolingo score each university publishes, and if a program lists only TOEFL, ask admissions whether it accepts the Duolingo English Test before you book. Our score chart shows how the levels compare.',
           },
         ],
       },
@@ -843,9 +1072,12 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         title: 'Related guides',
         items: [
           { label: 'DET vs IELTS', path: '/duolingo-vs-ielts' },
-          { label: 'DET preparation', path: '/duolingo-test-preparation' },
-          { label: 'DET price', path: '/duolingo-english-test-price-ethiopia' },
+          { label: 'Duolingo vs IELTS vs TOEFL in Ethiopia', path: '/duolingo-vs-ielts-vs-toefl-ethiopia' },
           { label: 'TOEFL exam price in Ethiopia', path: '/toefl-in-ethiopia' },
+          { label: 'DET price', path: '/duolingo-english-test-price-ethiopia' },
+          { label: 'Arizona State University DET requirements', path: '/blog/arizona-state-university-duolingo-english-test-requirements' },
+          { label: 'University of Arizona DET requirements', path: '/blog/university-of-arizona-duolingo-english-test-requirements' },
+          { label: 'Northeastern University DET requirements', path: '/blog/northeastern-university-duolingo-english-test-requirements' },
           { label: 'Duolingo English Test score chart', path: '/blog/duolingo-english-test-score-chart-cefr' },
         ],
       },

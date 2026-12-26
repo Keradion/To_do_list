@@ -1,6 +1,7 @@
 import { ImageResponse } from 'next/og';
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import { detPricing } from '@/lib/site';
 
 export const runtime = 'nodejs';
 export const alt = 'Lingua Proficiency Testing Ethiopia — Duolingo English Test';
@@ -40,6 +41,7 @@ export default function OGImage() {
         {/* Logo mark */}
         <img
           src={logoSrc}
+          alt=""
           width={160}
           height={160}
           style={{ borderRadius: '24px', flexShrink: 0 }}
@@ -70,13 +72,13 @@ export default function OGImage() {
             Duolingo English Test
           </div>
 
-          <div style={{ color: 'rgba(255,255,255,0.65)', fontSize: '30px' }}>
-            Addis Ababa · Since 2022 · 4.9 ★
+          <div style={{ color: 'rgba(255,255,255,0.65)', fontSize: '26px' }}>
+            Official Duolingo partner · Bole, Addis Ababa · 4.9 Google rating
           </div>
 
           {/* Tags */}
           <div style={{ display: 'flex', gap: '16px', marginTop: '8px' }}>
-            {['Prep & Exam Room', '~24 hr Results', 'Free Consultation'].map((tag) => (
+            {[`From ${detPricing.testOnlyLabel}`, '24-hour results', 'Pay after result'].map((tag) => (
               <div
                 key={tag}
                 style={{

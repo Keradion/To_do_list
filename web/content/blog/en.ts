@@ -1,8 +1,10 @@
+import { detPricing } from '@/lib/site';
 import type { BlogPost } from './registry';
 
 export const blogEn: BlogPost[] = [
   {
     slug: 'how-to-prepare-duolingo-english-test-ethiopia',
+    topic: 'prepare',
     title: 'Duolingo English Test Preparation in Ethiopia',
     description:
       'Duolingo English Test preparation in Ethiopia: a four-week study plan, free practice resources, score planning, and Addis Ababa test-day advice.',
@@ -84,11 +86,13 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'duolingo-english-test-score-chart-cefr',
+    topic: 'prepare',
     title: 'Duolingo English Test Score Chart for Ethiopian Students',
     metaTitle: 'Duolingo English Test Score Chart: CEFR, IELTS & TOEFL',
     description:
       'Duolingo English Test score chart: DET 10–160 to CEFR levels, how DET compares with IELTS and TOEFL, and the scores universities ask for.',
     datePublished: '2026-08-11',
+    dateModified: '2026-12-26',
     readingMinutes: 8,
     eyebrow: 'Score guide',
     intro:
@@ -127,7 +131,7 @@ export const blogEn: BlogPost[] = [
       {
         heading: 'What DET score do universities ask for?',
         paragraphs: [
-          'Most universities that accept the DET ask for 105+ for undergraduate programs and 115+ for graduate programs. Competitive programs can ask for 120–130 or more, and some also set a minimum for each subscore.',
+          'Requirements vary widely. Arizona State University asks for 95 for most undergraduate programs and 105 for graduate study, the University of Arizona asks for 110 for undergraduates, and admitted undergraduates at Northeastern University typically score 130–140. Some programs also set a minimum for each subscore.',
           'See our guides to the requirements at Arizona State University, the University of Arizona and Northeastern University, or check the official admissions page for your exact program.',
         ],
       },
@@ -179,12 +183,14 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'universities-accept-duolingo-english-test',
+    topic: 'universities',
     title: 'Universities Accepting Duolingo English Test for Ethiopian Students',
     metaTitle: 'Universities That Accept the Duolingo English Test (2026)',
     description:
       'Find universities in the USA, Canada, and Europe that accept the Duolingo English Test for undergraduate and master’s applicants from Ethiopia.',
     datePublished: '2026-07-10',
-    readingMinutes: 4,
+    dateModified: '2026-12-26',
+    readingMinutes: 5,
     eyebrow: 'Admissions',
     intro:
       'Planning a bachelor’s or master’s degree from Ethiopia? Many universities in the USA, Canada, and Europe accept the Duolingo English Test (DET). Always check your exact degree and intake before booking, because score requirements can differ by program.',
@@ -209,6 +215,37 @@ export const blogEn: BlogPost[] = [
         heading: 'Europe universities accepting the DET',
         paragraphs: [
           'DET acceptance in Europe varies more widely. Check English-taught bachelor’s and master’s programs in the UK, Ireland, the Netherlands, Italy, and other destinations individually before relying on the test.',
+        ],
+      },
+      {
+        heading: 'Example: what three US universities ask for',
+        table: {
+          headers: ['University', 'Undergraduate', 'Graduate'],
+          rows: [
+            ['Arizona State University', '95 for most programs (up to 120 for some majors)', '105 minimum'],
+            ['University of Arizona', '110 minimum', 'Not accepted by the Graduate College'],
+            ['Northeastern University', 'No minimum; admitted students typically score 130–140', 'Varies by college'],
+          ],
+        },
+        callout:
+          'Checked on official admissions pages in December 2026. Requirements differ even within one university, which is why you must check your exact program.',
+      },
+      {
+        heading: 'Undergraduate vs master’s requirements',
+        paragraphs: [
+          'Graduate programs usually ask for a higher Duolingo English Test score than undergraduate programs at the same university: Arizona State University asks for 95 for most bachelor’s programs and 105 for graduate study. Some graduate schools do not accept the test at all, like the University of Arizona’s Graduate College, so always check at the level you are applying for.',
+        ],
+      },
+      {
+        heading: 'If a university on your list does not accept the DET',
+        paragraphs: [
+          'You will need TOEFL or IELTS for that university. Before you book, check whether the other universities on your list accept the Duolingo English Test: if most do, it can still be cheaper to take the Duolingo English Test for them and a second test only where it is required.',
+        ],
+      },
+      {
+        heading: 'Sending your score to universities',
+        paragraphs: [
+          'After the test, you send your result from your Duolingo account to as many universities as you like, at no extra cost. Through Lingua, results arrive within 24 hours, so you can send them quickly when a deadline is close.',
         ],
       },
       {
@@ -242,6 +279,7 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'duolingo-english-test-format-explained',
+    topic: 'prepare',
     title: 'Duolingo English Test Format for Ethiopian Students',
     description:
       'Duolingo English Test format explained for Ethiopian students: question types, timing, adaptive scoring, and test-day requirements.',
@@ -323,6 +361,7 @@ export const blogEn: BlogPost[] = [
 
   {
     slug: 'study-abroad-checklist-ethiopian-students',
+    topic: 'study-abroad',
     title: 'Study Abroad Checklist for Ethiopian Students',
     description:
       'Study abroad checklist for Ethiopian students applying to the USA, Canada, or Europe: university shortlist, English test, applications, visa, and departure.',
@@ -408,20 +447,53 @@ export const blogEn: BlogPost[] = [
   },
   {
     slug: 'arizona-state-university-duolingo-english-test-requirements',
+    topic: 'universities',
     title: 'Arizona State University DET Requirements for Ethiopian Students',
     metaTitle: 'Arizona State University Duolingo Score Requirements',
     description:
-      'Arizona State University Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
+      'Arizona State University Duolingo English Test minimums: 95 for most undergraduate programs, up to 120 for some majors, and 105 for graduate study.',
     datePublished: '2026-08-11',
-    readingMinutes: 4,
+    dateModified: '2026-12-26',
+    readingMinutes: 5,
     eyebrow: 'University guide',
     intro:
-      'Arizona State University accepts the Duolingo English Test for eligible applicants, but the required score and whether DET is accepted can vary by degree, campus, and intake. Use this guide to check the right requirement before you book your test.',
+      'Arizona State University (ASU) accepts the Duolingo English Test for international undergraduate and graduate applicants. The minimum is 95 for most undergraduate programs and 105 for graduate study, but some majors and graduate programs ask for more. Here is what Ethiopian students should check before booking a test.',
     sections: [
       {
-        heading: 'Does Arizona State University accept the DET?',
+        heading: 'ASU Duolingo English Test minimum scores',
+        table: {
+          headers: ['Level', 'Duolingo English Test', 'TOEFL iBT (from 21 Jan 2026)', 'TOEFL iBT (before)', 'IELTS Academic'],
+          rows: [
+            ['Undergraduate (most programs)', '95', '3.5, with 3.5 in each section', '61', '6.0'],
+            ['Graduate (minimum)', '105', '4', '80', '6.5'],
+          ],
+        },
+        callout:
+          'From ASU’s official undergraduate and graduate English proficiency pages, checked in December 2026. Individual programs may set higher requirements.',
+      },
+      {
+        heading: 'Undergraduate programs with higher DET requirements',
         paragraphs: [
-          'Arizona State University lists the Duolingo English Test among the English-proficiency options for eligible applicants. Acceptance is not a guarantee for every program: the admissions page for your exact degree is the source that controls your application.',
+          'Some ASU undergraduate programs ask for more than 95 on the Duolingo English Test:',
+        ],
+        list: [
+          'Bachelor of Science in Nursing: 100.',
+          'Ira A. Fulton Schools of Engineering (higher admission requirement programs): 105.',
+          'Walter Cronkite School of Journalism and Mass Communication (higher admission requirement programs): 120.',
+        ],
+        callout:
+          'ASU notes that individual academic units may have higher English requirements, so check your major’s page as well as the general admissions page.',
+      },
+      {
+        heading: 'Graduate applicants',
+        paragraphs: [
+          'ASU’s graduate minimum is 105 on the Duolingo English Test. ASU also says some graduate programs have higher requirements or do not accept every type of test, so confirm on your program’s own page that the Duolingo English Test is accepted and note the score it asks for.',
+        ],
+      },
+      {
+        heading: 'Score validity and timing',
+        paragraphs: [
+          'ASU accepts English test scores taken no more than two years before the start of your program. Duolingo English Test results through Lingua arrive within 24 hours, so you can test close to a deadline, but leave time for a retake in case your first score falls short.',
         ],
       },
       {
@@ -436,9 +508,9 @@ export const blogEn: BlogPost[] = [
         ],
       },
       {
-        heading: 'Plan your DET score safely',
+        heading: 'What score should you aim for?',
         paragraphs: [
-          'Do not prepare only for the published minimum. Aim above it, especially when your program is competitive or your score report may take time to reach the university. Keep a copy of the requirement and its date because university policies can change between admission cycles.',
+          'Aim 5–10 points above the minimum. For most ASU undergraduate programs that means preparing for 100–105; for graduate study, 110–115. A score of 115, which three Lingua students reached in 2026, meets every ASU requirement above except Cronkite’s 120.',
         ],
         callout:
           'Before paying for a test, verify the current requirement directly with Arizona State University and confirm that it applies to your program.',
@@ -451,27 +523,62 @@ export const blogEn: BlogPost[] = [
       secondary: 'Message on Telegram',
     },
     related: [
+      { label: 'ASU undergraduate English requirements (official)', href: 'https://admission.asu.edu/apply/international/undergrad/english-proficiency' },
+      { label: 'ASU graduate English requirements (official)', href: 'https://admission.asu.edu/apply/international/graduate/english-proficiency' },
+      { label: 'University of Arizona DET requirements', path: '/blog/university-of-arizona-duolingo-english-test-requirements' },
       { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
       { label: 'DET score chart and CEFR guide', path: '/blog/duolingo-english-test-score-chart-cefr' },
       { label: 'How to prepare for the DET', path: '/blog/how-to-prepare-duolingo-english-test-ethiopia' },
+      { label: 'Duolingo English Test price in Ethiopia', path: '/duolingo-english-test-price-ethiopia' },
     ],
   },
   {
     slug: 'university-of-arizona-duolingo-english-test-requirements',
+    topic: 'universities',
     title: 'University of Arizona DET Requirements for Ethiopian Students',
-    metaTitle: 'University of Arizona Duolingo English Test Requirements',
+    metaTitle: 'University of Arizona Duolingo Requirement: 110 (2026)',
     description:
-      'University of Arizona Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
+      'University of Arizona Duolingo English Test minimum: 110 for undergraduates. The Graduate College does not accept DET scores. A guide for Ethiopian students.',
     datePublished: '2026-08-11',
-    readingMinutes: 4,
+    dateModified: '2026-12-26',
+    readingMinutes: 5,
     eyebrow: 'University guide',
     intro:
-      'The University of Arizona accepts the Duolingo English Test for eligible applicants. Because minimum scores and test options can differ by degree and admission type, confirm the policy for your exact program before you register.',
+      'The University of Arizona accepts the Duolingo English Test for international undergraduate applicants, with a minimum score of 110. Its Graduate College does not accept Duolingo English Test scores, so master’s and PhD applicants need TOEFL, IELTS or another accepted test. Here is what Ethiopian students should check before booking.',
     sections: [
       {
         heading: 'Does the University of Arizona accept the DET?',
         paragraphs: [
-          'The University of Arizona includes the Duolingo English Test among English-proficiency options for eligible applicants. Your program may set its own minimum score, deadline, or additional requirement, so use the official program admissions page as the final authority.',
+          'Yes for undergraduates: the University of Arizona lists a Duolingo English Test minimum of 110 for international undergraduate admission. No for graduate study: the Graduate College states that it does not accept Duolingo scores to demonstrate English proficiency.',
+        ],
+      },
+      {
+        heading: 'University of Arizona English test minimums',
+        table: {
+          headers: ['Test', 'Undergraduate', 'Graduate'],
+          rows: [
+            ['Duolingo English Test', '110', 'Not accepted'],
+            ['TOEFL iBT (from 21 January 2026)', '4', '4.0'],
+            ['TOEFL iBT (before 21 January 2026)', '79', '79'],
+            ['IELTS Academic', '6.5', '7, with no section below 6'],
+            ['PTE Academic', '60', '60'],
+          ],
+        },
+        callout:
+          'From the University of Arizona’s official international admissions page and Graduate College international applicant page, checked in December 2026. Departments may require higher scores.',
+      },
+      {
+        heading: 'Undergraduate applicants: plan for 110 or more',
+        paragraphs: [
+          'A score of 110 is B2 (Upper-Intermediate) on the CEFR scale. Aim a little higher: 115 gives you room in case your official score lands below your practice tests. Scores must be dated within two years of the date you submit your application.',
+          'The university also accepts other proof of English, such as qualifying English coursework at an accredited American or IB high school, so check whether you need a test at all.',
+        ],
+      },
+      {
+        heading: 'Graduate applicants: you need a different test',
+        paragraphs: [
+          'Because the Graduate College does not accept the Duolingo English Test, graduate applicants need TOEFL iBT (4.0 on the new scale), IELTS (7 with no section below 6) or PTE Academic (60). Individual departments can ask for more, and they can recommend conditional admission when English is the only missing requirement.',
+          `If other universities on your list accept the Duolingo English Test, compare costs before you decide: TOEFL iBT is ${detPricing.toeflFeeUsd} in Ethiopia, while the Duolingo English Test is ${detPricing.testOnlyLabel} through Lingua.`,
         ],
       },
       {
@@ -500,27 +607,61 @@ export const blogEn: BlogPost[] = [
       secondary: 'Message on Telegram',
     },
     related: [
-      { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
+      { label: 'University of Arizona undergraduate requirements (official)', href: 'https://www.arizona.edu/admissions/undergraduate/international' },
+      { label: 'University of Arizona graduate requirements (official)', href: 'https://grad.arizona.edu/admissions/requirements/international-applicants' },
       { label: 'Arizona State University DET requirements', path: '/blog/arizona-state-university-duolingo-english-test-requirements' },
+      { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
       { label: 'DET score chart and CEFR guide', path: '/blog/duolingo-english-test-score-chart-cefr' },
+      { label: 'TOEFL exam price in Ethiopia', path: '/toefl-in-ethiopia' },
+      { label: 'DET vs TOEFL', path: '/duolingo-vs-toefl' },
     ],
   },
   {
     slug: 'northeastern-university-duolingo-english-test-requirements',
+    topic: 'universities',
     title: 'Northeastern University DET Requirements for Ethiopian Students',
     metaTitle: 'Northeastern University Duolingo Score Requirements',
     description:
-      'Northeastern University Duolingo English Test requirements for Ethiopian students: how to verify DET acceptance, score, and deadline for your program.',
+      'Northeastern University has no minimum Duolingo English Test score: admitted undergraduates typically score 130–140. What Ethiopian students should aim for.',
     datePublished: '2026-08-11',
-    readingMinutes: 4,
+    dateModified: '2026-12-26',
+    readingMinutes: 5,
     eyebrow: 'University guide',
     intro:
-      'Northeastern University accepts the Duolingo English Test for eligible applicants. Test requirements can differ across undergraduate, graduate, and campus-specific programs, so confirm the policy for your intended degree before planning your score.',
+      'Northeastern University accepts the Duolingo English Test, but it does not publish a minimum score for undergraduates. Instead it shares the middle 50% range of admitted students: 130 to 140. Graduate requirements are set by each college. Here is how Ethiopian students should read those numbers.',
     sections: [
       {
         heading: 'Does Northeastern University accept the DET?',
         paragraphs: [
-          'Northeastern University lists the Duolingo English Test as an English-proficiency option for eligible applicants. The relevant requirement is the one published for your specific program, not a general score mentioned on another school or degree page.',
+          'Yes. Northeastern lists the Duolingo English Test among its accepted English tests for international undergraduate applicants, and its graduate admissions accept TOEFL, IELTS, PTE or Duolingo scores for most programs. Results must be no more than two years old.',
+        ],
+      },
+      {
+        heading: 'Northeastern undergraduate score ranges',
+        table: {
+          headers: ['Test', 'Middle 50% of admitted students'],
+          rows: [
+            ['Duolingo English Test', '130–140'],
+            ['IELTS Academic', '7.5–8.0'],
+            ['TOEFL iBT (from 21 January 2026)', '5.0–5.5 (overall and subscores)'],
+            ['TOEFL iBT (on or before 20 January 2026)', '102–110'],
+            ['PTE Academic', '79–86'],
+          ],
+        },
+        callout:
+          'From Northeastern’s official international applicants page, checked in December 2026. These are not cut-off scores: a quarter of admitted students scored higher and a quarter scored lower.',
+      },
+      {
+        heading: 'What a middle 50% range means',
+        paragraphs: [
+          'Northeastern does not have minimum score requirements. A range of 130–140 means half of admitted students scored between 130 and 140, a quarter scored above 140 and a quarter below 130. A score below 130 does not rule you out, but a score inside or above the range makes English one less concern in a competitive application.',
+          'On the CEFR scale, 130–150 is C1 (Advanced). That is a high target, so most students need focused preparation on speaking and writing to reach it.',
+        ],
+      },
+      {
+        heading: 'Graduate programs',
+        paragraphs: [
+          'Northeastern’s graduate admissions say preferred minimum scores and accepted tests vary by college. Find your program’s college admissions page, confirm that the Duolingo English Test is accepted, and note the score it prefers.',
         ],
       },
       {
@@ -528,8 +669,14 @@ export const blogEn: BlogPost[] = [
         list: [
           'Your degree, campus, and admission term.',
           'Whether your program accepts DET for applicants educated outside an English-medium system.',
-          'The published overall score and any required subscores.',
+          'The published score range or preferred minimum, and any required subscores.',
           'The score-report deadline and any rules for combining results.',
+        ],
+      },
+      {
+        heading: 'English proficiency waiver',
+        paragraphs: [
+          'Northeastern can waive the English test for undergraduate applicants who complete four consecutive full-time academic years at schools where English is the main language of instruction. You request it through the Application Status Check.',
         ],
       },
       {
@@ -548,9 +695,12 @@ export const blogEn: BlogPost[] = [
       secondary: 'Message on Telegram',
     },
     related: [
+      { label: 'Northeastern international applicants (official)', href: 'https://admissions.northeastern.edu/application-information/international-applicants/' },
       { label: 'Universities that accept the DET', path: '/blog/universities-accept-duolingo-english-test' },
       { label: 'University of Arizona DET requirements', path: '/blog/university-of-arizona-duolingo-english-test-requirements' },
+      { label: 'DET score chart and CEFR guide', path: '/blog/duolingo-english-test-score-chart-cefr' },
       { label: 'How to prepare for the DET', path: '/blog/how-to-prepare-duolingo-english-test-ethiopia' },
+      { label: 'Duolingo English Test preparation', path: '/duolingo-test-preparation' },
     ],
   },
 ];

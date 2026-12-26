@@ -1,13 +1,19 @@
 import type { Locale } from '@/lib/i18n';
 import { blogEn } from './en';
 
+/** Groups posts on the blog index. */
+export type BlogTopic = 'prepare' | 'universities' | 'study-abroad';
+
 export type BlogPost = {
   slug: string;
+  topic: BlogTopic;
   title: string;
   /** Optional shorter SERP title; defaults to `{title} | Lingua`. */
   metaTitle?: string;
   description: string;
   datePublished: string;
+  /** Set when a post is materially updated; shown on the page and in Article schema. */
+  dateModified?: string;
   readingMinutes: number;
   eyebrow: string;
   intro: string;
