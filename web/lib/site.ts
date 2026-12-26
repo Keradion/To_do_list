@@ -77,7 +77,7 @@ export const partnerNetwork = {
   statement:
     'Lingua is a member of the Duolingo English Test Global Partner Network (GPN), delivering the Duolingo English Test in Addis Ababa, Ethiopia.',
   proofLine: 'Duolingo English Test Global Partner Network (GPN) member · Addis Ababa, Ethiopia',
-  profileUrl: '',
+  profileUrl: 'https://gpn.duolingo.com/partners',
 };
 
 /** Priority order mirrors GSC demand (highest volume / gaps first). */

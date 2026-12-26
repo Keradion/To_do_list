@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Dictionary } from '@/content/dictionaries';
 import { localePath, type Locale } from '@/lib/i18n';
-import { siteConfig } from '@/lib/site';
+import { siteConfig, partnerNetwork } from '@/lib/site';
 
 export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary['hero'] }) {
   return (
@@ -45,7 +45,22 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary['hero'
             </div>
           </div>
 
-          {dict.proof ? <p className="hero__proof">{dict.proof}</p> : null}
+          {dict.proof ? (
+            <p className="hero__proof">
+              {partnerNetwork.profileUrl ? (
+                <a
+                  href={partnerNetwork.profileUrl}
+                  className="hero__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {dict.proof}
+                </a>
+              ) : (
+                dict.proof
+              )}
+            </p>
+          ) : null}
 
           <div className="hero__trust">
             {dict.stats.map((stat) => (
