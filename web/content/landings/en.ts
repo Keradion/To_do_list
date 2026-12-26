@@ -272,7 +272,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         'duolingo test cost ethiopia',
         'duolingo english test',
       ],
-      lede: '',
+      lede: `The Duolingo English Test costs ${testOnlyLabel} in Ethiopia through Lingua. Duolingo charges $70 and only accepts dollar cards, so we pay it in dollars for you. Add our Bole test center and it is ${packageLabel} in total, with results in 24 hours.`,
       primaryCta: {
         label: 'Check your eligibility',
         href: 'https://t.me/linguatestingsupport?text=Hi%20Lingua%20%E2%80%94%20I%27d%20like%20to%20book%20a%20consultation.',
