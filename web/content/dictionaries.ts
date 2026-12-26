@@ -40,7 +40,7 @@ const en = {
     titleAccent: 'Duolingo English Test',
     titleAfter: ' today. Get your result tomorrow.',
     subtitle:
-      'Lingua is one of only 3 Partner-tier members of Duolingo’s Global Partner Network in Africa. Book with us in Addis Ababa and your official result arrives within 24 hours — half the standard 2-day wait — at no extra cost.',
+      'One of only 3 Duolingo Partner-tier members in Africa. Test with us in Addis Ababa and get your official result in 24 hours, not 2 days.',
     location: '',
     ctaPrimary: 'Call now',
     ctaNote: '',

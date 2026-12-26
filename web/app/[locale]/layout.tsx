@@ -24,7 +24,6 @@ import '@/styles/breadcrumbs.css';
 import '@/styles/landing.css';
 import '@/styles/blog.css';
 import '@/styles/mobile.css';
-import '@/styles/portal.css';
 
 export function generateStaticParams() {
   return [{ locale: 'en' }];

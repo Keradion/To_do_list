@@ -40,6 +40,12 @@ const nextConfig: NextConfig = {
       { source: '/partners.html', destination: '/', permanent: true },
       { source: '/giveaway', destination: '/', permanent: true },
       { source: '/giveaway.html', destination: '/', permanent: true },
+      // Student portal was removed; send old bookmarks home.
+      ...['/login', '/register', '/dashboard', '/services', '/admin', '/admin/:path*'].map((source) => ({
+        source,
+        destination: '/',
+        permanent: true,
+      })),
       ...seoRedirects,
     ];
   },
