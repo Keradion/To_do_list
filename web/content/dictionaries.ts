@@ -1,7 +1,9 @@
 import type { Locale } from '@/lib/i18n';
 import { detPricing } from '@/lib/site';
+import { testimonialsAggregate } from '@/lib/testimonials';
 
 const { testOnlyLabel, packageLabel } = detPricing;
+const { ratingValue, reviewCount } = testimonialsAggregate;
 
 export type Dictionary = typeof en;
 
@@ -12,9 +14,9 @@ const en = {
     resultsTitle: 'Duolingo English Test Results: Real Scores from Ethiopia',
     resultsDescription:
       'Official Duolingo English Test certificates from Lingua students in Addis Ababa: scores up to 140, what they mean for admission, and how to get yours.',
-    testimonialsTitle: 'Student Reviews — DET Testimonials | Lingua Ethiopia',
+    testimonialsTitle: `Lingua Reviews: ${ratingValue}★ from ${reviewCount} Google Reviews (Addis Ababa)`,
     testimonialsDescription:
-      '4.9 Google rating from Lingua DET students in Addis Ababa — verified reviews and Duolingo English Test experiences.',
+      `${ratingValue}★ from ${reviewCount} Google reviews: what Lingua students in Addis Ababa say about our Duolingo English Test support, test room and 24-hour results.`,
     faqTitle: 'FAQ — Duolingo English Test Ethiopia 2026 | Lingua',
     faqDescription: `2026 answers: Duolingo English Test price in Ethiopia (${testOnlyLabel}), where to take it, our Bole test center (${packageLabel}), 24-hour results and booking.`,
   },
@@ -207,7 +209,7 @@ const en = {
   testimonials: {
     label: 'Student reviews',
     verified: 'Verified on Google',
-    ratingValue: '4.9',
+    ratingValue: String(ratingValue),
     reviewCountLabel: '{count} reviews',
     titleBefore: 'Real success. ',
     titleAccent: 'Real people',
