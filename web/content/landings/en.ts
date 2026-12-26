@@ -156,7 +156,7 @@ export function getLandingEn(slug: LandingSlug, locale: Locale): LandingContent 
         {
           heading: 'Location',
           paragraphs: [
-            `${siteConfig.business.streetAddress}, ${siteConfig.business.locality}, Ethiopia. We share arrival instructions after you book.`,
+            `Visit us in person at ${siteConfig.business.streetAddress}, ${siteConfig.business.locality}, Ethiopia. We share arrival instructions after you book.`,
           ],
           callout: 'Bring a valid government-issued photo ID that matches the name on your Duolingo account.',
         },

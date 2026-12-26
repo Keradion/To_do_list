@@ -545,7 +545,7 @@ function html(page) {
       </a>
       <p class="footer__tagline">Trusted English language proficiency services · Addis Ababa, Ethiopia</p>
       <address class="footer__nap">
-        <span class="footer__nap-line"><strong>Lingua</strong> · TM-5 Apartment Tower 2nd Floor, Behind Bole Mega Hintsa near to Bole Dembel, Addis Ababa, Ethiopia</span>
+        <span class="footer__nap-line"><strong>Lingua</strong> · Bole TM-5 Apartment Building - 2nd Floor (right of 3E Real Estate), Bole Mega Area, Addis Ababa, Ethiopia</span>
         <span class="footer__nap-line"><a href="mailto:hello@linguatesting.com">hello@linguatesting.com</a> · <a href="https://t.me/linguatestingsupport">@linguatestingsupport</a> · <a href="https://t.me/linguatesting">@linguatesting</a></span>
       </address>
       <p class="footer__partner">Consultancy, school, university, or travel agent? <a href="/partners">See our partnership proposal →</a></p>

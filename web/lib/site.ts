@@ -2,7 +2,7 @@ const publicPhone = process.env.NEXT_PUBLIC_BUSINESS_PHONE || '+251947448440';
 
 const STREET =
   process.env.NEXT_PUBLIC_BUSINESS_STREET ||
-  'Bole Dembel Shewadabo, Behind Mega Building, TM-5 Tower (next to 3 Real Estate Building) - 2nd Floor';
+  'Bole TM-5 Apartment Building - 2nd Floor (right of 3E Real Estate), Bole Mega Area';
 
 /** Book consultation / contact messaging */
 const TELEGRAM_CONSULT =
@@ -40,8 +40,8 @@ export const siteConfig = {
     locality: 'Addis Ababa',
     country: 'ET',
     countryName: 'Ethiopia',
-    latitude: Number(process.env.NEXT_PUBLIC_BUSINESS_LAT || '9.0192'),
-    longitude: Number(process.env.NEXT_PUBLIC_BUSINESS_LON || '38.7525'),
+    latitude: Number(process.env.NEXT_PUBLIC_BUSINESS_LAT || '8.9981697'),
+    longitude: Number(process.env.NEXT_PUBLIC_BUSINESS_LON || '38.7695152'),
     priceRange: '$$',
     hours: [
       { day: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:00' },
